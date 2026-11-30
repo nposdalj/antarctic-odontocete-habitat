@@ -1,9 +1,9 @@
 species,site,check,terms,max_vif,worst_vif
-Pm,EI,1,FSLE + mixed_layer_anom + temperature_deep_anom,1.224067422394105,FSLE
+Pm,EI,1,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,1.4055013542075252,FSLE
 Pm,CI,1,FSLE + temperature_deep_anom + EKE_mid,1.200110886592887,EKE_mid
-Gm,EI,1,temperature_surface_anom + temperature_mid_anom,1.0945865618811976,temperature_surface_anom
+Gm,EI,1,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,1.1411509751603535,temperature_mid_anom
 Gm,KGI,1,mixed_layer_anom + temperature_surface_anom,1.1760256216190734,mixed_layer_anom
-Gm,CI,1,mixed_layer_anom + temperature_surface_anom,1.0024814093123486,mixed_layer_anom
+Gm,CI,1,fsle_orient + mixed_layer_anom + temperature_surface_anom,1.0185840749342376,fsle_orient
 Oo,CI,1,temperature_surface_anom + EKE_mid,1.2052132326267135,temperature_surface_anom
 BW29,KGI,1,mixed_layer_anom + temperature_deep_anom,1.0000054658596622,mixed_layer_anom
 BW29,CI,1,mixed_layer_anom + temperature_deep_anom,1.1678227523701692,mixed_layer_anom

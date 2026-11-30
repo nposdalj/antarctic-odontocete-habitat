@@ -6,6 +6,60 @@ the pipeline, the current results, and what is still open.
 
 ---
 
+## 0. Update 2026-11-30 (read first; overrides older notes below)
+
+**Term cap REMOVED** (Natalie, 2026-11-30: the models describe habitat
+associations, so overfitting is a smaller concern). `00_gam_parameters.R` now
+defaults to no cap (`MAX_TERMS_PER_BINS = 1`, `LOW_SAMPLE_MAX_TERMS = Inf`).
+The cap had removed one significant term in three models, which now keep it:
+
+| Model | Added term | Dev. % (old → new) | Other changes |
+|---|---|---|---|
+| Pm EI | FSLV orientation (p = 0.014, not robust) | 75.6 → 80.8 | deep temperature now AR(1)-robust |
+| Gm EI | MLD anomaly, U-shaped (p = 0.006, robust) | 77.2 → 83.7 | mid-water temperature U-shaped → increasing |
+| Gm CI | FSLV orientation (p = 0.027, robust) | 53.4 → 64.1 | MLD peaked → increasing, now robust |
+
+Terms 23 → 26; AR(1)-robust 11 → 15; highest VIF 1.26 → 1.41; the other 8 models
+and the site-pooled models are unchanged. Six models have fewer than 10
+observations per term (bins, or bins with detections for low-sample models):
+Pm EI 8.5, Gm EI 6.3, Gm KGI 9.0, Gm CI 3.7, Oo CI 5.5, BW37 EI 8.5. All except
+Gm CI meet the relaxed 5–9 guideline (Vittinghoff & McCulloch 2007). The Methods
+text computes this from the outputs (`_values.R`: `over10_phrase`,
+`under5_phrase`).
+
+Rerun on 2026-11-30 (scratchpad script, in this order): `01_stage1`, `03_stage3`,
+`05_ar1_sensitivity.R stage3`, `08_results_gams/results_tables.R`,
+`response_curves.R`, `10_site_pooled_models.R`, then
+`07_permutation_hypotheses.R C` and `11_permutation_figure.R`.
+
+**STILL TO DO when resuming:**
+1. The permutation test C rerun (no cap) was **in progress at the commit**. Its
+   outputs (`outputs/06_statistical_analyses/permutation/C_*`, `permutation_null.*`)
+   were NOT committed. Rerun `07_permutation_hypotheses.R C` (~40 min) and then
+   `11_permutation_figure.R` from the repo root. Show Natalie the old → new p-values
+   before rendering (old: p = 0.08–0.79, BH p ≥ 0.47).
+2. Re-render `manuscript/manuscript.qmd`. The Results text (sperm and pilot whale
+   paragraphs, 3.6 Patterns across sites) is already updated for the uncapped
+   models; the committed `manuscript.pdf` predates this.
+3. The deck (artifact G3oyxeQrGcrpDWAv3o9hA9) needs updating: model results changed,
+   and supplementary figure numbers changed (S-figures now in citation order,
+   S1 duty … S18 single-term curves).
+
+**Manuscript pass on 2026-11-30:**
+- Text is ragged right with no hyphenation, and figure legends have bold titles.
+- Methods order: study area, acoustic detection, environmental data (with model
+  comparison), water column, sea ice, statistics. The oceanographic setting is now
+  a draft note in the Introduction.
+- The supplement is organized as Supplementary Notes 1–9, with S-figures and
+  S-tables numbered in citation order.
+- New Results subsection 3.6, "Patterns across sites".
+- Sperm whale detection is cited to the Solsona-Berga et al. 2020 S1 Text. The
+  received-level threshold is still to be confirmed with the analyst.
+- References verified (list in `manuscript/references_pending.md`); the typed
+  HYCOM numbers in Supplementary Note 7 were corrected (1.18/1.35 °C).
+
+---
+
 ## 1. How to run things
 
 - **Working directory:** run every R script from the **repository root**

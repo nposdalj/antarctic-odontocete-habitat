@@ -97,11 +97,18 @@ BIN_MIN_DAYS    <- 1      # bins with fewer recording days are dropped [CONFIRM]
 env_num <- function(name, default) as.numeric(Sys.getenv(name, unset = default))
 MIN_DETECTION_BINS  <- env_num("ODONTOCETE_MIN_DETECTION_BINS", 10)  # < 10 -> not modeled
 LOW_SAMPLE_MAX_BINS <- 20  # 10-20 -> modeled, flagged low_sample
-LOW_SAMPLE_MAX_TERMS <- env_num("ODONTOCETE_LOW_SAMPLE_MAX_TERMS", 2)  # max terms, low sample
+# Term cap REMOVED (decision N. Posdaljian 2026-11-30): the models describe
+# habitat associations, so terms that are significant are kept even when a
+# model has fewer than 10 bins (or 10 bins with detections) per term. The cap
+# had removed one significant term in Pm EI, Gm EI and Gm CI; the manuscript
+# reports which models exceed the 10-observations-per-term guideline.
+# Defaults below mean "no cap"; the old cap was LOW_SAMPLE_MAX_TERMS = 2 and
+# MAX_TERMS_PER_BINS = 10 (set the environment variables to reproduce it).
+LOW_SAMPLE_MAX_TERMS <- env_num("ODONTOCETE_LOW_SAMPLE_MAX_TERMS", Inf)  # max terms, low sample
 # Habitat-model term cap: at most floor(n_bins / MAX_TERMS_PER_BINS) smooth
 # terms per species x site (n_bins = all bins in the model); low-sample models
-# use the smaller of this cap and LOW_SAMPLE_MAX_TERMS.
-MAX_TERMS_PER_BINS <- env_num("ODONTOCETE_MAX_TERMS_PER_BINS", 10)
+# use the smaller of this cap and LOW_SAMPLE_MAX_TERMS. 1 = no effective cap.
+MAX_TERMS_PER_BINS <- env_num("ODONTOCETE_MAX_TERMS_PER_BINS", 1)
 
 # -----------------------------------------------------------------------------
 # 5. Deseasoning (10-year monthly climatology, periodic cubic spline)

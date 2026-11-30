@@ -1,14 +1,15 @@
 
 Method: REML   Optimizer: outer newton
-full convergence after 8 iterations.
-Gradient range [-3.54219e-05,1.450264e-06]
-(score 95.82556 & scale 4.845403).
-Hessian positive definite, eigenvalue range [8.31143e-06,22.85006].
-Model rank =  7 / 7 
+full convergence after 17 iterations.
+Gradient range [-4.914948e-05,5.853458e-05]
+(score 93.89152 & scale 4.245676).
+Hessian positive definite, eigenvalue range [5.532119e-07,23.48191].
+Model rank =  10 / 10 
 
 Basis dimension (k) checking results. Low p-value (k-index<1) may
 indicate that k is too low, especially if edf is close to k'.
 
-                              k'  edf k-index p-value
-s(temperature_surface_anom) 3.00 2.72    0.74    0.10
-s(temperature_mid_anom)     3.00 1.77    0.83    0.23
+                               k'   edf k-index p-value
+s(mixed_layer_anom)         3.000 1.781    0.87    0.32
+s(temperature_surface_anom) 3.000 2.742    0.78    0.16
+s(temperature_mid_anom)     3.000 0.927    1.08    0.86

@@ -39,3 +39,26 @@ the cited finding; "check" = details (author list, DOI, pages) still to confirm.
 (Chl-a references, e.g., Jaquet et al. 1996 MEPS 145:1-10 and Soldevilla et al.
 2011 MEPS 423:247-260, were dropped with chl-a on 2026-11-25.)
 - Wood SN (2013) On p-values for smooth components of an extended generalized additive model. Biometrika 100:221-228. doi:10.1093/biomet/ass048 — check
+
+# References added 2026-11-30 (verified against publisher, DOI or Crossref/DataCite records)
+
+- Solsona-Berga A, Frasier KE, Baumann-Pickering S, Wiggins SM, Hildebrand JA (2020) DetEdit: a graphical user interface for annotating and editing events detected in long-term acoustic monitoring data. PLoS Comput Biol 16:e1007598. doi:10.1371/journal.pcbi.1007598 (sperm whale detector in S1 Text)
+- Spreen G, Kaleschke L, Heygster G (2008) Sea ice remote sensing using AMSR-E 89-GHz channels. J Geophys Res 113:C02S03. doi:10.1029/2005JC003384
+- Stammerjohn SE, Martinson DG, Smith RC, Yuan X, Rind D (2008) Trends in Antarctic annual sea ice retreat and advance and their relation to El Niño-Southern Oscillation and Southern Annular Mode variability. J Geophys Res 113:C03S90. doi:10.1029/2007JC004269
+- Ducet N, Le Traon PY, Reverdin G (2000) Global high-resolution mapping of ocean circulation from TOPEX/Poseidon and ERS-1 and -2. J Geophys Res 105(C8):19477-19498. doi:10.1029/2000JC900063
+- Becker EA, Forney KA, Fiedler PC, Barlow J, Chivers SJ, Edwards CA, Moore AM, Redfern JV (2016) Remote Sens 8:149 (author list now verified)
+- Biggs et al. (2005) in Sturges W, Lugo-Fernandez A (eds) Circulation in the Gulf of Mexico: Observations and Models. Geophysical Monograph 161, AGU, pp 71-85 (author list now verified)
+- Virgili A, Teillard V, Doremus G, Dunn TE, Laran S, Lewis M, Louzao M, Martinez-Cedeira J, Pettex E, Ruiz L, Saavedra C, Santos MB, Van Canneyt O, Vazquez Bonales JA, Ridoux V (2022) Sci Rep 12:9620 (author list now verified)
+- Wood SN (2013) Biometrika 100:221-228. doi:10.1093/biomet/ass048 (verified)
+- Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR (1996) A simulation study of the number of events per variable in logistic regression analysis. J Clin Epidemiol 49:1373-1379. doi:10.1016/S0895-4356(96)00236-3
+- Harrell FE Jr (2015) Regression Modeling Strategies, 2nd edn. Springer, Cham. doi:10.1007/978-3-319-19425-7
+- Lotwick HW, Silverman BW (1982) Methods for analysing spatial processes of several types of points. J R Stat Soc B 44:406-413. doi:10.1111/j.2517-6161.1982.tb01221.x
+- Harms KE, Condit R, Hubbell SP, Foster RB (2001) Habitat associations of trees and shrubs in a 50-ha neotropical forest plot. J Ecol 89:947-959. doi:10.1111/j.1365-2745.2001.00615.x
+- Hallett LM, Hsu JS, Cleland EE, et al. (2014) Biotic mechanisms of community stability shift along a precipitation gradient. Ecology 95:1693-1700. doi:10.1890/13-0895.1
+- AVISO+ (2024) FSLE: maps of finite-size Lyapunov exponents and orientations of the associated eigenvectors, DUACS DT2024. CLS-CNES-LOCEAN-CTOH. doi:10.24400/527896/a01-2022.002
+- Copernicus Marine Service. Global Ocean Physics Reanalysis (GLOBAL_MULTIYEAR_PHY_001_030). doi:10.48670/moi-00021
+- Copernicus Marine Service. Global Ocean Biogeochemistry Hindcast (GLOBAL_MULTIYEAR_BGC_001_029). doi:10.48670/moi-00019
+- NASA Ocean Biology Processing Group (2020) MODIS Aqua Level 3 SST Thermal IR Daily 4km Daytime V2019.0. NASA PO.DAAC. doi:10.5067/MODSA-1D4D9
+- NASA Worldview (https://worldview.earthdata.nasa.gov): acknowledgement sentence in Acknowledgements; no DOI for the Corrected Reflectance layer
+- Schriber et al. (in prep.) companion baleen whale paper (npj Acoustics)
+- Vittinghoff E, McCulloch CE (2007) Relaxing the rule of ten events per variable in logistic and Cox regression. Am J Epidemiol 165:710-718. doi:10.1093/aje/kwk052 (cited for the 5-9 observations-per-term guideline; check DOI)

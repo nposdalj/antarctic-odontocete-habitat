@@ -166,6 +166,7 @@ sea_ice_table <- function() {
               edf = ifelse(is.na(edf), "--", f2(edf)), p = fp(p_value),
               `Dev. (%)` = ifelse(is.na(dev_expl_pct), "--", f1(dev_expl_pct)),
               Shape = case_when(status == "descriptive only" ~ "not modeled",
+                                is.na(shape) ~ "not fitted",
                                 shape == "not significant" ~ paste(fitted_shape, "(n.s.)"),
                                 TRUE ~ shape),
               `Robust to AR(1)` = ifelse(is.na(robust_ar1), "", ifelse(robust_ar1, "yes", "no")))
@@ -208,6 +209,40 @@ strip_s <- function(x) gsub("^s[(]|[)]$", "", x)   # "s(FSLE)" -> "FSLE"
 term_text <- function(v) {   # lower-case the first word unless it is an acronym
   x <- sub("Chl-a", "chlorophyll-a", TERM_LABEL[v])
   unname(sub("^([A-Z])([a-z])", "\\L\\1\\2", x, perl = TRUE))
+}
+
+# ---- Cross-site patterns in the final habitat models ---------------------------
+TEMP_VARS <- c("temperature_surface_anom", "temperature_mid_anom", "temperature_deep_anom")
+n_mod_with <- function(vars) hab_terms |> filter(variable %in% vars) |> distinct(species, site) |> nrow()
+n_site_models <- function(st) hab_terms |> filter(site == st) |> distinct(species) |> nrow()
+n_site_models_with <- function(st, vars) hab_terms |> filter(site == st, variable %in% vars) |>
+  distinct(species) |> nrow()
+site_robust <- function(st) with(filter(hab_terms, site == st),
+                                 paste(sum(robust_ar1 %in% TRUE), "of", length(robust_ar1)))
+
+# ---- Observations per term vs the 10 (and 5-9) per term guidelines -------------
+# No term cap (removed 2026-11-30). Observations = all bins, or bins with
+# detections in low-sample models.
+per_term <- hab_terms |>
+  group_by(species, site) |>
+  summarise(n_terms = n(), obs = ifelse(first(low_sample), first(n_detection_bins), first(n_bins)),
+            low_sample = first(low_sample), .groups = "drop") |>
+  mutate(per_term = obs / n_terms) |> order_rows()
+over10 <- filter(per_term, per_term < 10)
+under5 <- filter(per_term, per_term < 5)
+n_over10 <- nrow(over10)
+per_term_txt <- function(d) and_list(paste0(SP_TEXT[d$species], " at ", d$site, " (",
+                                            d$n_terms, " terms, ", f1(d$per_term), " ",
+                                            ifelse(d$low_sample, "bins with detections", "bins"),
+                                            " per term)"))
+over10_phrase <- if (n_over10 == 0) "none" else per_term_txt(over10)
+under5_names <- and_list(paste(SP_TEXT[under5$species], "at", under5$site))
+under5_phrase <- if (nrow(under5) == 0) {
+  "all of these met the relaxed guideline of 5--9 observations per term"
+} else if (nrow(under5) == n_over10) {
+  "none of these met even the relaxed guideline of 5--9 observations per term"
+} else {
+  paste0("all except ", under5_names, " met the relaxed guideline of 5--9 observations per term")
 }
 
 # ---- Site/year comparison (05_environmental_data/07_site_year_comparison.R) ----

@@ -1,16 +1,19 @@
 species,species_name,site,n_bins,n_detection_bins,low_sample,dev_expl_model_pct,term,variable,edf,p_value,dev_expl_term_pct,direction,shape,robust_ar1
-Pm,Sperm whale,EI,34,23,FALSE,75.6,FSLE (d-1),FSLE,2.23,<0.001,48.7,mixed,peaked,TRUE
-Pm,Sperm whale,EI,34,23,FALSE,75.6,Anomaly: Mixed layer depth (m),mixed_layer_anom,1.17,0.007,8.3,negative,decreasing,TRUE
-Pm,Sperm whale,EI,34,23,FALSE,75.6,"Anomaly: Temperature (°C), deep layer (500-1000 m)",temperature_deep_anom,0.94,<0.001,13.9,negative,decreasing,FALSE
+Pm,Sperm whale,EI,34,23,FALSE,80.8,FSLE (d-1),FSLE,1.94,<0.001,53.9,mixed,peaked,TRUE
+Pm,Sperm whale,EI,34,23,FALSE,80.8,"FSLV orientation (°; cyclic, -90 = 90)",fsle_orient,1.24,0.014,5.2,cyclic,"cyclic, unimodal (peak 30°, trough -59°)",FALSE
+Pm,Sperm whale,EI,34,23,FALSE,80.8,Anomaly: Mixed layer depth (m),mixed_layer_anom,0.9,0.003,8.9,negative,decreasing,TRUE
+Pm,Sperm whale,EI,34,23,FALSE,80.8,"Anomaly: Temperature (°C), deep layer (500-1000 m)",temperature_deep_anom,0.95,<0.001,16,negative,decreasing,TRUE
 Pm,Sperm whale,CI,76,65,FALSE,48.9,FSLE (d-1),FSLE,0.94,<0.001,13,negative,decreasing,FALSE
 Pm,Sperm whale,CI,76,65,FALSE,48.9,"Anomaly: Temperature (°C), deep layer (500-1000 m)",temperature_deep_anom,2.63,<0.001,38,positive,increasing,TRUE
 Pm,Sperm whale,CI,76,65,FALSE,48.9,"EKE (cm2 s-2), mid-water layer (100-500 m)",EKE_mid,1.84,<0.001,12.3,mixed,U-shaped,FALSE
-Gm,Long-finned pilot whale,EI,34,19,TRUE,77.2,"Anomaly: Temperature (°C), surface layer (0-100 m)",temperature_surface_anom,2.72,0.003,25.4,positive,increasing,TRUE
-Gm,Long-finned pilot whale,EI,34,19,TRUE,77.2,"Anomaly: Temperature (°C), mid-water layer (100-500 m)",temperature_mid_anom,1.77,<0.001,18.7,mixed,U-shaped,TRUE
+Gm,Long-finned pilot whale,EI,34,19,TRUE,83.7,Anomaly: Mixed layer depth (m),mixed_layer_anom,1.78,0.006,6.4,mixed,U-shaped,TRUE
+Gm,Long-finned pilot whale,EI,34,19,TRUE,83.7,"Anomaly: Temperature (°C), surface layer (0-100 m)",temperature_surface_anom,2.74,0.004,20.2,positive,increasing,TRUE
+Gm,Long-finned pilot whale,EI,34,19,TRUE,83.7,"Anomaly: Temperature (°C), mid-water layer (100-500 m)",temperature_mid_anom,0.93,<0.001,8.3,positive,increasing,TRUE
 Gm,Long-finned pilot whale,KGI,66,18,TRUE,55.7,Anomaly: Mixed layer depth (m),mixed_layer_anom,1.76,<0.001,24.1,mixed,peaked,TRUE
 Gm,Long-finned pilot whale,KGI,66,18,TRUE,55.7,"Anomaly: Temperature (°C), surface layer (0-100 m)",temperature_surface_anom,0.97,<0.001,55.7,positive,increasing,TRUE
-Gm,Long-finned pilot whale,CI,62,11,TRUE,53.4,Anomaly: Mixed layer depth (m),mixed_layer_anom,1.58,0.006,20.4,mixed,peaked,FALSE
-Gm,Long-finned pilot whale,CI,62,11,TRUE,53.4,"Anomaly: Temperature (°C), surface layer (0-100 m)",temperature_surface_anom,0.93,<0.001,26.1,negative,decreasing,TRUE
+Gm,Long-finned pilot whale,CI,62,11,TRUE,64.1,"FSLV orientation (°; cyclic, -90 = 90)",fsle_orient,1.35,0.027,10.6,cyclic,"cyclic, unimodal (peak -14°, trough 70°)",TRUE
+Gm,Long-finned pilot whale,CI,62,11,TRUE,64.1,Anomaly: Mixed layer depth (m),mixed_layer_anom,1.6,<0.001,28.7,positive,increasing,TRUE
+Gm,Long-finned pilot whale,CI,62,11,TRUE,64.1,"Anomaly: Temperature (°C), surface layer (0-100 m)",temperature_surface_anom,0.9,0.002,13.9,negative,decreasing,TRUE
 Oo,Killer whale,CI,152,11,TRUE,26.7,"Anomaly: Temperature (°C), surface layer (0-100 m)",temperature_surface_anom,1.65,0.006,24.8,mixed,U-shaped,FALSE
 Oo,Killer whale,CI,152,11,TRUE,26.7,"EKE (cm2 s-2), mid-water layer (100-500 m)",EKE_mid,0.88,0.007,18.3,negative,decreasing,FALSE
 BW29,Southern bottlenose whale,EI,34,26,FALSE,29.9,"EKE (cm2 s-2), deep layer (500-1000 m)",EKE_deep,1.69,<0.001,29.9,negative,decreasing,FALSE
