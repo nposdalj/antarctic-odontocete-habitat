@@ -35,11 +35,15 @@ Rerun on 2026-11-30 (scratchpad script, in this order): `01_stage1`, `03_stage3`
 **Permutation test C rerun without the cap (done 2026-11-30):** conclusion unchanged; no model beats the null (p = 0.08-0.79, BH-adjusted p >= 0.51; was >= 0.47). Changed p: Gm CI 0.65 -> 0.48, Gm KGI 0.11 -> 0.23, BW37 EI 0.23 -> 0.32, Pm EI 0.30 -> 0.28, Gm EI 0.19 -> 0.18. The manuscript was re-rendered with the uncapped results.
 
 **STILL TO DO when resuming:**
-1. Check the re-rendered manuscript.
-2. Update the deck (see 3).
-3. The deck (artifact G3oyxeQrGcrpDWAv3o9hA9) needs updating: model results changed,
-   and supplementary figure numbers changed (S-figures now in citation order,
-   S1 duty … S18 single-term curves).
+1. Natalie to check the re-rendered manuscript.
+2. Decide whether the ice-class figure (S7) replaces or joins the ice-edge figure (Fig. 4).
+
+**Deck updated 2026-11-30 (version 28),**
+https://claude.ai/artifact/G3oyxeQrGcrpDWAv3o9hA9:
+- uncapped model results;
+- Fig. 5 and permutation figure re-uploaded;
+- S-figure numbers now match the manuscript (S1 duty … S18 single-term curves);
+- EI "no ice season" wording.
 
 **Manuscript pass on 2026-11-30:**
 - Text is ragged right with no hyphenation, and figure legends have bold titles.
