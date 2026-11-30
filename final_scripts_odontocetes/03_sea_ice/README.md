@@ -1,17 +1,14 @@
 # 03_sea_ice
 
-> **Update 2026-11-23:** the models now take sea-ice concentration from the
-> AMSR2 ASI product (University of Bremen, 3.125 km), set by
-> `SEA_ICE_SOURCE <- "bremen"` in `config.R`. The box means were extracted
-> outside this pipeline and are imported by
-> `05_environmental_data/04c_import_bremen_ice.R` from
-> `Environmental Data/Sea Ice Bremen/extracted/<site>/*.csv` into
-> `outputs/05_environmental_data/bremen_ice_daily.csv`. `05_compile_dataset.R`
-> then swaps them in for the Copernicus `ice_conc`. The import also writes a
-> Bremen vs Copernicus comparison (`bremen_vs_copernicus_ice.csv/.png`).
-> `ice_thickness` is still Copernicus and is not used in any model. Set
-> `SEA_ICE_SOURCE <- "copernicus"` to restore the description below. The
-> manuscript text (Section 2.3, Table tab:pred) still says Copernicus.
+> **Update 2026-11-30 (final):** all sea-ice values in the models, figures
+> and manuscript come from AMSR2 ASI (University of Bremen, v5.4, 6.25 km),
+> downloaded by `bremen_01_download.R` and summarised per site and day by
+> `amsr2_site_series.R` (`outputs/03_sea_ice/amsr2_daily_site.csv`), which
+> `05_environmental_data/05_compile_dataset.R` uses in place of `ice_conc`.
+> The 3.125 km import (`05_environmental_data/04c_import_bremen_ice.R`,
+> `SEA_ICE_SOURCE <- "bremen"`) is kept for reference but not used; leave
+> `SEA_ICE_SOURCE <- "copernicus"` in `config.R`. The Copernicus description
+> below is out of date and kept only for the record.
 
 No scripts live in this folder. Sea ice is extracted together with the other
 Copernicus model fields in

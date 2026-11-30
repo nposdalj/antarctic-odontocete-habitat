@@ -58,7 +58,7 @@ the pipeline, the current results, and what is still open.
 - **Chl-a REMOVED completely (2026-11-25, after PI feedback)** and not mentioned anywhere in the paper or supplement. Reason: no mechanism for a specific lag; the 3-month lag had been chosen from the same data. Unreported check `06_statistical_analyses/09_chla_sensitivity.R`: adding lag-0 or lag-3 chl-a changed 3 / 5 of 11 models, never the same ones, rarely robust to AR(1); prewhitened CCF (lags 0–180 d) had no lag outside the 95% bounds.
 - **Pilot whales = mid-water forager** (2026-11-25, PI feedback): config depths 0/16/375 m; candidates surface + mid temperature, mid EKE (tag studies: Baird 2002, Heide-Jørgensen 2002, Visser 2017).
 - Species-depth and predictor rationale with literature: Methods 2.6 + Table 3; references in `manuscript/references_pending.md`.
-- **Sea ice = AMSR2 ASI (Univ. Bremen, 6.25 km)** everywhere. Copernicus ice eliminated, with **no comparison reported**. Context record 2013–2021; gaps ≤5 days interpolated in the exploration.
+- **Sea ice = AMSR2 ASI (Univ. Bremen, 6.25 km)** everywhere (decision 2026-11-30: keep 6.25 km; the 3.125 km import `04c_import_bremen_ice.R` from main stays switched off with `SEA_ICE_SOURCE <- "copernicus"`). Copernicus ice eliminated, with **no comparison reported**. Context record 2013–2021; gaps ≤5 days interpolated in the exploration.
 - Daily AMSR2 metrics: box-mean concentration, open-water fraction, signed distance to ice edge (15%; coast buffer 12.5 km, isolated pixels ignored).
 
 ### Habitat models

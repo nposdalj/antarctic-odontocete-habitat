@@ -186,11 +186,11 @@ CHL_PROD_MAX_DEPTH_M <- 50
 #                  imported by 05_environmental_data/04c_import_bremen_ice.R
 #   "copernicus" : GLORYS12 siconc from 04_extract_copernicus.R
 # ice_thickness always comes from Copernicus (not used in any model).
-# Set to "copernicus" at the merge of 2026-11-25: the models use AMSR2 ASI at
-# 6.25 km from 03_sea_ice/amsr2_site_series.R, joined in 05_compile_dataset.R
-# after this block (it replaces ice_conc either way). The 3.125 km route
-# (04c_import_bremen_ice.R) is kept but switched off until Natalie decides
-# between the two products; its extracted files are not on every computer.
+# Keep "copernicus": the models use AMSR2 ASI at 6.25 km (Bremen v5.4) from
+# 03_sea_ice/amsr2_site_series.R, joined in 05_compile_dataset.R after this
+# block (it replaces ice_conc either way). Decision 2026-11-30: the 6.25 km
+# product is final; the 3.125 km route (04c_import_bremen_ice.R) is kept for
+# reference only and is not used.
 SEA_ICE_SOURCE <- "copernicus"
 # Folder holding the extracted Bremen box-mean CSVs, one subfolder per site:
 #   <BREMEN_ICE_DIR>/EI/*.csv, <BREMEN_ICE_DIR>/KGI/*.csv, <BREMEN_ICE_DIR>/CI/*.csv
