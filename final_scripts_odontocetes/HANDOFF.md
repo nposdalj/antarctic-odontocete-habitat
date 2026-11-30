@@ -32,15 +32,11 @@ Rerun on 2026-11-30 (scratchpad script, in this order): `01_stage1`, `03_stage3`
 `response_curves.R`, `10_site_pooled_models.R`, then
 `07_permutation_hypotheses.R C` and `11_permutation_figure.R`.
 
+**Permutation test C rerun without the cap (done 2026-11-30):** conclusion unchanged; no model beats the null (p = 0.08-0.79, BH-adjusted p >= 0.51; was >= 0.47). Changed p: Gm CI 0.65 -> 0.48, Gm KGI 0.11 -> 0.23, BW37 EI 0.23 -> 0.32, Pm EI 0.30 -> 0.28, Gm EI 0.19 -> 0.18. The manuscript was re-rendered with the uncapped results.
+
 **STILL TO DO when resuming:**
-1. The permutation test C rerun (no cap) was **in progress at the commit**. Its
-   outputs (`outputs/06_statistical_analyses/permutation/C_*`, `permutation_null.*`)
-   were NOT committed. Rerun `07_permutation_hypotheses.R C` (~40 min) and then
-   `11_permutation_figure.R` from the repo root. Show Natalie the old → new p-values
-   before rendering (old: p = 0.08–0.79, BH p ≥ 0.47).
-2. Re-render `manuscript/manuscript.qmd`. The Results text (sperm and pilot whale
-   paragraphs, 3.6 Patterns across sites) is already updated for the uncapped
-   models; the committed `manuscript.pdf` predates this.
+1. Check the re-rendered manuscript.
+2. Update the deck (see 3).
 3. The deck (artifact G3oyxeQrGcrpDWAv3o9hA9) needs updating: model results changed,
    and supplementary figure numbers changed (S-figures now in citation order,
    S1 duty … S18 single-term curves).

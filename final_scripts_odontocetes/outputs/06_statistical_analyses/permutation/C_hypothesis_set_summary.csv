@@ -1,12 +1,12 @@
 species,site,test,observed_terms,observed_dev_expl,n_null,null_median_dev_expl,null_95th_dev_expl,p_perm,p_holm,p_bh
-BW29,CI,stage3_selection,mixed_layer_anom + temperature_deep_anom,42.7,200,41.9,67.2,0.4925373134328358,1,0.6772388059701492
-BW29,EI,stage3_selection,EKE_deep,29.9,200,42.7,65.6,0.7910447761194029,1,0.7910447761194029
-BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,21.3,200,30.1,48.7,0.6766169154228856,1,0.7442786069651742
-BW37,EI,stage3_selection,FSLE + fsle_orient,47.8,200,32.8,56,0.23383084577114427,1,0.4742951907131011
-BW37,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,43.3,200,29.4,44.4,0.07960199004975124,0.8756218905472637,0.4742951907131011
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,53.4,200,58.1,73.7,0.6517412935323383,1,0.7442786069651742
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,77.2,200,66.5,83.4,0.19402985074626866,1,0.4742951907131011
-Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,55.7,200,41.4,59.5,0.11442786069651742,1,0.4742951907131011
-Oo,CI,stage3_selection,temperature_surface_anom + EKE_mid,26.7,200,19.2,38.6,0.25870646766169153,1,0.4742951907131011
-Pm,CI,stage3_selection,FSLE + temperature_deep_anom + EKE_mid,48.9,200,34.2,54.2,0.13432835820895522,1,0.4742951907131011
-Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,75.6,200,64.6,89,0.3034825870646766,1,0.47690120824449184
+BW29,CI,stage3_selection,mixed_layer_anom + temperature_deep_anom,42.7,200,41.9,67.2,0.4925373134328358,1,0.6019900497512438
+BW29,EI,stage3_selection,EKE_deep,29.9,200,43.2,66.5,0.7910447761194029,1,0.7910447761194029
+BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,21.3,200,31.1,58.5,0.6915422885572139,1,0.7606965174129353
+BW37,EI,stage3_selection,FSLE + fsle_orient,47.8,200,39.3,61,0.32338308457711445,1,0.5081734186211798
+BW37,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,43.3,200,29.4,44.4,0.07960199004975124,0.8756218905472637,0.5081734186211798
+Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom,64.1,200,63.8,82.7,0.48258706467661694,1,0.6019900497512438
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,83.7,200,74.2,86.4,0.1791044776119403,1,0.5081734186211798
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,55.7,200,44.4,62.8,0.22885572139303484,1,0.5081734186211798
+Oo,CI,stage3_selection,temperature_surface_anom + EKE_mid,26.7,200,19.3,47.4,0.27860696517412936,1,0.5081734186211798
+Pm,CI,stage3_selection,FSLE + temperature_deep_anom + EKE_mid,48.9,200,34.2,54.2,0.13432835820895522,1,0.5081734186211798
+Pm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,80.8,200,66.7,92.1,0.2835820895522388,1,0.5081734186211798

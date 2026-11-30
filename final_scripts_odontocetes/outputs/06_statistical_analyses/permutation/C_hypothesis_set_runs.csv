@@ -1,6 +1,6 @@
 species,site,test,terms,dev_expl,run
-Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,75.61071004455916,0
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,92.43190139021965,1
+Pm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,80.77622914112266,0
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_mid,94.65064622158143,1
 Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,56.51164909837103,2
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,85.575991438823,3
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,51.398043312160304,4
@@ -10,40 +10,40 @@ Pm,EI,stage3_selection,FSLE + temperature_mid_anom,54.59166965642906,7
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,53.310749665857195,8
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,36.15197058295216,9
 Pm,EI,stage3_selection,temperature_deep_anom,16.670957322346514,10
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,71.35800152086767,11
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,87.92064040692092,12
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom,69.03000535451551,13
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,74.66178278810003,11
+Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid + EKE_deep,91.9396568874048,12
+Pm,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,55.62528820541047,13
 Pm,EI,stage3_selection,EKE_deep,59.91931418921313,14
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,32.1691604525655,15
 Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,80.25718000399519,16
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,85.35976842139586,17
 Pm,EI,stage3_selection,mixed_layer_anom,13.871411491281282,18
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,80.54182497662833,19
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom,91.27341472034496,20
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,62.60053155660976,21
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom,93.52408438219284,20
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_mid,78.8272331117314,21
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,53.111066615278226,22
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom,52.928026154925625,23
-Pm,EI,stage3_selection,FSLE + EKE_mid + EKE_deep,49.12546827931791,24
+Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid + EKE_deep,57.34708382413238,24
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_deep,53.651612807532565,25
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,50.63931565389337,26
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,58.31223013989848,27
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,73.63009773459171,28
 Pm,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,68.77363448363786,29
-Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,80.83126468330731,30
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom,84.37992856564289,30
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,70.53000962868316,31
 Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,55.979215925394286,32
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,62.83656800584853,33
-Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,79.76857462440515,34
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,79.98548406233822,35
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_mid,85.52259245715081,34
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,78.43090422794708,35
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,72.1956302966007,36
 Pm,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,62.01377139330888,37
-Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,76.48495852944146,38
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,73.20841438426807,39
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom,81.22834876209075,38
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_mid,81.97880800643388,39
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,65.11653749228695,40
 Pm,EI,stage3_selection,temperature_mid_anom,17.134377976157214,41
 Pm,EI,stage3_selection,FSLE + EKE_deep,32.070856993986354,42
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,86.170713795438175,43
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,75.44643485348675,44
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_deep,92.07347252979332,43
+Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,71.75980399102797,44
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,44.54892900055968,45
 Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,65.6207803200878,46
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,56.07203936047445,47
@@ -56,43 +56,43 @@ Pm,EI,stage3_selection,FSLE + temperature_deep_anom,54.26598178223131,53
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,82.77339301789766,54
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_mid,39.6829589243252,55
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,51.287798936799845,56
-Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_mid,52.93629292598647,57
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_deep,77.47388837779614,58
+Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom + EKE_mid,62.46554045187152,57
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_deep,81.18101130653477,58
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,77.53583404692861,59
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom,79.44184808159586,60
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom,82.73137201536866,60
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,62.18286252581267,61
-Pm,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_mid,74.31017960129263,62
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_mid,81.20766956040815,62
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,62.27685461490749,63
-Pm,EI,stage3_selection,FSLE + fsle_orient + EKE_deep,60.98260153152694,64
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,86.170713795438175,65
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_deep,72.0514380714999,64
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_deep,92.07347252979332,65
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom,21.538872899231013,66
 Pm,EI,stage3_selection,FSLE,23.23965097182429,67
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_deep,86.07506692493847,68
 Pm,EI,stage3_selection,FSLE + EKE_mid,43.04607374466548,69
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom,83.16768299876405,70
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom,86.44125916190984,70
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom,66.04054106641522,71
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_mid,69.95903327945483,72
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_mid,79.63830434505937,72
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_deep,68.22423339004568,73
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,96.11209450991186,74
 Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,70.91700551409416,75
-Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,82.51435034083404,76
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_mid,89.90358766071436,76
 Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,90.03066607430642,77
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_deep,69.37110604319821,78
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + EKE_deep,82.2841319326427,78
 Pm,EI,stage3_selection,FSLE + EKE_mid,52.7441963615789,79
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,64.87643658617593,80
+Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom + EKE_mid,80.7336527864524,80
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_mid + EKE_deep,52.342946950166905,81
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_mid,57.20009047058537,82
+Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_mid,75.50123962310433,82
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,62.27685461490749,83
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,85.31526211767518,84
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,77.53583404692861,85
-Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,81.5910009816442,86
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom,84.90147348802971,86
 Pm,EI,stage3_selection,temperature_mid_anom,38.85640726703299,87
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom,86.3559220128739,88
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,39.15490859562041,89
 Pm,EI,stage3_selection,temperature_mid_anom,56.220057929789114,90
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,73.12765619826422,91
+Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,68.94640084505936,91
 Pm,EI,stage3_selection,FSLE + EKE_mid,29.06427990891398,92
-Pm,EI,stage3_selection,FSLE + mixed_layer_anom,50.881564575863614,93
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,60.97300667167084,93
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom,91.24752845929477,94
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,70.54640465453302,95
 Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,76.69964302553936,96
@@ -101,30 +101,30 @@ Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,82.208931
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,46.37165403899255,99
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_deep,88.8743437699567,100
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,35.939116255390495,101
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,70.18767799072398,102
+Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_mid,75.09005081504513,102
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_mid,90.01362867087094,103
 Pm,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,96.14461902770323,104
-Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,83.04329914299143,105
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,74.99101095023983,106
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,82.38828297888901,107
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_deep,81.29079477949551,108
+Pm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,92.06837116145775,105
+Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom + EKE_mid,79.13408786171274,106
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,84.84741383400944,107
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_deep,84.30080711938676,108
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,82.77339301789766,109
 Pm,EI,stage3_selection,FSLE + fsle_orient,41.878013536076615,110
-Pm,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_mid,80.51257218222952,111
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_mid,84.99374529637834,111
 Pm,EI,stage3_selection,fsle_orient + temperature_deep_anom,30.53829850315491,112
-Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom,70.30275708861056,113
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_deep,83.90277976313237,113
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,78.89976144344371,114
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,55.247741664743124,115
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,67.57579139688386,116
-Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,74.57840999944565,117
-Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,59.71492855612315,118
-Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid + EKE_deep,76.24465113061116,119
+Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,87.50274626460033,117
+Pm,EI,stage3_selection,temperature_deep_anom + EKE_mid,46.23700706758619,118
+Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid + EKE_deep,81.11643057767361,119
 Pm,EI,stage3_selection,fsle_orient + EKE_mid,43.6418744719503,120
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,90.36171059455002,121
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom,54.59166965642906,122
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,88.88269397832244,123
 Pm,EI,stage3_selection,FSLE + temperature_deep_anom,55.42873904433674,124
-Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid + EKE_deep,63.68078023219426,125
+Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid + EKE_deep,69.2055834738429,125
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,72.77519864405791,126
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,68.5189558018906,127
 Pm,EI,stage3_selection,temperature_mid_anom,29.68538094036782,128
@@ -132,10 +132,10 @@ Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,49.193651367820
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_mid,57.18499648311218,130
 Pm,EI,stage3_selection,FSLE + EKE_deep,37.564463855225824,131
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,36.15197058295216,132
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,73.15768986142159,133
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_mid,62.05959723550719,134
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,91.05948638153794,135
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_mid,67.02155733770789,136
+Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom + EKE_mid,76.83710574426183,133
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_mid,70.5161736688247,134
+Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_deep,94.02746088992569,135
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_mid,79.82030223591651,136
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,39.15490859562041,137
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,36.31222018494672,138
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_mid,90.01362867087094,139
@@ -143,32 +143,32 @@ Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_ano
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,70.39493570140779,141
 Pm,EI,stage3_selection,EKE_mid,35.75536043412306,142
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_deep,61.15350368276305,143
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,86.49747108868284,144
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_deep,95.03596939109192,144
 Pm,EI,stage3_selection,FSLE + temperature_deep_anom,69.67458578338189,145
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,36.15197058295216,146
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_mid + EKE_deep,48.11123063956376,147
 Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,64.07461688316059,148
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom + temperature_deep_anom,43.15827895700257,149
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,82.86064387085497,150
-Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,41.09108726280571,151
+Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_deep,49.4298108287634,151
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,86.40912049273184,152
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,47.29231424951885,153
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_deep,58.31223013989848,154
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_deep,73.61359985528775,155
+Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom + EKE_deep,84.5142928034734,155
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,51.85881552191513,156
 Pm,EI,stage3_selection,EKE_mid + EKE_deep,52.1968335296669,157
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,63.957965869750744,158
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,55.247741664743124,159
-Pm,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,79.51974964118614,160
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,87.06893595890584,160
 Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,64.07461688316059,161
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,61.483344023150366,162
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,78.07681122268254,163
-Pm,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_mid,74.31017960129263,164
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_mid,81.20766956040815,164
 Pm,EI,stage3_selection,FSLE + temperature_deep_anom,48.05454787722391,165
 Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,82.8687452367655,166
 Pm,EI,stage3_selection,temperature_mid_anom,39.44251689674366,167
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_deep,73.61359985528775,168
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,88.97249768664554,169
+Pm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom + EKE_deep,84.5142928034734,168
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_mid,93.30723046603704,169
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom,66.86238944947169,170
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,79.61992225794606,171
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,82.03619144111855,172
@@ -177,14 +177,14 @@ Pm,EI,stage3_selection,temperature_deep_anom,14.421321585150674,174
 Pm,EI,stage3_selection,EKE_mid,43.406066205121796,175
 Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom,66.6179703533895,176
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,40.104604201109105,177
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_mid,67.32678232399844,178
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,56.24513102456359,179
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,87.39195793407569,180
+Pm,EI,stage3_selection,fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_mid,73.96027481233136,178
+Pm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + temperature_deep_anom,71.62034780462976,179
+Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_deep_anom + EKE_deep,93.527657377768,180
 Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom,40.395890155292555,181
 Pm,EI,stage3_selection,FSLE + EKE_mid + EKE_deep,73.41851462193547,182
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,61.483344023150366,183
-Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,78.87089204676784,184
-Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid + EKE_deep,72.91850507800005,185
+Pm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_mid,87.44562580000041,184
+Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid + EKE_deep,77.02009899203152,185
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,84.6539282058018,186
 Pm,EI,stage3_selection,temperature_deep_anom + EKE_mid,59.58374323459954,187
 Pm,EI,stage3_selection,temperature_mid_anom + EKE_mid,79.1193502049105,188
@@ -192,7 +192,7 @@ Pm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,65.620780320087
 Pm,EI,stage3_selection,EKE_mid + EKE_deep,52.1968335296669,190
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,54.328080543340874,191
 Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,53.3542256726833,192
-Pm,EI,stage3_selection,temperature_mid_anom + temperature_deep_anom + EKE_deep,88.50367453775931,193
+Pm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + temperature_deep_anom + EKE_deep,93.33282346112327,193
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,78.00649819371532,194
 Pm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_deep,52.591471517524845,195
 Pm,EI,stage3_selection,temperature_mid_anom,39.55096371354427,196
@@ -401,248 +401,248 @@ Pm,CI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + temperature_d
 Pm,CI,stage3_selection,mixed_layer_anom + EKE_mid,33.67318851775046,198
 Pm,CI,stage3_selection,FSLE + temperature_mid_anom,26.915797509727636,199
 Pm,CI,stage3_selection,temperature_deep_anom + EKE_mid,22.962983384247828,200
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,77.22745136667861,0
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,83.67718205723175,0
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,62.24336897556275,1
-Gm,EI,stage3_selection,mixed_layer_anom + EKE_mid,54.416215396624466,2
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,26.565019495949883,3
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_mid,67.93480329923906,2
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + EKE_mid,52.15901610250575,3
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,72.5846027490179,4
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,65.52320173301997,5
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,76.64264104558927,6
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,70.94812580168741,7
-Gm,EI,stage3_selection,FSLE + fsle_orient,67.48214237566224,8
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,82.82686529437025,7
+Gm,EI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom,82.01609915554485,8
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,50.93818925694988,9
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,52.99201544624618,10
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,59.5564218090385,10
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,83.98892385013579,11
-Gm,EI,stage3_selection,FSLE + mixed_layer_anom,44.49958541222261,12
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + EKE_mid,59.573437894097914,12
 Gm,EI,stage3_selection,temperature_mid_anom,55.14843329625568,13
 Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom,46.47741226491189,14
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,65.00256666917892,15
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,74.87334011621601,15
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,71.24442549684684,16
 Gm,EI,stage3_selection,temperature_mid_anom,55.64471024305564,17
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,47.879917614684864,18
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,56.86127403704039,19
+Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,55.24600238208599,18
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,74.32261314073136,19
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,73.2411490734791,20
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,69.65544809516878,21
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,73.72073618096648,22
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,80.64780378202526,23
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,57.08522101190915,24
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,55.589400681536105,25
-Gm,EI,stage3_selection,mixed_layer_anom,41.0740448221269,26
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,64.54033177504954,25
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,64.57748529847127,26
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,85.22980630730686,27
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,54.10338236112805,28
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,62.496239915451746,28
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,65.42172891829108,29
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,59.06705249317691,30
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,77.49628341798986,30
 Gm,EI,stage3_selection,temperature_mid_anom,70.68868441918134,31
-Gm,EI,stage3_selection,temperature_mid_anom,79.07059429513613,32
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,85.62250437582854,32
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,78.94533020458321,33
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,83.25793314814281,34
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,73.61098318162243,35
+Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,88.17846037826395,34
+Gm,EI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + temperature_mid_anom,83.82038027343319,35
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,49.34416157128359,36
-Gm,EI,stage3_selection,FSLE,19.979803034310727,37
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,83.35344109284577,38
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,51.367016142819736,37
+Gm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,85.87328583566536,38
 Gm,EI,stage3_selection,FSLE + temperature_surface_anom,67.41587729464463,39
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,75.94213962150909,40
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,58.48156505394132,41
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,66.32763018630042,42
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,53.103775139988386,43
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom,84.66236913576006,40
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,65.21786472338871,41
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,72.4998006429312,42
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + EKE_mid,76.55661678973651,43
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,75.9259546715489,44
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,73.90043594903095,45
-Gm,EI,stage3_selection,FSLE + mixed_layer_anom,71.50195533850773,46
-Gm,EI,stage3_selection,mixed_layer_anom,52.50122676338913,47
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,46.11932284013455,48
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,79.61099582208624,49
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,82.66340024495345,50
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,40.45754905713885,51
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + EKE_mid,82.84183998036364,46
+Gm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_mid_anom,83.99429477536631,47
+Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,65.75318146763047,48
+Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,84.25817012408467,49
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,89.7096808810627,50
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,82.74569825566373,51
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,78.4137692019824,52
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,65.48065956602323,53
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,78.95180159112817,53
 Gm,EI,stage3_selection,temperature_mid_anom,55.02901054187613,54
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,78.93660699065613,55
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,52.01445024569369,56
-Gm,EI,stage3_selection,temperature_surface_anom,56.00292046051594,57
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,46.62047761847538,58
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,77.3036977745118,59
+Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,85.56031473698212,55
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,65.32910800582555,56
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + EKE_mid,74.50128165127119,57
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,54.89020015144999,58
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,86.51194054050293,59
 Gm,EI,stage3_selection,mixed_layer_anom,55.1009281356521,60
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,78.9293898899863,61
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,52.848984390552765,62
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,38.24121458836726,63
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,64.13061022407106,62
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,69.37892133911834,63
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,83.0277414185299,64
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,74.26401404831799,65
-Gm,EI,stage3_selection,FSLE + mixed_layer_anom,54.630979811311676,66
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,82.98784181763666,66
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,66.95679122448327,67
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,46.42782471899647,68
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,87.66131154409291,69
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,63.25720119979861,70
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom + EKE_mid,68.2399506260564,68
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,92.68704018137525,69
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,73.7129216541285,70
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,72.22794479716781,71
-Gm,EI,stage3_selection,mixed_layer_anom,52.50122676338913,72
-Gm,EI,stage3_selection,FSLE + EKE_mid,65.5498534342284,73
+Gm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_mid_anom,83.99429477536631,72
+Gm,EI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + EKE_mid,85.5131266552243,73
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,63.59393854057341,74
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,64.14211272887304,75
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,71.43359166185327,76
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,74.08978510088696,77
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,39.9210758110832,78
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,53.908015055853106,78
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,79.14136281755923,79
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,63.25720119979861,80
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,75.52966172278978,81
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,73.7129216541285,80
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,81.9881297719363,81
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,74.08978510088696,82
 Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,84.05360675839475,83
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,73.62238586076677,84
 Gm,EI,stage3_selection,temperature_mid_anom,46.86265009477665,85
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,70.28997297365747,86
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,78.548442452421,87
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,69.45580031351489,88
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,60.499981676778845,89
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,73.2303207969503,90
-Gm,EI,stage3_selection,temperature_mid_anom,79.07059429513613,91
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,56.19546130704776,92
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,70.67488917401815,93
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,76.99942330149197,86
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,84.98880303197272,87
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,75.21708148318427,88
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,66.54095362417465,89
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,77.76855056556413,90
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,85.62250437582854,91
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,67.69310276488773,92
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,81.2823199415505,93
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,79.1719629810551,94
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,69.59003108717441,95
-Gm,EI,stage3_selection,FSLE,19.979803034310727,96
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,50.59051578358178,97
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,86.75948047937615,95
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,51.367016142819736,96
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,79.60186062246605,97
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,92.29142391895616,98
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,85.24795585155228,99
+Gm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_mid_anom,93.05420700684289,99
 Gm,EI,stage3_selection,temperature_mid_anom,67.68004793352247,100
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,70.94812580168741,101
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,77.19793966385797,102
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,43.9011010657704,103
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,58.0604489370932,104
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,82.82686529437025,101
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom,86.42493357091857,102
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,75.89636663086281,103
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,68.5707458348962,104
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,74.59967335478368,105
 Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom,57.828007023188974,106
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,72.91832104013768,107
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,55.247902671216075,108
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,81.30050537234612,108
 Gm,EI,stage3_selection,temperature_surface_anom,39.933977917525745,109
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,84.75767537894376,110
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,45.772130628693255,111
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,59.93697916473736,112
 Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,66.25801187150671,113
 Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,78.88313465086117,114
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,54.47327756922974,115
-Gm,EI,stage3_selection,mixed_layer_anom,51.2374106204711,116
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,64.61313396675192,117
-Gm,EI,stage3_selection,mixed_layer_anom,51.2374106204711,118
+Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,73.16753702935517,115
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,75.34189278604198,116
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,84.89459243470118,117
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,75.34189278604198,118
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,61.745319588248684,119
-Gm,EI,stage3_selection,temperature_surface_anom,50.83643609997647,120
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,80.78936656566643,121
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,61.88559306554703,122
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,86.93130765250594,123
-Gm,EI,stage3_selection,mixed_layer_anom,52.50122676338913,124
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,76.7816066864901,125
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,77.01593876221797,120
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,84.3424259914257,121
+Gm,EI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,68.87744489562542,122
+Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,71.97268300380401,123
+Gm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_mid_anom,83.99429477536631,124
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,82.03328915911428,125
 Gm,EI,stage3_selection,mixed_layer_anom + EKE_mid,68.96232408536792,126
-Gm,EI,stage3_selection,temperature_surface_anom,39.904168993085854,127
+Gm,EI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + EKE_mid,72.51252715692243,127
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,47.95803836294679,128
 Gm,EI,stage3_selection,temperature_surface_anom,56.26227490096984,129
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,64.80321289984194,130
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,76.23764147211226,130
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,56.9589393021304,131
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,58.38179119553569,132
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom,65.25036335285522,132
 Gm,EI,stage3_selection,temperature_mid_anom,52.736822033285534,133
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,78.09511415587242,134
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,55.9279108990157,135
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,80.77780563910176,136
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,77.17361531510946,137
-Gm,EI,stage3_selection,FSLE + mixed_layer_anom,70.84557918055283,138
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom,60.13903955376888,135
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,83.8962705573664,136
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,78.64483216739698,137
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + EKE_mid,80.06923039125607,138
 Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,71.00022308317322,139
 Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,66.88733544976822,140
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,72.85482331994706,141
-Gm,EI,stage3_selection,FSLE + EKE_mid,44.299308887476045,142
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,58.44358644838237,143
-Gm,EI,stage3_selection,mixed_layer_anom + EKE_mid,79.58757419955414,144
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom + EKE_mid,87.09710253669219,141
+Gm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + EKE_mid,82.6455817280479,142
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,74.65334686068248,143
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_mid,81.3655836880642,144
 Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,73.78462103262699,145
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,60.74527113784779,146
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,72.4647407515959,146
 Gm,EI,stage3_selection,temperature_mid_anom,55.42720353484272,147
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,65.48065956602323,148
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,60.634903790480074,149
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,78.95180159112817,148
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,68.5863760044351,149
 Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom,75.94694847738738,150
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,60.43129690858555,151
 Gm,EI,stage3_selection,temperature_mid_anom,64.19820804497019,152
-Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom,77.08958075663949,153
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,81.77324865785856,153
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,63.77690217784247,154
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,82.59153712688638,155
 Gm,EI,stage3_selection,temperature_mid_anom,72.49063990364336,156
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,67.84010157978034,157
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,75.16994256626445,158
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,66.42016457605267,159
+Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom + EKE_mid,94.13758870785294,157
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,82.00413911589726,158
+Gm,EI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,73.33806698212847,159
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,83.49653980975904,160
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,87.03305098920332,161
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,70.82408245025465,162
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,75.09415759910003,163
+Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,78.18322653003908,163
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,59.21519313965139,164
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,54.86895841651865,165
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,74.11435957715649,166
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,63.25720119979861,167
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,86.24893880447995,166
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,73.7129216541285,167
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,71.84116268018491,168
 Gm,EI,stage3_selection,FSLE + temperature_mid_anom,48.784853022005365,169
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,38.887277819126524,170
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,79.64514586997477,171
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,38.600949446740174,172
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,55.77303244548028,170
+Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,86.18055485914367,171
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,74.7721944920334,172
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,83.22886878065938,173
-Gm,EI,stage3_selection,FSLE + EKE_mid,49.788438759476165,174
+Gm,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + EKE_mid,82.4414273228783,174
 Gm,EI,stage3_selection,temperature_mid_anom,55.14843329625568,175
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,73.26562897492909,176
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,78.906640869288,176
 Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,78.94533020458321,177
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,77.19808974209556,178
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom,64.80321289984194,179
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,62.795967504262585,180
+Gm,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,84.39588107721806,178
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,76.23764147211226,179
+Gm,EI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + temperature_mid_anom,79.17349661743893,180
 Gm,EI,stage3_selection,temperature_mid_anom,67.24955134019093,181
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,54.85537359695882,182
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,66.5984780957198,183
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,63.20957007868893,182
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,76.01770800555026,183
 Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,79.23711141497665,184
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,74.20609549600297,185
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,75.88716390313513,185
 Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,75.78713814697899,186
 Gm,EI,stage3_selection,fsle_orient + temperature_surface_anom,60.67699279600729,187
-Gm,EI,stage3_selection,temperature_surface_anom,58.02581026537166,188
-Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom,75.94213962150909,189
-Gm,EI,stage3_selection,FSLE + temperature_surface_anom,60.63350259404935,190
-Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,79.89568819607351,191
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,70.7156821464981,188
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom,84.66236913576006,189
+Gm,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,71.91630656276044,190
+Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,76.69075723839643,191
 Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,70.83752408951763,192
 Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,38.447861040565726,193
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,69.64021249707383,194
-Gm,EI,stage3_selection,temperature_surface_anom + temperature_mid_anom,55.87120245721232,195
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,77.14009748454835,194
+Gm,EI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,66.43468467002978,195
 Gm,EI,stage3_selection,temperature_mid_anom + EKE_mid,77.18719362943682,196
-Gm,EI,stage3_selection,temperature_mid_anom,79.07059429513613,197
-Gm,EI,stage3_selection,FSLE + temperature_mid_anom,73.2303207969503,198
-Gm,EI,stage3_selection,temperature_mid_anom,51.645194955692105,199
-Gm,EI,stage3_selection,temperature_surface_anom + EKE_mid,71.93623708238941,200
+Gm,EI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,85.62250437582854,197
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,77.76855056556413,198
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,70.02184272456373,199
+Gm,EI,stage3_selection,FSLE + temperature_mid_anom,67.69371720450013,200
 Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,55.732069599741905,0
-Gm,KGI,stage3_selection,FSLE,15.57379396287961,1
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,38.352196443230135,1
 Gm,KGI,stage3_selection,temperature_mid_anom,32.123282212345586,2
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,33.57674151096376,3
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,39.9895180583614,4
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,42.316195986587566,3
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,48.698320970768435,4
 Gm,KGI,stage3_selection,FSLE + fsle_orient,44.652657499179575,5
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,48.064690513101,6
 Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,31.620577820023456,7
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,26.389243617397128,8
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,38.588716888882665,8
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,41.922582152361166,9
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,36.32732492289282,10
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,28.098624883067153,11
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,44.37489051366874,11
 Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,38.99088963211594,12
 Gm,KGI,stage3_selection,,0,13
 Gm,KGI,stage3_selection,temperature_surface_anom,16.352817865626555,14
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,46.39121920661404,15
-Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom,44.17452180470135,16
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,58.19889463896089,15
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,53.895619759123136,16
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,42.41509240094465,17
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,36.38926862999123,18
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,43.159420776482314,18
 Gm,KGI,stage3_selection,temperature_mid_anom,42.072327958054316,19
-Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,45.61432577744365,20
+Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,58.900180237370336,20
 Gm,KGI,stage3_selection,temperature_mid_anom,43.05013644859393,21
 Gm,KGI,stage3_selection,temperature_mid_anom,48.61748365676524,22
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,32.19971830078301,23
+Gm,KGI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + temperature_mid_anom,45.91969302191446,23
 Gm,KGI,stage3_selection,FSLE + fsle_orient,49.77473603706082,24
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,39.08963430279252,25
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,33.10013066804258,26
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom + EKE_mid,62.80840904337257,26
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,55.48802381318507,27
 Gm,KGI,stage3_selection,temperature_surface_anom,20.5538829619791,28
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,27.79738582960332,29
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,48.116644268654255,30
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,58.364633810478054,30
 Gm,KGI,stage3_selection,temperature_mid_anom,30.914590505715868,31
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,30.38794947427602,32
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,39.26729779270487,32
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,62.77097376470022,33
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,49.75895461673042,34
-Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,52.34336167544653,35
+Gm,KGI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_mid,71.88370333354544,35
 Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,37.691304391101774,36
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,42.41509240094465,37
 Gm,KGI,stage3_selection,temperature_mid_anom,40.76438192458752,38
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,40.990612320048484,39
-Gm,KGI,stage3_selection,fsle_orient + mixed_layer_anom,30.819552054486827,40
+Gm,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom,41.545629604253406,40
 Gm,KGI,stage3_selection,temperature_mid_anom,44.392091244750105,41
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,43.120399507011726,42
 Gm,KGI,stage3_selection,temperature_mid_anom,34.77561808195328,43
@@ -653,56 +653,56 @@ Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,33.01330028218305,47
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,60.61687557622164,48
 Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,45.6953289610497,49
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,49.14786418800749,50
-Gm,KGI,stage3_selection,FSLE + EKE_mid,59.53318331029773,51
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,38.97662884636935,52
-Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,20.53617607119815,53
+Gm,KGI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,67.60802409423489,51
+Gm,KGI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + temperature_mid_anom,56.669237365454215,52
+Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,35.88630742225874,53
 Gm,KGI,stage3_selection,temperature_mid_anom,47.61806741816329,54
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,23.603818387745907,55
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,35.92148471246264,56
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,45.0842704042256,56
 Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,46.82664371601292,57
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,32.700223336539636,58
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,33.27049958375628,59
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,19.700337426681326,60
 Gm,KGI,stage3_selection,temperature_mid_anom,50.64416978242555,61
 Gm,KGI,stage3_selection,temperature_mid_anom,18.835415501150365,62
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,24.104710790046756,63
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,40.01657981555671,63
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,34.788463374660026,64
 Gm,KGI,stage3_selection,temperature_mid_anom,37.50302965658371,65
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,28.606789686129385,66
 Gm,KGI,stage3_selection,temperature_mid_anom,48.53238024116006,67
 Gm,KGI,stage3_selection,temperature_mid_anom,42.23899767427399,68
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,32.4534129985277,69
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,42.61971701837269,69
 Gm,KGI,stage3_selection,temperature_mid_anom,26.09557407286866,70
 Gm,KGI,stage3_selection,temperature_surface_anom,24.6201191790852,71
 Gm,KGI,stage3_selection,temperature_surface_anom,23.58112055679413,72
 Gm,KGI,stage3_selection,mixed_layer_anom,25.068293000363738,73
-Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,40.566022653614766,74
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,33.230932160696646,75
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,55.360766063085556,76
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,56.27813499585276,74
+Gm,KGI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,68.01747187490538,75
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,62.112760551522165,76
 Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,56.079675622515055,77
-Gm,KGI,stage3_selection,FSLE,24.88081233682023,78
+Gm,KGI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,42.51983548345793,78
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,47.34237406223362,79
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,35.972717281915905,80
 Gm,KGI,stage3_selection,EKE_mid,9.186684847969264,81
-Gm,KGI,stage3_selection,FSLE + EKE_mid,52.57350864694924,82
+Gm,KGI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + EKE_mid,73.31518636957783,82
 Gm,KGI,stage3_selection,temperature_mid_anom,25.449166608577826,83
-Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,43.414032185108056,84
-Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,31.514972316090876,85
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,52.00266453095329,86
-Gm,KGI,stage3_selection,fsle_orient + EKE_mid,53.7374464529852,87
-Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,64.24115530450514,88
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,48.70498770286035,84
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,62.549111757275035,85
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,60.20827369108584,86
+Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,58.8262898019773,87
+Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,68.88935862541355,88
 Gm,KGI,stage3_selection,temperature_surface_anom,25.416539893621792,89
 Gm,KGI,stage3_selection,fsle_orient + mixed_layer_anom,43.35543372127426,90
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,40.28617210093426,91
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,42.791594722154905,92
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,56.89231700922679,92
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,57.44590649297548,93
-Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,42.02388336299728,94
-Gm,KGI,stage3_selection,temperature_surface_anom,20.901754209408523,95
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,50.93538107010439,94
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,61.76272868849465,95
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,49.41093145383261,96
 Gm,KGI,stage3_selection,temperature_mid_anom,28.02378440782621,97
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,40.949068264491494,98
 Gm,KGI,stage3_selection,temperature_surface_anom,27.13331093131438,99
-Gm,KGI,stage3_selection,mixed_layer_anom + EKE_mid,59.47040675457595,100
+Gm,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom + EKE_mid,72.07157746459559,100
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,53.462320825050966,101
 Gm,KGI,stage3_selection,temperature_mid_anom,39.62195672434115,102
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,23.603818387745907,103
@@ -718,25 +718,25 @@ Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,55.48802
 Gm,KGI,stage3_selection,fsle_orient + mixed_layer_anom,44.57981050406091,113
 Gm,KGI,stage3_selection,temperature_surface_anom,34.285331563735845,114
 Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,39.64713816355614,115
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,61.334170100836474,116
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom + EKE_mid,75.80247902841168,116
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,59.61196865815932,117
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,29.889162292329306,118
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,57.158355082709946,119
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,53.767539821414125,120
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,26.449876881258426,121
-Gm,KGI,stage3_selection,FSLE + EKE_mid,61.31494526909823,122
+Gm,KGI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,67.94193802567825,122
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,39.945041439004875,123
 Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom,52.46366115083647,124
-Gm,KGI,stage3_selection,FSLE + mixed_layer_anom,36.514766020828915,125
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,44.03037138946876,125
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,50.59520672348924,126
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,30.229548289051145,127
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,39.177397899536835,127
 Gm,KGI,stage3_selection,mixed_layer_anom + EKE_mid,41.845160661092685,128
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,60.15229616987414,129
-Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,46.84126637184487,130
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,41.916177096108626,131
+Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom + EKE_mid,51.99612126150951,130
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,45.47262717384514,131
 Gm,KGI,stage3_selection,temperature_mid_anom,38.854260685601716,132
 Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,38.99088963211594,133
-Gm,KGI,stage3_selection,mixed_layer_anom + EKE_mid,35.93102077701913,134
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,40.88444385540324,134
 Gm,KGI,stage3_selection,temperature_mid_anom,52.466965305156386,135
 Gm,KGI,stage3_selection,temperature_mid_anom,41.442369325935516,136
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,58.11680797253982,137
@@ -745,80 +745,80 @@ Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,42.082223299
 Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,54.001282400732464,140
 Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,46.82664371601292,141
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,23.603818387745907,142
-Gm,KGI,stage3_selection,mixed_layer_anom + EKE_mid,48.2209554669378,143
-Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,38.50827927949967,144
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,58.65336253752152,143
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,43.90027535578282,144
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,31.69531384724829,145
 Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom,51.389170942752116,146
-Gm,KGI,stage3_selection,temperature_surface_anom,18.511380267673488,147
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,40.310098473821924,147
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,49.75895461673042,148
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,35.42516435419499,149
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,53.15429181659881,149
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,45.18345462711474,150
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,45.344435128817445,151
 Gm,KGI,stage3_selection,temperature_mid_anom,44.11421093844562,152
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,61.387032938365195,153
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,45.383975405112324,154
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,53.41012579445895,154
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,43.243276954032595,155
-Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom,44.35311692089265,156
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + EKE_mid,56.88576944909401,156
 Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,53.24937881459162,157
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,44.697783276767225,158
-Gm,KGI,stage3_selection,fsle_orient + mixed_layer_anom,38.57708330190689,159
+Gm,KGI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_mid,50.701539978436884,159
 Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,54.65089747247024,160
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,41.19846336435279,161
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,44.840580531466316,162
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,51.45621326693838,163
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,49.66793111744893,162
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + EKE_mid,67.99065294928849,163
 Gm,KGI,stage3_selection,temperature_surface_anom,31.877540015001337,164
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,21.86032302875473,165
 Gm,KGI,stage3_selection,temperature_surface_anom,23.021963607432937,166
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,38.96726881431258,167
 Gm,KGI,stage3_selection,temperature_mid_anom,40.76438192458752,168
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,52.00266453095329,169
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,60.20827369108584,169
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,49.6745804529547,170
-Gm,KGI,stage3_selection,fsle_orient + EKE_mid,55.190375134973365,171
+Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,60.59119198803816,171
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,55.85410879971384,172
 Gm,KGI,stage3_selection,temperature_surface_anom,35.65147105106114,173
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,48.083418700572764,174
 Gm,KGI,stage3_selection,fsle_orient + temperature_surface_anom,31.620577820023456,175
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,57.39187321928074,176
-Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,32.46847843455075,177
+Gm,KGI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,59.98648940757286,177
 Gm,KGI,stage3_selection,temperature_mid_anom,41.269720744047234,178
-Gm,KGI,stage3_selection,mixed_layer_anom,30.99369628570733,179
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,45.632924530978904,179
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,51.2226441764198,180
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,41.487283736490824,181
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,46.99742101614917,182
-Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,39.22355031958411,183
-Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,46.99742101614917,184
-Gm,KGI,stage3_selection,temperature_surface_anom,19.686579103287123,185
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,53.34917232337847,182
+Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,57.736224736801724,183
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,53.34917232337847,184
+Gm,KGI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,56.256365389299305,185
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,43.168630152296146,186
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,33.7086149710487,187
 Gm,KGI,stage3_selection,FSLE + temperature_surface_anom,31.301725640362974,188
 Gm,KGI,stage3_selection,temperature_mid_anom,26.09557407286866,189
 Gm,KGI,stage3_selection,temperature_surface_anom,23.10161439803526,190
 Gm,KGI,stage3_selection,temperature_surface_anom + EKE_mid,49.36386617715213,191
-Gm,KGI,stage3_selection,FSLE + fsle_orient,34.91772389737255,192
+Gm,KGI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom,49.25651300467126,192
 Gm,KGI,stage3_selection,FSLE + temperature_mid_anom,36.7466613000299,193
 Gm,KGI,stage3_selection,temperature_surface_anom + temperature_mid_anom,51.00516708069359,194
 Gm,KGI,stage3_selection,fsle_orient + temperature_mid_anom,37.16488534310651,195
 Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom,46.132273353059674,196
 Gm,KGI,stage3_selection,temperature_surface_anom,38.328256119933926,197
 Gm,KGI,stage3_selection,mixed_layer_anom + temperature_mid_anom,60.96369172342004,198
-Gm,KGI,stage3_selection,FSLE + mixed_layer_anom,43.18623088371328,199
+Gm,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom,51.613812672009665,199
 Gm,KGI,stage3_selection,temperature_mid_anom + EKE_mid,56.13192031090166,200
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,53.40341844848568,0
-Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom,73.71093639069097,1
-Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom,74.25724295622041,2
-Gm,CI,stage3_selection,temperature_surface_anom,33.8518924588389,3
-Gm,CI,stage3_selection,EKE_mid,37.62884498078112,4
+Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom,64.05006208651749,0
+Gm,CI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_surface_anom,85.27759012775334,1
+Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom,76.14954446402012,2
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,58.58591415759976,3
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,65.42618526392413,4
 Gm,CI,stage3_selection,FSLE + temperature_surface_anom,45.396022478650785,5
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,47.76514787512589,6
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,54.14267564996913,7
-Gm,CI,stage3_selection,FSLE + EKE_mid,50.573974795691775,8
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom + EKE_mid,75.28175394013282,7
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + EKE_mid,84.83652906378597,8
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,71.28402988945244,9
 Gm,CI,stage3_selection,FSLE + EKE_mid,46.226484444952916,10
 Gm,CI,stage3_selection,EKE_mid,63.16966323009164,11
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,63.530663779197226,12
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,75.19928615263078,12
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,54.606359982252826,13
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,45.09076739769383,14
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,41.92464001949148,15
+Gm,CI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + temperature_mid_anom + EKE_mid,82.64727484572236,15
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,69.45343521966933,16
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,72.2646401537159,17
 Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom,71.10437454190163,18
@@ -827,75 +827,75 @@ Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,56.09449211565326,20
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,64.23618838916393,21
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,54.221078720164186,22
 Gm,CI,stage3_selection,fsle_orient + EKE_mid,63.8138885101991,23
-Gm,CI,stage3_selection,FSLE + EKE_mid,54.14508192659504,24
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,42.98633821672633,25
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,36.21917962725041,26
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,53.432096571392165,27
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom + EKE_mid,78.47691754598874,24
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + EKE_mid,56.73083623650121,25
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,48.94837248693917,26
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,62.81938541806914,27
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,41.28646697863472,28
-Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom,47.21777948182056,29
-Gm,CI,stage3_selection,temperature_mid_anom,58.69711682628095,30
+Gm,CI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + temperature_mid_anom,64.23464500216404,29
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,71.66303246857458,30
 Gm,CI,stage3_selection,mixed_layer_anom + EKE_mid,69.4373590194422,31
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,58.138084103681976,32
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,78.82417776463237,33
-Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom,60.285930355919085,34
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,85.66710930622125,33
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + EKE_mid,69.43852927640864,34
 Gm,CI,stage3_selection,FSLE,36.196552256301764,35
 Gm,CI,stage3_selection,temperature_mid_anom,60.96652737133251,36
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,81.48189688956413,37
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + EKE_mid,87.1915719408548,37
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,59.01552764820968,38
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,52.190907914922704,39
 Gm,CI,stage3_selection,FSLE + temperature_surface_anom,45.91969955041485,40
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,53.58677392512892,41
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,61.55529319423272,41
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,64.60077380145299,42
-Gm,CI,stage3_selection,temperature_mid_anom,21.418061940911,43
-Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,63.64676758290142,44
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,75.45469595080112,45
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,55.114205341837334,43
+Gm,CI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,74.45935805487697,44
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,82.11096679913425,45
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,67.64745877061038,46
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,48.5869675760403,47
 Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom,59.76696968940679,48
-Gm,CI,stage3_selection,temperature_mid_anom,54.69807726415286,49
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,63.650237742896095,50
+Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,72.39351114471924,49
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,79.83658347552593,50
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,72.2646401537159,51
-Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,31.27002371218241,52
+Gm,CI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,63.93827601095644,52
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,38.261371444927896,53
-Gm,CI,stage3_selection,fsle_orient + EKE_mid,58.17214852899954,54
-Gm,CI,stage3_selection,fsle_orient,42.90986427091423,55
-Gm,CI,stage3_selection,FSLE + EKE_mid,45.45923230553717,56
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + EKE_mid,72.75656557358452,54
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + EKE_mid,63.113771646282636,55
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + EKE_mid,70.19911982670784,56
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,63.95466586514079,57
 Gm,CI,stage3_selection,FSLE + temperature_surface_anom,64.61569691476632,58
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,57.30503581275077,59
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,34.06968643551805,60
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,37.3898474202883,61
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,48.91020630832623,60
+Gm,CI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,71.32074402616051,61
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,64.0886540735419,62
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,66.03140513941355,63
-Gm,CI,stage3_selection,mixed_layer_anom + EKE_mid,59.194741747830385,64
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,76.44164332605338,64
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,56.75812667346919,65
 Gm,CI,stage3_selection,temperature_mid_anom,35.936048998654734,66
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,72.81019216200785,67
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,58.37768145123766,68
-Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom,63.74516880497914,69
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,77.31035608425488,68
+Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,73.23824625067424,69
 Gm,CI,stage3_selection,mixed_layer_anom + EKE_mid,69.4373590194422,70
-Gm,CI,stage3_selection,FSLE + temperature_surface_anom,64.51710826601781,71
-Gm,CI,stage3_selection,temperature_mid_anom,31.7383082043181,72
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,75.21189909312659,71
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,47.06933228401083,72
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,48.91948549677136,73
 Gm,CI,stage3_selection,FSLE,52.18274801273915,74
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,69.700079414095,75
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,52.01083753978995,76
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,68.89525453129235,76
 Gm,CI,stage3_selection,FSLE + EKE_mid,70.89305742804643,77
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,54.14267564996913,78
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom + EKE_mid,75.28175394013282,78
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,70.17597751477162,79
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,58.114390950525404,80
-Gm,CI,stage3_selection,temperature_mid_anom,42.30220254332565,81
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,61.05853548361976,81
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,62.93396393482671,82
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,49.046115484764805,83
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,53.560376473455904,84
 Gm,CI,stage3_selection,temperature_mid_anom,56.96719671553745,85
-Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,28.103845514341074,86
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,54.885200130169935,86
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,60.40183048337059,87
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,51.30752035823466,88
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,61.76900143937036,89
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,72.71579823634225,90
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,66.68484438893216,91
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,56.44626320077566,92
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,74.87579168132082,91
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,68.35810857273367,92
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,69.81293704310126,93
 Gm,CI,stage3_selection,FSLE + EKE_mid,66.11335894403645,94
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,57.804434462987096,95
@@ -903,17 +903,17 @@ Gm,CI,stage3_selection,FSLE + temperature_surface_anom,63.89249992034315,96
 Gm,CI,stage3_selection,temperature_mid_anom,48.371456657257056,97
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,65.52472375448713,98
 Gm,CI,stage3_selection,FSLE,35.30852202229327,99
-Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom,63.23584312009295,100
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,73.6602001556544,100
 Gm,CI,stage3_selection,FSLE + fsle_orient,52.826451117467855,101
-Gm,CI,stage3_selection,FSLE + temperature_surface_anom,47.84912240661531,102
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,62.182548090435354,102
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,57.908222009682135,103
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,67.8498526251932,104
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,56.75812667346919,105
-Gm,CI,stage3_selection,FSLE + temperature_surface_anom,33.31184412938538,106
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,55.58559225151778,107
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,65.07011805052865,108
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,59.13321494889724,106
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,63.8524930586832,107
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom,82.44835624767217,108
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,64.66190027057334,109
-Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom,64.31952311387974,110
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,72.23882835809275,110
 Gm,CI,stage3_selection,FSLE + EKE_mid,71.95543669864728,111
 Gm,CI,stage3_selection,FSLE + temperature_surface_anom,45.62829136616031,112
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,43.74231900987115,113
@@ -923,9 +923,9 @@ Gm,CI,stage3_selection,temperature_mid_anom,30.244524291306206,116
 Gm,CI,stage3_selection,temperature_mid_anom,60.546393896934745,117
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,66.46181770645286,118
 Gm,CI,stage3_selection,temperature_surface_anom,57.96712488988918,119
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,76.67173437657843,120
-Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom,70.2825250064318,121
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,78.82417776463237,122
+Gm,CI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,82.59738414270734,120
+Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_mid_anom,74.69506906993954,121
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,85.66710930622125,122
 Gm,CI,stage3_selection,FSLE + mixed_layer_anom,65.79643313946144,123
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,71.28402988945244,124
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,55.54319386835023,125
@@ -935,78 +935,78 @@ Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,50.0115059611377,128
 Gm,CI,stage3_selection,FSLE + temperature_surface_anom,68.3462996651885,129
 Gm,CI,stage3_selection,temperature_mid_anom,37.61195154306855,130
 Gm,CI,stage3_selection,EKE_mid,66.35288480043504,131
-Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom,61.430720168770115,132
+Gm,CI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_mid,78.32699775699012,132
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,42.89720127920898,133
 Gm,CI,stage3_selection,fsle_orient + EKE_mid,64.84605789249555,134
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,83.25882521757624,135
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,61.76900143937036,136
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,58.494523108968856,137
+Gm,CI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,65.86117226082831,137
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,52.780584951326816,138
 Gm,CI,stage3_selection,temperature_mid_anom,36.14621838185759,139
-Gm,CI,stage3_selection,fsle_orient,61.400886151035806,140
+Gm,CI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_surface_anom + EKE_mid,86.67811095955226,140
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,51.064587933237405,141
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,53.6450345378083,142
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,68.12897133354976,142
 Gm,CI,stage3_selection,FSLE + temperature_surface_anom,48.370878782183816,143
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,37.0097920779414,144
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,60.328862053170575,144
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,64.23618838916393,145
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,66.8773965351065,146
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,67.01434984692382,147
+Gm,CI,stage3_selection,FSLE + fsle_orient + temperature_surface_anom + temperature_mid_anom,85.73843617482862,146
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,75.97002587344517,147
 Gm,CI,stage3_selection,FSLE + EKE_mid,73.2770224621378,148
-Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom,65.1355987401687,149
+Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,78.99383703884466,149
 Gm,CI,stage3_selection,temperature_surface_anom,55.351829980583176,150
 Gm,CI,stage3_selection,fsle_orient + EKE_mid,58.05629599103841,151
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,68.8888526798856,152
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,65.52645429753477,153
-Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,38.7056126585401,154
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,56.72121889564041,154
 Gm,CI,stage3_selection,temperature_mid_anom,49.88392480653739,155
 Gm,CI,stage3_selection,FSLE + temperature_surface_anom,67.89505108880792,156
-Gm,CI,stage3_selection,temperature_mid_anom,36.08251122159041,157
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,76.41557874009898,158
-Gm,CI,stage3_selection,FSLE + mixed_layer_anom,60.736844352619265,159
-Gm,CI,stage3_selection,EKE_mid,35.91347106559874,160
+Gm,CI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,58.6823174104686,157
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,85.43220956701913,158
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,65.48127827624205,159
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,61.94050962608232,160
 Gm,CI,stage3_selection,FSLE + temperature_mid_anom,61.43245929539546,161
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,42.89720127920898,162
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,62.57807734822002,163
-Gm,CI,stage3_selection,EKE_mid,59.077170592977794,164
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,69.24596988344727,164
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,75.41963427163743,165
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,60.53940812366797,166
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,42.36820200807445,167
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,49.88271456840355,168
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_mid_anom + EKE_mid,71.12796836172679,167
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom + EKE_mid,70.33080775859733,168
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,55.79427575809748,169
 Gm,CI,stage3_selection,temperature_surface_anom,42.919742742561226,170
-Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,43.46349666109054,171
-Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,71.02501571991168,172
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,54.17132770441015,171
+Gm,CI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,77.17448083051755,172
 Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,60.53940812366797,173
 Gm,CI,stage3_selection,fsle_orient + EKE_mid,60.91143662274998,174
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,70.61571935021303,175
-Gm,CI,stage3_selection,FSLE + temperature_mid_anom,60.55232557550787,176
+Gm,CI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom + EKE_mid,80.96632993689245,176
 Gm,CI,stage3_selection,temperature_mid_anom,49.33665648558652,177
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,45.88996220794117,178
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,48.31218408377974,179
 Gm,CI,stage3_selection,EKE_mid,51.12350517538153,180
 Gm,CI,stage3_selection,FSLE + mixed_layer_anom,68.97045602201227,181
-Gm,CI,stage3_selection,FSLE + temperature_surface_anom,32.06831618231702,182
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,53.58677392512892,183
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,55.62197521808182,182
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,61.55529319423272,183
 Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,60.23629645703386,184
 Gm,CI,stage3_selection,temperature_surface_anom,35.63400045180849,185
 Gm,CI,stage3_selection,fsle_orient + EKE_mid,65.79738415666993,186
-Gm,CI,stage3_selection,FSLE + temperature_surface_anom,56.786511295827054,187
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + temperature_mid_anom,64.58876011427202,187
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,48.43464910905793,188
-Gm,CI,stage3_selection,temperature_mid_anom,51.6402806170128,189
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,66.97723757080425,190
+Gm,CI,stage3_selection,fsle_orient + temperature_mid_anom + EKE_mid,67.96354997348583,189
+Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,74.69986564705184,190
 Gm,CI,stage3_selection,temperature_mid_anom,62.98889634081913,191
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,32.819868976886696,192
-Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,79.71353532604817,193
-Gm,CI,stage3_selection,temperature_mid_anom + EKE_mid,61.97240149669796,194
+Gm,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + EKE_mid,86.7578974733626,193
+Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom + EKE_mid,65.45963919776845,194
 Gm,CI,stage3_selection,FSLE + EKE_mid,60.36935009584814,195
 Gm,CI,stage3_selection,temperature_surface_anom,56.34159043080912,196
-Gm,CI,stage3_selection,FSLE + temperature_surface_anom,73.42832572016927,197
-Gm,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,61.04228122621985,198
+Gm,CI,stage3_selection,FSLE + temperature_surface_anom + EKE_mid,75.01867257217391,197
+Gm,CI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_surface_anom,71.41284947112338,198
 Gm,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,47.92225169670019,199
 Gm,CI,stage3_selection,temperature_surface_anom + EKE_mid,67.8498526251932,200
 Oo,CI,stage3_selection,temperature_surface_anom + EKE_mid,26.672385216728657,0
 Oo,CI,stage3_selection,EKE_mid,24.590842481954173,1
-Oo,CI,stage3_selection,temperature_mid_anom + EKE_mid,29.341964817264753,2
+Oo,CI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,40.04799972023635,2
 Oo,CI,stage3_selection,temperature_surface_anom,15.189776466675717,3
 Oo,CI,stage3_selection,,0,4
 Oo,CI,stage3_selection,temperature_mid_anom,22.151842887490485,5
@@ -1020,18 +1020,18 @@ Oo,CI,stage3_selection,temperature_mid_anom,32.57758508969098,12
 Oo,CI,stage3_selection,FSLE + temperature_mid_anom,36.38570451908052,13
 Oo,CI,stage3_selection,temperature_surface_anom,12.203000920193855,14
 Oo,CI,stage3_selection,EKE_mid,18.871034780299794,15
-Oo,CI,stage3_selection,temperature_surface_anom + EKE_mid,28.048495760835163,16
+Oo,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,46.88549580654074,16
 Oo,CI,stage3_selection,temperature_mid_anom,13.540491010534526,17
 Oo,CI,stage3_selection,,0,18
 Oo,CI,stage3_selection,mixed_layer_anom,10.289548034625016,19
 Oo,CI,stage3_selection,temperature_mid_anom,25.740353278145818,20
 Oo,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,37.47856690953667,21
 Oo,CI,stage3_selection,fsle_orient,26.64896730110608,22
-Oo,CI,stage3_selection,fsle_orient + temperature_surface_anom,36.487995694510964,23
+Oo,CI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom,47.33676840210545,23
 Oo,CI,stage3_selection,FSLE + mixed_layer_anom,23.502839804329042,24
-Oo,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,36.28125157733517,25
+Oo,CI,stage3_selection,fsle_orient + temperature_surface_anom + temperature_mid_anom + EKE_mid,67.937776052599,25
 Oo,CI,stage3_selection,temperature_mid_anom,18.836852711083324,26
-Oo,CI,stage3_selection,EKE_mid,40.06337814502714,27
+Oo,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom + EKE_mid,60.13003308818414,27
 Oo,CI,stage3_selection,temperature_mid_anom,19.306072219880118,28
 Oo,CI,stage3_selection,,0,29
 Oo,CI,stage3_selection,FSLE + temperature_mid_anom,25.433406154593385,30
@@ -1041,15 +1041,15 @@ Oo,CI,stage3_selection,,0,33
 Oo,CI,stage3_selection,FSLE + EKE_mid,32.663283333307355,34
 Oo,CI,stage3_selection,FSLE,16.118774798875993,35
 Oo,CI,stage3_selection,,0,36
-Oo,CI,stage3_selection,EKE_mid,16.546498278612884,37
+Oo,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,47.92689658640477,37
 Oo,CI,stage3_selection,temperature_surface_anom,17.443099998557486,38
 Oo,CI,stage3_selection,temperature_surface_anom,16.12349245771874,39
-Oo,CI,stage3_selection,FSLE + mixed_layer_anom,24.35639210477995,40
+Oo,CI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,40.15237877377308,40
 Oo,CI,stage3_selection,FSLE,19.24882943900696,41
 Oo,CI,stage3_selection,,0,42
 Oo,CI,stage3_selection,FSLE + temperature_surface_anom,49.97541537956959,43
 Oo,CI,stage3_selection,EKE_mid,18.08891710152917,44
-Oo,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom,43.48933483553357,45
+Oo,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,56.306422743391174,45
 Oo,CI,stage3_selection,,0,46
 Oo,CI,stage3_selection,,0,47
 Oo,CI,stage3_selection,FSLE,18.115909788960273,48
@@ -1071,8 +1071,8 @@ Oo,CI,stage3_selection,,0,63
 Oo,CI,stage3_selection,temperature_mid_anom,13.236397105557938,64
 Oo,CI,stage3_selection,FSLE,18.144041860821236,65
 Oo,CI,stage3_selection,EKE_mid,25.5937953205786,66
-Oo,CI,stage3_selection,temperature_mid_anom + EKE_mid,40.80669136945393,67
-Oo,CI,stage3_selection,temperature_mid_anom + EKE_mid,26.597566985161446,68
+Oo,CI,stage3_selection,FSLE + temperature_mid_anom + EKE_mid,53.850004789113385,67
+Oo,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom + EKE_mid,53.49155708188565,68
 Oo,CI,stage3_selection,FSLE + mixed_layer_anom,23.56914928500349,69
 Oo,CI,stage3_selection,,0,70
 Oo,CI,stage3_selection,,0,71
@@ -1112,7 +1112,7 @@ Oo,CI,stage3_selection,FSLE,17.3978797650166,104
 Oo,CI,stage3_selection,mixed_layer_anom,19.88106551098428,105
 Oo,CI,stage3_selection,fsle_orient,31.51104049560845,106
 Oo,CI,stage3_selection,FSLE,25.243980995025968,107
-Oo,CI,stage3_selection,temperature_surface_anom + EKE_mid,28.048495760835163,108
+Oo,CI,stage3_selection,mixed_layer_anom + temperature_surface_anom + EKE_mid,46.88549580654074,108
 Oo,CI,stage3_selection,temperature_mid_anom + EKE_mid,27.536055435375495,109
 Oo,CI,stage3_selection,temperature_surface_anom,15.25059450763306,110
 Oo,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,22.742613761488272,111
@@ -1133,7 +1133,7 @@ Oo,CI,stage3_selection,temperature_mid_anom,17.86613054007384,125
 Oo,CI,stage3_selection,temperature_mid_anom,28.739775795266116,126
 Oo,CI,stage3_selection,temperature_surface_anom,24.451037567828088,127
 Oo,CI,stage3_selection,FSLE + fsle_orient,35.45454465724909,128
-Oo,CI,stage3_selection,temperature_surface_anom,17.258733308739714,129
+Oo,CI,stage3_selection,FSLE + mixed_layer_anom + temperature_surface_anom,40.37738251486769,129
 Oo,CI,stage3_selection,EKE_mid,19.948275458241945,130
 Oo,CI,stage3_selection,temperature_mid_anom,23.855349156322415,131
 Oo,CI,stage3_selection,fsle_orient + EKE_mid,24.160559060139267,132
@@ -1152,7 +1152,7 @@ Oo,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,31.11201265466659
 Oo,CI,stage3_selection,temperature_surface_anom,18.08100502976655,145
 Oo,CI,stage3_selection,EKE_mid,27.19342393422126,146
 Oo,CI,stage3_selection,EKE_mid,13.856670334218302,147
-Oo,CI,stage3_selection,FSLE + temperature_mid_anom,27.77028080744706,148
+Oo,CI,stage3_selection,FSLE + fsle_orient + temperature_mid_anom,43.96394773725888,148
 Oo,CI,stage3_selection,fsle_orient,13.35054560987326,149
 Oo,CI,stage3_selection,,0,150
 Oo,CI,stage3_selection,FSLE,20.92397185575545,151
@@ -1168,7 +1168,7 @@ Oo,CI,stage3_selection,temperature_surface_anom,18.08100502976655,160
 Oo,CI,stage3_selection,FSLE + fsle_orient,34.73141934374513,161
 Oo,CI,stage3_selection,,0,162
 Oo,CI,stage3_selection,EKE_mid,21.5498647437828,163
-Oo,CI,stage3_selection,temperature_surface_anom + EKE_mid,27.372377717150226,164
+Oo,CI,stage3_selection,fsle_orient + temperature_surface_anom + EKE_mid,38.8197261695965,164
 Oo,CI,stage3_selection,,0,165
 Oo,CI,stage3_selection,temperature_mid_anom,22.258890964759086,166
 Oo,CI,stage3_selection,EKE_mid,15.710626110397955,167
@@ -1189,7 +1189,7 @@ Oo,CI,stage3_selection,temperature_surface_anom + temperature_mid_anom,27.879851
 Oo,CI,stage3_selection,fsle_orient,27.634523188362163,182
 Oo,CI,stage3_selection,temperature_mid_anom,29.687104255802694,183
 Oo,CI,stage3_selection,temperature_surface_anom,15.189776466675717,184
-Oo,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,31.826371092179865,185
+Oo,CI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_surface_anom + temperature_mid_anom,61.35016517910291,185
 Oo,CI,stage3_selection,FSLE + fsle_orient,32.12960045872158,186
 Oo,CI,stage3_selection,fsle_orient,35.869548006655016,187
 Oo,CI,stage3_selection,temperature_surface_anom,20.502124119758577,188
@@ -1198,10 +1198,10 @@ Oo,CI,stage3_selection,,0,190
 Oo,CI,stage3_selection,mixed_layer_anom + temperature_mid_anom,22.742613761488272,191
 Oo,CI,stage3_selection,temperature_mid_anom,22.768191471056625,192
 Oo,CI,stage3_selection,fsle_orient,26.796421275409056,193
-Oo,CI,stage3_selection,FSLE + mixed_layer_anom,47.19128827920537,194
+Oo,CI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + EKE_mid,63.062824703627854,194
 Oo,CI,stage3_selection,mixed_layer_anom,14.279810681985014,195
 Oo,CI,stage3_selection,EKE_mid,23.44951308720621,196
-Oo,CI,stage3_selection,FSLE + fsle_orient,38.83764795333342,197
+Oo,CI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,57.05396829376708,197
 Oo,CI,stage3_selection,temperature_surface_anom,26.663391283346204,198
 Oo,CI,stage3_selection,EKE_mid,19.409264161960856,199
 Oo,CI,stage3_selection,FSLE + temperature_mid_anom,25.299108898404228,200
@@ -1211,7 +1211,7 @@ BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,52.34123264579
 BW29,EI,stage3_selection,FSLE + fsle_orient,20.615313527630402,3
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,37.13216452989639,4
 BW29,EI,stage3_selection,FSLE,53.85948393040238,5
-BW29,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_deep,61.95792923354881,6
+BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,66.47147026270753,6
 BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,56.47741256212849,7
 BW29,EI,stage3_selection,temperature_deep_anom,35.100688675549364,8
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,42.41116083047735,9
@@ -1235,7 +1235,7 @@ BW29,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,64.49732157277543
 BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,61.777275675829216,27
 BW29,EI,stage3_selection,temperature_deep_anom + EKE_deep,38.451008122707634,28
 BW29,EI,stage3_selection,mixed_layer_anom,13.310504352772194,29
-BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,63.58019113954185,30
+BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,70.70687775411879,30
 BW29,EI,stage3_selection,FSLE + fsle_orient,55.95959260200638,31
 BW29,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_deep,65.62023217059159,32
 BW29,EI,stage3_selection,mixed_layer_anom,23.679630662086705,33
@@ -1243,22 +1243,22 @@ BW29,EI,stage3_selection,FSLE,12.476122199866454,34
 BW29,EI,stage3_selection,temperature_deep_anom,35.45681318669522,35
 BW29,EI,stage3_selection,mixed_layer_anom,37.491269593319636,36
 BW29,EI,stage3_selection,FSLE + EKE_deep,27.314913719075644,37
-BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,45.412098472166626,38
-BW29,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_deep,69.72044447753235,39
+BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,56.93939118904849,38
+BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,71.94532122763908,39
 BW29,EI,stage3_selection,temperature_deep_anom + EKE_deep,32.33208790312171,40
 BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,49.5043934934013,41
 BW29,EI,stage3_selection,FSLE + EKE_deep,28.468681229180394,42
 BW29,EI,stage3_selection,FSLE + EKE_deep,49.033652600644274,43
 BW29,EI,stage3_selection,temperature_deep_anom,38.86709734622013,44
-BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,43.9023968250377,45
+BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,51.40044559654211,45
 BW29,EI,stage3_selection,FSLE + EKE_deep,42.34181601548169,46
 BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,53.639729467888955,47
 BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,54.1591256513444,48
 BW29,EI,stage3_selection,FSLE + EKE_deep,45.69808545721594,49
-BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,57.82901165312181,50
+BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,65.07360530040516,50
 BW29,EI,stage3_selection,temperature_deep_anom + EKE_deep,48.4776838496165,51
 BW29,EI,stage3_selection,mixed_layer_anom,22.623699762397635,52
-BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,61.606134857237784,53
+BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,63.761050810000775,53
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,58.90185026982866,54
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,46.786015779503465,55
 BW29,EI,stage3_selection,temperature_deep_anom + EKE_deep,49.67566349744359,56
@@ -1285,20 +1285,20 @@ BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,61.545177331912
 BW29,EI,stage3_selection,FSLE,23.70148897836506,77
 BW29,EI,stage3_selection,temperature_deep_anom,46.38939404347634,78
 BW29,EI,stage3_selection,fsle_orient + EKE_deep,45.97343901643469,79
-BW29,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,51.8037707609042,80
+BW29,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,64.57844250377603,80
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,62.874730106107194,81
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,62.60865400708141,82
 BW29,EI,stage3_selection,mixed_layer_anom,27.736089737053298,83
 BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,50.24961087750606,84
 BW29,EI,stage3_selection,temperature_deep_anom,40.15595765064673,85
-BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,54.017869008853836,86
+BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,65.1061962287141,86
 BW29,EI,stage3_selection,mixed_layer_anom,41.13129425358851,87
 BW29,EI,stage3_selection,FSLE + mixed_layer_anom,45.27357162385366,88
 BW29,EI,stage3_selection,FSLE + mixed_layer_anom,32.96874662040847,89
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,39.48722395719881,90
-BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_deep,49.18363991333968,91
+BW29,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + EKE_deep,55.92459469450719,91
 BW29,EI,stage3_selection,FSLE,34.856022720798016,92
-BW29,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,53.595148648016,93
+BW29,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,61.2375467544198,93
 BW29,EI,stage3_selection,mixed_layer_anom,13.123820168405945,94
 BW29,EI,stage3_selection,FSLE + EKE_deep,27.4199550856343,95
 BW29,EI,stage3_selection,fsle_orient,18.14680012478774,96
@@ -1326,7 +1326,7 @@ BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,53.83976351559
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,38.62472012864689,118
 BW29,EI,stage3_selection,temperature_deep_anom,18.85485506258654,119
 BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,47.943494872606465,120
-BW29,EI,stage3_selection,FSLE + fsle_orient + EKE_deep,62.93586288830534,121
+BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,73.70502320818875,121
 BW29,EI,stage3_selection,EKE_deep,21.923497645680236,122
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,60.70710700979708,123
 BW29,EI,stage3_selection,mixed_layer_anom,37.94482294357143,124
@@ -1362,28 +1362,28 @@ BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom,33.4438335078856,15
 BW29,EI,stage3_selection,temperature_deep_anom + EKE_deep,38.451008122707634,154
 BW29,EI,stage3_selection,temperature_deep_anom,38.559989231448775,155
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,48.235780144570846,156
-BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,80.4049927817375,157
+BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,72.86572662042703,157
 BW29,EI,stage3_selection,FSLE + mixed_layer_anom,45.49482794434593,158
 BW29,EI,stage3_selection,FSLE + EKE_deep,33.03439767652268,159
 BW29,EI,stage3_selection,temperature_deep_anom + EKE_deep,43.36887300204946,160
-BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,51.970052875389136,161
+BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_deep,42.45971290500738,161
 BW29,EI,stage3_selection,mixed_layer_anom + EKE_deep,39.06810567047777,162
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,56.82244022558955,163
 BW29,EI,stage3_selection,fsle_orient + EKE_deep,39.33672076254629,164
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,67.55694785959027,165
-BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,60.27978479256541,166
+BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,73.92191969195034,166
 BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom,30.438120859974948,167
 BW29,EI,stage3_selection,temperature_deep_anom,43.77099147218477,168
 BW29,EI,stage3_selection,temperature_deep_anom,24.23617465531521,169
-BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom,35.76271038602161,170
+BW29,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,55.05358049262742,170
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,70.56501799455489,171
-BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,45.412098472166626,172
+BW29,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,56.93939118904849,172
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom,32.866643755724276,173
 BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,39.61007833256185,174
 BW29,EI,stage3_selection,temperature_deep_anom,28.647424307542295,175
 BW29,EI,stage3_selection,mixed_layer_anom,13.310504352772194,176
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,65.28030049060945,177
-BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom,32.148313790565766,178
+BW29,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,68.47688076891454,178
 BW29,EI,stage3_selection,FSLE,18.130350752641586,179
 BW29,EI,stage3_selection,temperature_deep_anom,35.45681318669522,180
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,53.48019229077949,181
@@ -1391,7 +1391,7 @@ BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,62.847544429
 BW29,EI,stage3_selection,temperature_deep_anom,44.352317686890466,183
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,35.17230543675262,184
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom,35.249539077761035,185
-BW29,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,53.66037999019013,186
+BW29,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,62.35561507950631,186
 BW29,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,44.30582421522647,187
 BW29,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,44.3906142338782,188
 BW29,EI,stage3_selection,FSLE + temperature_deep_anom,58.90185026982866,189
@@ -1409,15 +1409,15 @@ BW29,EI,stage3_selection,mixed_layer_anom + EKE_deep,21.534086478146406,200
 BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,21.31472747856323,0
 BW29,KGI,stage3_selection,temperature_deep_anom,16.883177938305884,1
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,35.02776759532597,2
-BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,30.971271824741326,3
+BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,36.70086224788908,3
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,39.45966679925327,4
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,28.975043492816503,5
 BW29,KGI,stage3_selection,FSLE,19.74393418363318,6
-BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,40.301709352943796,7
-BW29,KGI,stage3_selection,mixed_layer_anom + EKE_deep,30.792647256757327,8
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,52.467499362632395,7
+BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,40.935187828130054,8
 BW29,KGI,stage3_selection,mixed_layer_anom,22.945779262726475,9
-BW29,KGI,stage3_selection,mixed_layer_anom,12.905498458847328,10
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,41.106693485278825,11
+BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,31.634358717417488,10
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,56.72288031250763,11
 BW29,KGI,stage3_selection,temperature_deep_anom,7.868837493755043,12
 BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,34.85769196882748,13
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,43.34028118058783,14
@@ -1427,17 +1427,17 @@ BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,48.75239324090045,17
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,53.64877569242999,18
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,32.16667370685018,19
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,22.560009752983838,20
-BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,56.59017860098855,21
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,63.77705833577374,21
 BW29,KGI,stage3_selection,,0,22
 BW29,KGI,stage3_selection,temperature_deep_anom,19.138898307920726,23
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,38.19762883213962,24
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,48.44132513876795,24
 BW29,KGI,stage3_selection,FSLE + EKE_deep,15.119762023852857,25
-BW29,KGI,stage3_selection,FSLE + fsle_orient,47.65706259862312,26
+BW29,KGI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,59.70609549552195,26
 BW29,KGI,stage3_selection,fsle_orient,13.582788496402845,27
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,31.1056929216257,28
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,26.12904787329206,29
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,43.360643244096714,30
-BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,53.2267487203709,31
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,64.81834283517168,31
 BW29,KGI,stage3_selection,temperature_deep_anom,29.244105304268203,32
 BW29,KGI,stage3_selection,mixed_layer_anom + EKE_deep,40.84904204272524,33
 BW29,KGI,stage3_selection,FSLE,20.01976620314774,34
@@ -1457,16 +1457,16 @@ BW29,KGI,stage3_selection,FSLE + EKE_deep,31.204640742878937,47
 BW29,KGI,stage3_selection,temperature_deep_anom,27.11410939170366,48
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,35.23808585962434,49
 BW29,KGI,stage3_selection,EKE_deep,21.975597813993307,50
-BW29,KGI,stage3_selection,temperature_deep_anom,19.8330227687388,51
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,48.93131192167306,51
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,57.319070169020826,52
-BW29,KGI,stage3_selection,FSLE + fsle_orient,42.37118327505001,53
-BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,35.588425541784915,54
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,48.96981380175003,53
+BW29,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,59.804260343670514,54
 BW29,KGI,stage3_selection,temperature_deep_anom,14.388304587591183,55
 BW29,KGI,stage3_selection,mixed_layer_anom + EKE_deep,35.918309725168136,56
-BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,38.33209296140712,57
+BW29,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,52.42204882556793,57
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,30.67225253727178,58
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,34.26830156497594,59
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,33.54564960653592,60
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,38.88195590728766,60
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,31.92306014912962,61
 BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom,29.265789863409413,62
 BW29,KGI,stage3_selection,,0,63
@@ -1474,24 +1474,24 @@ BW29,KGI,stage3_selection,,0,64
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,42.80078477538281,65
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,21.410263975258236,66
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,38.71235007648469,67
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,36.399473491632456,68
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,53.33789838105395,68
 BW29,KGI,stage3_selection,,0,69
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,31.92306014912962,70
 BW29,KGI,stage3_selection,,0,71
-BW29,KGI,stage3_selection,FSLE + EKE_deep,32.57742739136613,72
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,48.76188223646408,72
 BW29,KGI,stage3_selection,EKE_deep,21.975597813993307,73
-BW29,KGI,stage3_selection,FSLE + EKE_deep,30.881223085125807,74
-BW29,KGI,stage3_selection,fsle_orient + EKE_deep,32.10814016386821,75
-BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,42.90928778467999,76
+BW29,KGI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,47.98264376885623,74
+BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,39.946454096534445,75
+BW29,KGI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,48.30968630822267,76
 BW29,KGI,stage3_selection,,0,77
 BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,28.13142527662632,78
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,25.123020997417633,79
-BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom,48.69733558818,80
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,58.474503832578584,80
 BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,47.0247180535277,81
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,43.22058661688093,82
-BW29,KGI,stage3_selection,EKE_deep,22.565469631404707,83
+BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,32.20640776410282,83
 BW29,KGI,stage3_selection,temperature_deep_anom,9.523450444180476,84
-BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,32.112884159369024,85
+BW29,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,51.422568122444765,85
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,39.21254410224134,86
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,34.03771398310499,87
 BW29,KGI,stage3_selection,fsle_orient,12.432423073999994,88
@@ -1499,7 +1499,7 @@ BW29,KGI,stage3_selection,FSLE,30.13922077562802,89
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,21.58299161168622,90
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,39.51277481237575,91
 BW29,KGI,stage3_selection,temperature_deep_anom,21.18747915945088,92
-BW29,KGI,stage3_selection,mixed_layer_anom + EKE_deep,24.848126332192873,93
+BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,45.53877596595358,93
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,36.552268903043455,94
 BW29,KGI,stage3_selection,EKE_deep,16.04340881370412,95
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,41.460483612664554,96
@@ -1509,12 +1509,12 @@ BW29,KGI,stage3_selection,fsle_orient,13.224003823950655,99
 BW29,KGI,stage3_selection,temperature_deep_anom,20.407763898613084,100
 BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom,29.265789863409413,101
 BW29,KGI,stage3_selection,mixed_layer_anom,12.88776869532696,102
-BW29,KGI,stage3_selection,FSLE + fsle_orient,37.094338890670635,103
-BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,23.324718825569196,104
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,43.12568730952764,105
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,41.106693485278825,106
+BW29,KGI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,52.49929182571492,103
+BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,33.28028943883627,104
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,55.72022039589737,105
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,56.72288031250763,106
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,37.3765455174879,107
-BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,44.48612854443525,108
+BW29,KGI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,57.50985215192327,108
 BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,32.13923473519197,109
 BW29,KGI,stage3_selection,FSLE + EKE_deep,13.145127850558994,110
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,34.26830156497594,111
@@ -1532,13 +1532,13 @@ BW29,KGI,stage3_selection,,0,122
 BW29,KGI,stage3_selection,temperature_deep_anom,9.477780055494616,123
 BW29,KGI,stage3_selection,,0,124
 BW29,KGI,stage3_selection,temperature_deep_anom,9.477780055494616,125
-BW29,KGI,stage3_selection,FSLE + EKE_deep,49.00532089880014,126
-BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom,48.69733558818,127
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,67.08086199121219,126
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,58.474503832578584,127
 BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,35.691810408030335,128
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,28.51054093214725,129
 BW29,KGI,stage3_selection,temperature_deep_anom,8.661180282855213,130
 BW29,KGI,stage3_selection,mixed_layer_anom,14.81598158351054,131
-BW29,KGI,stage3_selection,fsle_orient,11.089601053843163,132
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,31.723566286930687,132
 BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,48.36872492722982,133
 BW29,KGI,stage3_selection,temperature_deep_anom,16.703714378535814,134
 BW29,KGI,stage3_selection,fsle_orient,15.441546640792739,135
@@ -1550,13 +1550,13 @@ BW29,KGI,stage3_selection,FSLE,20.8992766471034,140
 BW29,KGI,stage3_selection,mixed_layer_anom,7.944335343105526,141
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,14.835520392942342,142
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,24.144103533958326,143
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,41.106693485278825,144
-BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,34.683605229062856,145
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,56.72288031250763,144
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,45.3970523028018,145
 BW29,KGI,stage3_selection,EKE_deep,12.362147012825401,146
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,43.360643244096714,147
 BW29,KGI,stage3_selection,,0,148
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,31.166921638008848,149
-BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,56.59017860098855,150
+BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,63.77705833577374,150
 BW29,KGI,stage3_selection,fsle_orient,10.406965284842379,151
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,27.851935862065012,152
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,37.66374305339952,153
@@ -1567,7 +1567,7 @@ BW29,KGI,stage3_selection,temperature_deep_anom,19.851295125480505,157
 BW29,KGI,stage3_selection,FSLE + EKE_deep,23.95694888162914,158
 BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,43.14295755960298,159
 BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,47.0247180535277,160
-BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom,51.78714112327319,161
+BW29,KGI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,60.3487684028187,161
 BW29,KGI,stage3_selection,fsle_orient,8.597546824817659,162
 BW29,KGI,stage3_selection,fsle_orient + mixed_layer_anom,29.265789863409413,163
 BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,26.901116757724864,164
@@ -1586,24 +1586,24 @@ BW29,KGI,stage3_selection,EKE_deep,15.59325524516096,176
 BW29,KGI,stage3_selection,mixed_layer_anom,34.25749640629738,177
 BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,30.93544406738032,178
 BW29,KGI,stage3_selection,FSLE + EKE_deep,35.52695539965077,179
-BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,38.447751045963294,180
-BW29,KGI,stage3_selection,FSLE + EKE_deep,36.541028791520425,181
+BW29,KGI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,44.27815321674262,180
+BW29,KGI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,40.84513116117171,181
 BW29,KGI,stage3_selection,mixed_layer_anom,9.429404864124937,182
 BW29,KGI,stage3_selection,,0,183
 BW29,KGI,stage3_selection,temperature_deep_anom + EKE_deep,32.55450302781951,184
-BW29,KGI,stage3_selection,FSLE + mixed_layer_anom,35.588425541784915,185
-BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,51.97176624643731,186
+BW29,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,59.804260343670514,185
+BW29,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,75.15475854386678,186
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,25.538175467809847,187
 BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,17.48826935332414,188
-BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,24.95802575323982,189
+BW29,KGI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,36.10583740306433,189
 BW29,KGI,stage3_selection,mixed_layer_anom,18.37400288095132,190
 BW29,KGI,stage3_selection,temperature_deep_anom,8.109949753720151,191
 BW29,KGI,stage3_selection,mixed_layer_anom + temperature_deep_anom,30.12981569383403,192
-BW29,KGI,stage3_selection,fsle_orient,25.648746871413415,193
+BW29,KGI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,46.2896885099266,193
 BW29,KGI,stage3_selection,fsle_orient,10.31842847694089,194
 BW29,KGI,stage3_selection,,0,195
 BW29,KGI,stage3_selection,,0,196
-BW29,KGI,stage3_selection,FSLE + temperature_deep_anom,41.91818401901924,197
+BW29,KGI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,53.550157848879174,197
 BW29,KGI,stage3_selection,,0,198
 BW29,KGI,stage3_selection,FSLE + EKE_deep,29.95005132130069,199
 BW29,KGI,stage3_selection,FSLE + EKE_deep,21.40933946954175,200
@@ -1813,10 +1813,10 @@ BW37,EI,stage3_selection,FSLE + mixed_layer_anom,45.74359736881592,1
 BW37,EI,stage3_selection,FSLE + fsle_orient,51.350083958833196,2
 BW37,EI,stage3_selection,FSLE + EKE_deep,43.10692283900701,3
 BW37,EI,stage3_selection,mixed_layer_anom,28.7872466249836,4
-BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,28.966974284499575,5
+BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_deep,43.60304697266621,5
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,27.696477986046002,6
-BW37,EI,stage3_selection,fsle_orient + EKE_deep,31.505161008265958,7
-BW37,EI,stage3_selection,FSLE + mixed_layer_anom,33.808530879269696,8
+BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,51.34971128199394,7
+BW37,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_deep,41.6545150386901,8
 BW37,EI,stage3_selection,,0,9
 BW37,EI,stage3_selection,EKE_deep,26.558270859309648,10
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,36.15440961863066,11
@@ -1824,10 +1824,10 @@ BW37,EI,stage3_selection,fsle_orient + EKE_deep,49.58477194544886,12
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,52.088223817774534,13
 BW37,EI,stage3_selection,fsle_orient,12.955091776046036,14
 BW37,EI,stage3_selection,,0,15
-BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom,56.94776580814115,16
+BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,67.0966250582491,16
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,38.786188909628834,17
 BW37,EI,stage3_selection,,0,18
-BW37,EI,stage3_selection,fsle_orient,29.69274084668626,19
+BW37,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,49.69710678798563,19
 BW37,EI,stage3_selection,,0,20
 BW37,EI,stage3_selection,mixed_layer_anom,27.540182642267354,21
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,36.584752695793746,22
@@ -1837,7 +1837,7 @@ BW37,EI,stage3_selection,FSLE + temperature_deep_anom,39.828861748685725,25
 BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,53.878398309193756,26
 BW37,EI,stage3_selection,,0,27
 BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom,47.078629608906205,28
-BW37,EI,stage3_selection,fsle_orient + EKE_deep,38.36778960835267,29
+BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,60.569189118171565,29
 BW37,EI,stage3_selection,,0,30
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,57.84573660768055,31
 BW37,EI,stage3_selection,,0,32
@@ -1846,16 +1846,16 @@ BW37,EI,stage3_selection,,0,34
 BW37,EI,stage3_selection,mixed_layer_anom,11.019792478715864,35
 BW37,EI,stage3_selection,FSLE + temperature_deep_anom,41.60408469727573,36
 BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom,49.33180981877444,37
-BW37,EI,stage3_selection,mixed_layer_anom,30.098268511963628,38
-BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,28.81117264525541,39
+BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,47.33038063642479,38
+BW37,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,41.063312521008605,39
 BW37,EI,stage3_selection,FSLE + temperature_deep_anom,20.282869787499518,40
-BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,55.37369580430127,41
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,64.8465831845636,41
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,22.65234777242356,42
 BW37,EI,stage3_selection,FSLE + EKE_deep,50.7450200869741,43
 BW37,EI,stage3_selection,EKE_deep,13.94701301431086,44
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,42.39898086824127,45
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,54.68909285484421,46
-BW37,EI,stage3_selection,fsle_orient,29.69274084668626,47
+BW37,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,49.69710678798563,47
 BW37,EI,stage3_selection,EKE_deep,20.379638508037402,48
 BW37,EI,stage3_selection,FSLE + temperature_deep_anom,50.01161803369266,49
 BW37,EI,stage3_selection,,0,50
@@ -1864,22 +1864,22 @@ BW37,EI,stage3_selection,FSLE,37.33760024898275,52
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,43.02047700991293,53
 BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,38.28954188902931,54
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,50.53524031226648,55
-BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,42.752353163194705,56
+BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,48.983243822907454,56
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,36.35571682624649,57
-BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,50.82003661015527,58
-BW37,EI,stage3_selection,FSLE + temperature_deep_anom,41.161617214596575,59
+BW37,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_deep,63.739496381757746,58
+BW37,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom,55.81359899644315,59
 BW37,EI,stage3_selection,mixed_layer_anom,13.844594002239244,60
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,46.92492353217415,61
 BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom,61.01282392819045,62
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,50.53524031226648,63
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,44.612182348919184,64
-BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,53.075318345339696,65
+BW37,EI,stage3_selection,temperature_deep_anom,11.731273378147874,65
 BW37,EI,stage3_selection,,0,66
-BW37,EI,stage3_selection,mixed_layer_anom,22.72392474881839,67
+BW37,EI,stage3_selection,FSLE + mixed_layer_anom + EKE_deep,47.61292330400305,67
 BW37,EI,stage3_selection,FSLE,25.79501939856487,68
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,43.239861470886325,69
 BW37,EI,stage3_selection,temperature_deep_anom,13.465221591098059,70
-BW37,EI,stage3_selection,FSLE + temperature_deep_anom,32.73467992921989,71
+BW37,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,47.098014093840405,71
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,56.00173201329473,72
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,53.470491373322794,73
 BW37,EI,stage3_selection,,0,74
@@ -1891,8 +1891,8 @@ BW37,EI,stage3_selection,,0,79
 BW37,EI,stage3_selection,temperature_deep_anom,29.241954116444013,80
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,46.66444718256999,81
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,31.812471160832516,82
-BW37,EI,stage3_selection,FSLE + temperature_deep_anom,30.538439665045747,83
-BW37,EI,stage3_selection,fsle_orient,13.553658494385196,84
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,45.101747524811735,83
+BW37,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom,50.85838303952086,84
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,24.026847106152548,85
 BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,57.902864791083466,86
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,38.42741064889569,87
@@ -1902,22 +1902,22 @@ BW37,EI,stage3_selection,FSLE + fsle_orient,26.16864924644866,90
 BW37,EI,stage3_selection,EKE_deep,15.571982376651247,91
 BW37,EI,stage3_selection,FSLE + EKE_deep,55.67627309104769,92
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,48.61679973598701,93
-BW37,EI,stage3_selection,fsle_orient + EKE_deep,43.66589489771361,94
+BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom + EKE_deep,54.3430032110128,94
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,44.82466413165793,95
 BW37,EI,stage3_selection,EKE_deep,19.67619324039636,96
 BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom,48.99611705883908,97
 BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,51.81621459683071,98
-BW37,EI,stage3_selection,FSLE + EKE_deep,20.17698214103713,99
-BW37,EI,stage3_selection,fsle_orient + EKE_deep,33.30683657601238,100
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,43.156652206251664,99
+BW37,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + EKE_deep,47.875335254306144,100
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,50.24568693447278,101
 BW37,EI,stage3_selection,mixed_layer_anom,32.91484850511024,102
-BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,27.671491381982083,103
-BW37,EI,stage3_selection,FSLE + temperature_deep_anom,24.414421805874714,104
+BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_deep,49.24764360256699,103
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,41.34272815286126,104
 BW37,EI,stage3_selection,,0,105
 BW37,EI,stage3_selection,mixed_layer_anom,21.615814358080634,106
 BW37,EI,stage3_selection,FSLE,38.360942380866234,107
 BW37,EI,stage3_selection,temperature_deep_anom,23.418516455741596,108
-BW37,EI,stage3_selection,temperature_deep_anom,27.593210102569376,109
+BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,49.79851283892444,109
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,61.518733154848185,110
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,57.84573660768055,111
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,29.940596688594486,112
@@ -1934,35 +1934,35 @@ BW37,EI,stage3_selection,mixed_layer_anom,15.652089626960782,122
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,26.86449168710715,123
 BW37,EI,stage3_selection,fsle_orient,24.921311280364563,124
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,57.347095810557114,125
-BW37,EI,stage3_selection,FSLE + EKE_deep,20.17698214103713,126
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,43.156652206251664,126
 BW37,EI,stage3_selection,mixed_layer_anom,28.967342557922386,127
-BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,28.574067833656358,128
+BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,40.27634661486468,128
 BW37,EI,stage3_selection,mixed_layer_anom,27.098448529977315,129
 BW37,EI,stage3_selection,FSLE,40.78734522213413,130
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,56.00173201329473,131
 BW37,EI,stage3_selection,mixed_layer_anom,17.782411227509222,132
 BW37,EI,stage3_selection,EKE_deep,33.56176303781841,133
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,31.812471160832516,134
-BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,50.46954038915856,135
+BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,58.97939581598316,135
 BW37,EI,stage3_selection,FSLE + temperature_deep_anom,41.60408469727573,136
 BW37,EI,stage3_selection,FSLE + temperature_deep_anom,33.800517812560685,137
-BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,49.22044502007783,138
+BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom,61.04557706480791,138
 BW37,EI,stage3_selection,,0,139
-BW37,EI,stage3_selection,temperature_deep_anom,46.47508613131574,140
+BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom + EKE_deep,62.94044620149805,140
 BW37,EI,stage3_selection,FSLE + temperature_deep_anom,50.01161803369266,141
-BW37,EI,stage3_selection,FSLE + mixed_layer_anom,32.982161808825204,142
+BW37,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,70.21570953966216,142
 BW37,EI,stage3_selection,FSLE,16.937822212182517,143
 BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,57.93790936557477,144
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,27.696477986046002,145
 BW37,EI,stage3_selection,mixed_layer_anom,21.615814358080634,146
-BW37,EI,stage3_selection,FSLE + temperature_deep_anom,46.18993607597931,147
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,57.03546315131594,147
 BW37,EI,stage3_selection,EKE_deep,17.76517477177311,148
 BW37,EI,stage3_selection,FSLE,30.750873508372823,149
 BW37,EI,stage3_selection,fsle_orient,30.718109754125717,150
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,47.44643785850915,151
-BW37,EI,stage3_selection,FSLE,25.391865774212576,152
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,45.66220666171295,152
 BW37,EI,stage3_selection,FSLE + temperature_deep_anom,49.326446098043625,153
-BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,37.3563422606597,154
+BW37,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom + EKE_deep,54.147565563170886,154
 BW37,EI,stage3_selection,mixed_layer_anom,30.18709730171062,155
 BW37,EI,stage3_selection,,0,156
 BW37,EI,stage3_selection,EKE_deep,14.714813501791845,157
@@ -1975,18 +1975,18 @@ BW37,EI,stage3_selection,FSLE + fsle_orient,43.7495768856521,163
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,28.153394770338142,164
 BW37,EI,stage3_selection,,0,165
 BW37,EI,stage3_selection,FSLE + mixed_layer_anom,35.119567110995334,166
-BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,35.385859099600964,167
+BW37,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom,55.16231489830174,167
 BW37,EI,stage3_selection,,0,168
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,23.386950873925535,169
 BW37,EI,stage3_selection,mixed_layer_anom,10.644355519013567,170
-BW37,EI,stage3_selection,,0,171
+BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom + EKE_deep,31.633310819689015,171
 BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom,30.750036292491057,172
 BW37,EI,stage3_selection,fsle_orient,27.3435193741745,173
 BW37,EI,stage3_selection,mixed_layer_anom,21.407613059953928,174
-BW37,EI,stage3_selection,,0,175
+BW37,EI,stage3_selection,FSLE + fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,48.494440586829406,175
 BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,51.21056565634452,176
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,63.759028272565274,177
-BW37,EI,stage3_selection,FSLE,21.466417708603966,178
+BW37,EI,stage3_selection,FSLE + temperature_deep_anom + EKE_deep,36.87890236551474,178
 BW37,EI,stage3_selection,FSLE,20.654051745339423,179
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,46.47267670621029,180
 BW37,EI,stage3_selection,mixed_layer_anom,23.46712475500989,181
@@ -1994,18 +1994,18 @@ BW37,EI,stage3_selection,mixed_layer_anom,25.670448860707634,182
 BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,61.518733154848185,183
 BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom,49.61792473970337,184
 BW37,EI,stage3_selection,FSLE,22.967637032356127,185
-BW37,EI,stage3_selection,fsle_orient + temperature_deep_anom,31.096011796506396,186
+BW37,EI,stage3_selection,fsle_orient + mixed_layer_anom + temperature_deep_anom + EKE_deep,55.07978637496653,186
 BW37,EI,stage3_selection,mixed_layer_anom,42.08834239083652,187
 BW37,EI,stage3_selection,FSLE,14.924166992748129,188
 BW37,EI,stage3_selection,temperature_deep_anom,52.9408715126095,189
-BW37,EI,stage3_selection,FSLE + fsle_orient,51.365316148561135,190
+BW37,EI,stage3_selection,FSLE + fsle_orient + temperature_deep_anom,53.27846394522553,190
 BW37,EI,stage3_selection,,0,191
 BW37,EI,stage3_selection,mixed_layer_anom,31.63602686752957,192
 BW37,EI,stage3_selection,temperature_deep_anom + EKE_deep,38.03107449317146,193
 BW37,EI,stage3_selection,FSLE,17.477755203520747,194
 BW37,EI,stage3_selection,,0,195
 BW37,EI,stage3_selection,mixed_layer_anom,28.05825013634488,196
-BW37,EI,stage3_selection,mixed_layer_anom + temperature_deep_anom,44.32039170360782,197
+BW37,EI,stage3_selection,FSLE + mixed_layer_anom + temperature_deep_anom + EKE_deep,64.12735578089762,197
 BW37,EI,stage3_selection,FSLE + EKE_deep,41.27337632921742,198
 BW37,EI,stage3_selection,mixed_layer_anom + EKE_deep,36.971576339615446,199
 BW37,EI,stage3_selection,fsle_orient,23.319124614032173,200
