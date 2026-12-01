@@ -221,7 +221,7 @@ Habitat and sea-ice GAMs were fitted to binned time series (n = `r min(hab_terms
 
 ### Use of large language models {#sec-llm}
 
-Claude (Anthropic) was used to help write and revise the analysis code and to draft and edit parts of the manuscript text. All code, analyses and text were checked by the authors, who take full responsibility for the content.
+Claude (Anthropic) was used to help write and revise the analysis code, and Claude and ChatGPT (OpenAI) were used to help draft and edit parts of the manuscript text. All code, analyses and text were checked by the authors, who take full responsibility for the content.
 
 ### Code availability {#sec-code}
 
