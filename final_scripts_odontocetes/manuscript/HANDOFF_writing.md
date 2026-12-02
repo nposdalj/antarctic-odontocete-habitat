@@ -89,7 +89,7 @@ A companion paper on baleen whales at the same sites is being written by Nicole 
 | Section | State |
 |---|---|
 | Title | "Species-specific habitat associations of Antarctic odontocetes in the South Shetland Islands" (set 1 Dec) |
-| Authors | Placeholder |
+| Authors | Set 2 Dec (10 authors, affiliations, contributions statement from `author_contributions.csv`) |
 | Abstract | Rewritten by Natalie 1 Dec (about 313 words). npj Acoustics shows no clear abstract limit, so it is kept at this length for now. |
 | **Introduction** | **Not written.** Contains one draft paragraph on the oceanographic setting, moved there from Study area, to adapt. |
 | Methods | Complete; Study area and Acoustic detection rewritten by Natalie 1 Dec (sperm whale threshold 125 dB pp confirmed, killer whale method added, BW29 attributed to southern bottlenose whales). Order: study area, acoustic detection, environmental data (with ocean-model comparison), water-column layers, sea ice, statistical analyses. A few placeholders (see §7). |
@@ -142,7 +142,6 @@ A companion paper on baleen whales at the same sites is being written by Nicole 
 - Detection ranges.
 
 **Decisions pending**
-- Should main-text Figure 4 (detections vs. distance to the ice edge) be swapped with, or joined by, the ice-class occurrence figure (S7)? The recommendation so far is to swap them.
 - Discussion framing questions:
   - Is "hypotheses for multi-year studies" the right framing, given that no model beat the null?
   - Should BW58 be described qualitatively only?

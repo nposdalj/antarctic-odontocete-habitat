@@ -1,7 +1,5 @@
 ---
 title: "Species-specific habitat associations of Antarctic odontocetes in the South Shetland Islands"
-author: "\\ins{Authors and affiliations}"
-date: today
 format:
   pdf:
     pdf-engine: xelatex
@@ -51,6 +49,32 @@ when adding or moving citations.
 ```{r}
 #| label: setup
 source("_values.R")
+```
+
+```{=latex}
+\begin{center}
+\vspace{-1.5em}
+Natalie Posdaljian\textsuperscript{1,*},
+Trisha Sharan\textsuperscript{1,\textdagger},
+Sofia Spaggarino\textsuperscript{1,\textdaggerdbl},
+Jennifer S. Trickey\textsuperscript{1},
+Alba Solsona-Berga\textsuperscript{1},
+M. Vanesa Reyes Reyes\textsuperscript{2,3},
+Mariana L. Melcón\textsuperscript{2},
+Miguel A. Iñíguez\textsuperscript{2,3},
+John A. Hildebrand\textsuperscript{1},
+Simone Baumann-Pickering\textsuperscript{1}
+
+\vspace{0.6em}
+{\small\linespread{1}\selectfont
+\textsuperscript{1}Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA, USA\\
+\textsuperscript{2}Fundación Cethus, Olivos, Buenos Aires, Argentina\\
+\textsuperscript{3}Whale and Dolphin Conservation, Olivos, Buenos Aires, Argentina\\[4pt]
+\textsuperscript{\textdagger}Present address: Columbia University, New York, NY, USA\\
+\textsuperscript{\textdaggerdbl}Present address: University of California Santa Barbara, Santa Barbara, CA, USA\\[4pt]
+\textsuperscript{*}Corresponding author: nposdalj@ucsd.edu\\[6pt]
+Draft, \today\par}
+\end{center}
 ```
 
 # Abstract {.unnumbered}
@@ -143,7 +167,7 @@ Daily sea-ice concentration was obtained from the University of Bremen AMSR2 ASI
 
 For each day, we also calculated the signed distance from the recorder to the nearest 15% sea-ice concentration boundary. Distance was positive when the recorder's grid cell was in open water, measured to the nearest cell with at least 15% ice, and negative when the recorder was within the ice, measured to the nearest cell with less than 15% ice. Cells within 12.5 km of land were excluded because passive-microwave pixels near land can be biased toward ice; isolated ice cells with fewer than two ice-covered neighbours were also treated as noise. At 6.25 km resolution, AMSR2 cannot resolve leads or other small openings within the pack. We therefore compared selected days with detections under heavy ice against MODIS Terra and Aqua true-colour imagery from NASA Worldview (@fig-icemaps).
 
-Acoustic occurrence was first described in relation to sea-ice conditions by calculating the percentage of time bins with detections in four sea-ice concentration classes (0--5%, 5--15%, 15--50%, and >50%; @fig-iceocc). Daily detections were also examined in relation to signed distance from the ice edge. Sea ice was then treated differently in the two model types (@sec-stats). Sea-ice models related acoustic presence to sea-ice concentration using all recording bins, describing how occurrence varied with seasonal ice advance and retreat. Habitat models were intended to evaluate associations with other environmental conditions only when a species could plausibly be present. For each species, we therefore excluded bins with sea-ice concentrations above the highest bin-mean concentration at which that species was detected at any site. This filtering removed no bins containing detections and no bins from EI; the species-specific cutoffs and numbers of bins excluded are reported in Table \ref{tab:icecut}. Sea-ice concentration was consequently not included as a candidate predictor in the habitat models.
+Acoustic occurrence was first described in relation to sea-ice conditions by calculating the percentage of time bins with detections in four sea-ice concentration classes (0--5%, 5--15%, 15--50%, and >50%; @fig-iceocc). Daily detections were also examined in relation to signed distance from the ice edge (@fig-iceedge). Sea ice was then treated differently in the two model types (@sec-stats). Sea-ice models related acoustic presence to sea-ice concentration using all recording bins, describing how occurrence varied with seasonal ice advance and retreat. Habitat models were intended to evaluate associations with other environmental conditions only when a species could plausibly be present. For each species, we therefore excluded bins with sea-ice concentrations above the highest bin-mean concentration at which that species was detected at any site. This filtering removed no bins containing detections and no bins from EI; the species-specific cutoffs and numbers of bins excluded are reported in Table \ref{tab:icecut}. Sea-ice concentration was consequently not included as a candidate predictor in the habitat models.
 
 To place the recording years in a longer-term context, sea-ice phenology was described for each complete ice year (1 March through the end of February) of the AMSR2 record within each site's reference period: 2013--2018 at EI and 2013--2020 at KGI and CI (@fig-iceheat, @fig-icetimeline). Following Stammerjohn et al. (2008), ice advance was defined as the first day of the ice year beginning a run of at least five consecutive days with a box-mean sea-ice concentration of at least 15%. Retreat was defined as the last day of the final such run, and ice-season duration was calculated as the number of days between advance and retreat. We also calculated the number of ice days (days with at least 15% ice), maximum and mean sea-ice concentration, and cumulative ice exposure, expressed as the sum of daily concentrations in full-ice-day equivalents. Differences among sites and years in these annual metrics were partitioned using a two-way analysis of variance (site + year) over the ice years common to all sites (2013--2018). Each recording day was also assigned to one of five phases of its ice year: before advance, the first 30 days after advance, the ice season, the last 30 days before retreat, or after retreat. These analyses were descriptive.
 
@@ -237,7 +261,7 @@ Claude (Anthropic) was used to help write and revise the analysis code, and Clau
 
 ### Code availability {#sec-code}
 
-The R code used for all analyses and figures is available at \ins{repository URL; GitHub repository archived with a Zenodo DOI at publication}.
+The R code used for all analyses and figures is available on GitHub (https://github.com/nposdalj/south-shetland-odontocete-habitat) and archived on Zenodo (\ins{Zenodo DOI at publication}).
 
 # Results
 
@@ -271,7 +295,7 @@ The EI recording ended on 17 July 2014. No ice season occurred at EI in 2014 und
 
 Relative to the 15% ice edge (@fig-iceedge), the recorder was located inside the ice edge on `r ie("Pm", "KGI", "days_inside")` recording days at KGI and `r ie("Pm", "CI", "days_inside")` days at CI, and on no recording days at EI. At CI, sperm whales were detected on `r ie("Pm", "CI", "detection_days_inside")` of the `r ie("Pm", "CI", "days_inside")` days when the recorder was inside the ice edge (`r round(ie("Pm", "CI", "pct_inside_days_with_detection"))`% of days), compared with `r round(ie("Pm", "CI", "pct_outside_days_with_detection"))`% of days outside the edge. The recorder was as far as `r round(ie("Pm", "CI", "max_km_inside"))` km inside the edge on a sperm whale detection day (`r ie_date("Pm", "CI")`), when box-mean ice concentration was `r round(ie("Pm", "CI", "ice_pct_at_max_inside"))`%. At CI, killer whales were detected inside the edge on `r ie("Oo", "CI", "detection_days_inside")` of their `r ie("Oo", "CI", "detection_days")` detection days, with the recorder up to `r round(ie("Oo", "CI", "max_km_inside"))` km inside the edge. At KGI, killer whales were detected inside the edge on one day, when the recorder was `r round(ie("Oo", "KGI", "max_km_inside"))` km inside the edge and box-mean ice concentration was `r round(ie("Oo", "KGI", "ice_pct_at_max_inside"))`% (`r ie_date("Oo", "KGI")`). Long-finned pilot whales were detected inside the edge on `r ie("Gm", "CI", "detection_days_inside")` days at CI, with the recorder up to `r round(ie("Gm", "CI", "max_km_inside"))` km inside the edge, but were never detected inside the edge at KGI. Southern bottlenose whales, BW37 and BW58 were not detected on days when the recorder was inside the ice edge. On 21 August 2016, sperm whales were detected when AMSR2 indicated 81% box-mean ice concentration. The corresponding MODIS image showed large floes separated by leads, features that are not resolved by the 6.25-km AMSR2 grid (@fig-icemaps).
 
-![**Acoustic detections relative to the sea-ice edge.** Each point is one recording day, placed at the signed distance from the recorder to the nearest 15% AMSR2 ice edge (negative, blue shading: recorder inside the ice edge). Columns are sites (EI, KGI, CI) and rows are species; colored points are days with detections of that species and grey points days without. Points are jittered vertically.](../outputs/08_results_gams/ice_edge_detections.png){#fig-iceedge width=100%}
+![**Acoustic occurrence across sea-ice conditions.** Percentage of time bins with detections in each sea-ice concentration class (AMSR2, mean over the ±20 km box) at Elephant Island (EI), King George Island (KGI) and Clarence Island (CI). Labels give the number of bins per class; "no bins" indicates that the class did not occur during recording, and labels without bars indicate no detections (sperm whales were not detected at KGI). Bins were 4 days long (killer whales, 2 days). BW58 is not shown.](../outputs/08_results_gams/main_sea_ice_occurrence.png){#fig-iceocc width=100%}
 
 
 ## Species--site combinations with few detections
@@ -343,15 +367,15 @@ Recurring predictors did not have consistent fitted relationships. Presence was 
 
 # Data availability {.unnumbered}
 
-The acoustic detection data (daily presence per species and site) are available at \ins{repository and DOI}. The environmental data are publicly available: Copernicus Marine Service physics reanalysis (GLOBAL_MULTIYEAR_PHY_001_030) and biogeochemistry hindcast (GLOBAL_MULTIYEAR_BGC_001_029), AVISO+ FSLE, AMSR2 ASI sea-ice concentration (University of Bremen, https://seaice.uni-bremen.de), MODIS imagery (NASA Worldview), HYCOM, and the World Ocean Database \ins{DOIs}. Raw acoustic recordings are available from the corresponding author on reasonable request.
+The acoustic detection data (daily presence per species and site) are available from the Dryad Digital Repository (\ins{Dryad DOI}). The environmental data are publicly available: Copernicus Marine Service physics reanalysis (GLOBAL_MULTIYEAR_PHY_001_030) and biogeochemistry hindcast (GLOBAL_MULTIYEAR_BGC_001_029), AVISO+ FSLE, AMSR2 ASI sea-ice concentration (University of Bremen, https://seaice.uni-bremen.de), MODIS imagery (NASA Worldview), HYCOM, and the World Ocean Database \ins{DOIs}. Raw acoustic recordings are available from the corresponding author on reasonable request.
 
 # Acknowledgements {.unnumbered}
 
-\ins{Acknowledgements and funding: funder name, grant number, and the statement "The funder played no role in study design, data collection, analysis and interpretation of data, or the writing of this manuscript."} We acknowledge the use of imagery from the NASA Worldview application (https://worldview.earthdata.nasa.gov), part of the NASA Earth Science Data and Information System (ESDIS). The FSLE products were produced by AVISO+ through a collaboration between CLS, CNES, LOCEAN and CTOH; the code used to compute Finite Size Lyapunov Exponents was developed in collaboration between LOCEAN (F. d'Ovidio) and CLS. Funding for the development of HYCOM has been provided by the National Ocean Partnership Program and the Office of Naval Research. Data assimilative products using HYCOM are funded by the U.S. Navy. Computer time was made available by the DoD High Performance Computing Modernization Program. The output is publicly available at https://hycom.org.
+We thank Lauren M. Baggett, Clara Schoenbeck, Ally C. Rice, Anne Bartlett and Ana Širović for earlier analyses of these recordings, and Sean M. Wiggins, Ryan Griswold and Josh Jones for instrument development, preparation and fieldwork. We also thank the Prefectura Naval Argentina and the officers and crew of the vessel SB-15 Tango for their assistance with fieldwork. Funding was provided by the U.S. National Science Foundation (award 2427458), the International Whaling Commission, the International Whaling Commission Southern Ocean Research Partnership (Project SR6712), the University of California San Diego Academic Senate, the Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET) and Whale and Dolphin Conservation. The funders played no role in study design, data collection, analysis and interpretation of data, or the writing of this manuscript. We acknowledge the use of imagery from the NASA Worldview application (https://worldview.earthdata.nasa.gov), part of the NASA Earth Science Data and Information System (ESDIS). The FSLE products were produced by AVISO+ through a collaboration between CLS, CNES, LOCEAN and CTOH; the code used to compute Finite Size Lyapunov Exponents was developed in collaboration between LOCEAN (F. d'Ovidio) and CLS. Funding for the development of HYCOM has been provided by the National Ocean Partnership Program and the Office of Naval Research. Data assimilative products using HYCOM are funded by the U.S. Navy. Computer time was made available by the DoD High Performance Computing Modernization Program. The output is publicly available at https://hycom.org.
 
 # Author contributions {.unnumbered}
 
-\ins{Contributions by author initials, e.g. "NP analysed the data and wrote the manuscript ... All authors read and approved the final manuscript."}
+Conceptualization: NP, SB-P. Data curation: NP, JST, AS-B, MVRR, MLM, MAI. Formal analysis: NP, TS, JST, AS-B. Funding acquisition: NP, JAH, SB-P. Investigation: NP, JST, MVRR, MLM, MAI. Methodology: NP, TS. Project administration: NP, SB-P. Resources: NP, JAH, SB-P. Software: NP, TS, SS, AS-B. Supervision: NP, AS-B, SB-P. Validation: NP, SS. Visualization: NP, TS. Writing -- original draft: NP. Writing -- review and editing: all authors. All authors read and approved the final manuscript.
 
 # Competing interests {.unnumbered}
 
@@ -397,7 +421,7 @@ duty_table() |>
 
 ![**AMSR2 sea-ice concentration and MODIS imagery at Clarence Island.** Pairs of AMSR2 sea-ice concentration and MODIS true-colour images (satellite given in each panel title) of a 120 × 120 km area around Clarence Island (CI) on four days in 2016 with detections and partly cloud-free imagery. Maps are in Antarctic polar stereographic projection, so north is not up; the north arrow and scale bar in the first MODIS panel apply to all panels. Red outline: ±20 km box; yellow point: recorder; white lines: 15% ice edge; grey cells: land. The header of each pair gives the species detected, the AMSR2 box-mean concentration, the fraction of the box with open water (< 15% ice) and the recorder's distance to the ice edge. On 21 August, AMSR2 shows near-continuous ice over the box, whereas MODIS shows large floes separated by leads.](../outputs/03_sea_ice/ice_maps_modis.png){#fig-icemaps width=100%}
 
-![**Acoustic occurrence across sea-ice conditions.** Percentage of time bins with detections in each sea-ice concentration class (AMSR2, mean over the ±20 km box) at Elephant Island (EI), King George Island (KGI) and Clarence Island (CI). Labels give the number of bins per class; "no bins" indicates that the class did not occur during recording, and labels without bars indicate no detections (sperm whales were not detected at KGI). Bins were 4 days long (killer whales, 2 days). BW58 is not shown.](../outputs/08_results_gams/main_sea_ice_occurrence.png){#fig-iceocc width=100%}
+![**Acoustic detections relative to the sea-ice edge.** Each point is one recording day, placed at the signed distance from the recorder to the nearest 15% AMSR2 ice edge (negative, blue shading: recorder inside the ice edge). Columns are sites (EI, KGI, CI) and rows are species; colored points are days with detections of that species and grey points days without. Points are jittered vertically.](../outputs/08_results_gams/ice_edge_detections.png){#fig-iceedge width=100%}
 
 ```{r}
 #| label: icecut
