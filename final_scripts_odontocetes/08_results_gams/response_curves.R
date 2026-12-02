@@ -60,9 +60,9 @@ PREDICTOR_ORDER <- c("temperature_surface_anom", "temperature_mid_anom",
                      "temperature_deep_anom", "mixed_layer_anom", "FSLE",
                      "fsle_orient", "EKE_mid", "EKE_deep", "chla_lag3_anom")
 PREDICTOR_SHORT <- c(
-  temperature_surface_anom = "Temperature anomaly,\nsurface layer (°C)",
-  temperature_mid_anom     = "Temperature anomaly,\nmid-water layer (°C)",
-  temperature_deep_anom    = "Temperature anomaly,\ndeep layer (°C)",
+  temperature_surface_anom = "Temperature\nanomaly, surface\nlayer (°C)",
+  temperature_mid_anom     = "Temperature\nanomaly, mid-water\nlayer (°C)",
+  temperature_deep_anom    = "Temperature\nanomaly, deep\nlayer (°C)",
   mixed_layer_anom         = "Mixed layer depth\nanomaly (m)",
   FSLE                     = "FSLE (day⁻¹)",
   fsle_orient              = "FSLV orientation (°)",
@@ -224,10 +224,12 @@ ice_plot <- ggplot(ice_plot_data, aes(x_plot, .estimate, colour = site, fill = s
   scale_fill_manual(values = SITE_COLORS, guide = "none") +
   labs(x = NULL, y = "Centered partial effect (log scale)") +
   theme_bw(base_size = 9) +
-  guides(colour = guide_legend(order = 1), fill = guide_legend(order = 1)) +
+  # Site is shown by colour and given in the caption; only the line-type
+  # (AR(1) robustness) key is drawn, with keys wide enough to show the dashes.
+  guides(colour = "none", fill = "none") +
   theme(panel.grid.minor = element_blank(), strip.background = element_blank(),
         strip.placement = "outside", strip.text.y = element_text(angle = 0, hjust = 0, face = "bold"),
-        legend.position = "top", legend.box = "vertical", legend.spacing.y = unit(0, "pt"))
+        legend.position = "top", legend.key.width = unit(1.2, "cm"))
 ice_h <- 1.9 * length(ice_species) + 0.8
 ice_w <- 2.6 * n_ice_cols + 1.6
 ggsave(file.path(RESULTS_DIR, "supplementary_sea_ice_response_curves.png"), ice_plot,
@@ -302,16 +304,37 @@ row_limits <- hab_curves |>
 
 term_p <- bind_rows(map(hab_models, "terms")) |> select(species, site, variable, p_value)
 
+# Robustness to residual autocorrelation (05_ar1_sensitivity.R; column
+# robust_ar1 of the habitat term table written by the GAM-table script):
+# solid = robust, dashed = not robust. Without the table all curves are solid.
+terms_file <- file.path(RESULTS_DIR, paste0(HABITAT_LABEL, "_habitat_gam_table_terms.csv"))
+term_robust <- if (file.exists(terms_file)) {
+  read_csv(terms_file, show_col_types = FALSE) |>
+    transmute(species, site, variable, robust = coalesce(as.logical(robust_ar1), TRUE))
+} else distinct(term_p, species, site, variable) |> mutate(robust = TRUE)
+
+# Publication-grid layout (inches) and font sizes (pt). The grid is saved at
+# its printed size (main grid, 7 columns: ~7 in wide, for placement at the
+# full text width), so these are the printed font sizes.
+GRID_COL_W  <- 0.93  # per predictor column
+GRID_ROW_H  <- 0.8   # per model row
+P_HEADROOM  <- 0.3   # space above the curve range for the p-label (fraction)
+GRID_FONT   <- 6.5   # tick labels, p-labels and the note line
+GRID_TITLE  <- 7     # x-axis (predictor) titles
+GRID_ROWLAB <- 7.5   # row (species site) labels
+GRID_YTITLE <- 8     # shared y-axis title
+
 grid_cell <- function(sp, st, v, first_col, last_row) {
   d <- filter(hab_curves, species == sp, site == st, variable == v)
   xr <- unlist(x_ranges[x_ranges$variable == v, c("lo", "hi")])
   yr <- unlist(row_limits[row_limits$species == sp & row_limits$site == st, c("lo", "hi")])
-  theme_cell <- theme_bw(base_size = 7) +
+  theme_cell <- theme_bw(base_size = GRID_TITLE) +
     theme(panel.grid = element_blank(), plot.margin = margin(2, 2, 2, 2),
-          axis.title.y = if (first_col) element_text(size = 7, face = "bold",
+          axis.title.y = if (first_col) element_text(size = GRID_ROWLAB, face = "bold",
                                                      colour = SITE_COLORS[[st]]) else element_blank(),
-          axis.text.x = element_text(size = 5.5),
-          axis.title.x = if (last_row) element_text(size = 6.5) else element_blank())
+          axis.text = element_text(size = GRID_FONT),
+          axis.ticks.length = unit(1.5, "pt"),
+          axis.title.x = if (last_row) element_text(size = GRID_TITLE) else element_blank())
   ylab <- paste0(sp, " ", st)
   if (nrow(d) == 0) {
     return(ggplot() + coord_cartesian(xlim = xr, ylim = yr) +
@@ -320,6 +343,9 @@ grid_cell <- function(sp, st, v, first_col, last_row) {
                    axis.text = element_blank()))
   }
   p <- term_p$p_value[term_p$species == sp & term_p$site == st & term_p$variable == v]
+  rob <- term_robust$robust[term_robust$species == sp & term_robust$site == st &
+                              term_robust$variable == v]
+  rob <- if (length(rob) == 1) rob else TRUE
   obs <- filter(hab_rugs, species == sp, site == st, variable == v)
   h <- density_curves(obs$x, obs$detected, xr, yr)
   ggplot(d, aes(x, .estimate)) +
@@ -328,11 +354,17 @@ grid_cell <- function(sp, st, v, first_col, last_row) {
     geom_ribbon(data = h, aes(x = x, ymin = ymin, ymax = y_det), inherit.aes = FALSE,
                 fill = SITE_COLORS[[st]], alpha = 0.55, colour = NA) +
     geom_hline(yintercept = 0, colour = "grey70", linewidth = 0.25) +
-    geom_ribbon(aes(ymin = .lower_ci, ymax = .upper_ci), fill = SITE_COLORS[[st]], alpha = 0.2) +
-    geom_line(colour = SITE_COLORS[[st]], linewidth = 0.6) +
-    annotate("text", x = xr[2], y = yr[2], hjust = 1.05, vjust = 1.3, size = 1.9,
-             label = paste0("p ", p_label(p))) +
-    coord_cartesian(xlim = xr, ylim = yr) +
+    # Bands are clipped at the top of the curve range (as before); the strip
+    # above it (P_HEADROOM) holds the p-label so it never overlaps the data.
+    geom_ribbon(aes(ymin = .lower_ci, ymax = pmin(.upper_ci, yr[2] + 0.05 * diff(yr))),
+                fill = SITE_COLORS[[st]], alpha = 0.2) +
+    geom_line(colour = SITE_COLORS[[st]], linewidth = 0.6,
+              linetype = if (rob) "solid" else "22") +
+    annotate("text", x = xr[2], y = yr[2] + P_HEADROOM * diff(yr), hjust = 1.05, vjust = 0.6,
+             size = GRID_FONT / .pt, label = paste0("p ", p_label(p))) +
+    scale_x_continuous(breaks = scales::breaks_pretty(n = 3)) +
+    scale_y_continuous(breaks = \(l) { b <- pretty(yr, n = 3); b[b >= yr[1] & b <= yr[2]] }) +
+    coord_cartesian(xlim = xr, ylim = c(yr[1], yr[2] + P_HEADROOM * diff(yr))) +
     labs(x = PREDICTOR_SHORT[[v]], y = ylab) +
     theme_cell
 }
@@ -348,9 +380,21 @@ save_grid <- function(cols, rows, file_stem) {
                                               last_row = r == nrow(rows))
     }
   }
-  fig <- wrap_plots(cells, ncol = length(cols), byrow = TRUE)
-  w <- 1.45 * length(cols) + 0.5
-  h <- 1.05 * nrow(rows) + 0.6
+  # Shared y-axis title as a narrow left column; note on line types below
+  ytitle <- wrap_elements(full = grid::textGrob("Partial effect (log scale)", rot = 90,
+                                                gp = grid::gpar(fontsize = GRID_YTITLE)))
+  w_main <- GRID_COL_W * length(cols) + 0.35
+  fig <- (ytitle | wrap_plots(cells, ncol = length(cols), byrow = TRUE)) +
+    plot_layout(widths = c(0.15, w_main))
+  # The note needs ~3 in; narrower grids rely on the figure legend
+  if (w_main >= 3.5) {
+    fig <- fig +
+      plot_annotation(caption = "Solid: robust; dashed: not robust in the AR(1) sensitivity analysis",
+                      theme = theme(plot.caption = element_text(size = GRID_FONT, hjust = 0.5,
+                                                                margin = margin(2, 0, 0, 0))))
+  }
+  w <- w_main + 0.15
+  h <- GRID_ROW_H * nrow(rows) + 0.8
   ggsave(file.path(RESULTS_DIR, paste0(file_stem, ".png")), fig, width = w, height = h,
          dpi = 600, device = ragg::agg_png, bg = "white")
   ggsave(file.path(RESULTS_DIR, paste0(file_stem, ".pdf")), fig, width = w, height = h,

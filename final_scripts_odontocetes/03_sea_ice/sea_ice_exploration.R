@@ -79,8 +79,8 @@ ice <- read_csv(F_ENV_DAILY, show_col_types = FALSE) |>
   group_by(site, ice_year) |> filter(n() >= 365) |> ungroup() |>
   filter(day <= 365) |>   # drop 29 Feb overflow so every ice year has 365 days
   mutate(site = site_f(site), recording = ice_year == REC_YEAR[as.character(site)])
-day_breaks <- c(1, 32, 93, 154, 215, 276, 337)   # 1 Mar, Apr, Jun, Aug, Oct, Dec, Feb
-day_labels <- c("Mar", "Apr", "Jun", "Aug", "Oct", "Dec", "Feb")
+day_breaks <- c(1, 93, 154, 215, 276, 337)   # 1 Mar, Jun, Aug, Oct, Dec, Feb (no Apr: overlaps Mar)
+day_labels <- c("Mar", "Jun", "Aug", "Oct", "Dec", "Feb")
 
 # -----------------------------------------------------------------------------
 # 2. Phenology per site x ice year x threshold
@@ -254,21 +254,41 @@ det2 <- rec_days2 |>
   pivot_longer(any_of(c(MODELED_SPECIES, "BW58")), names_to = "species", values_to = "minutes") |>
   filter(minutes > 0) |>
   mutate(species = factor(species, rev(c(MODELED_SPECIES, "BW58"))))
+# Two-monthly ticks (1 Feb, Apr, Jun, Aug, Oct, Dec, Feb) so labels do not crowd
 x_axis <- scale_x_continuous(limits = c(FEB_START - 0.5, 365.5), expand = c(0, 0),
-                             breaks = c(FEB_START, day_breaks), labels = c("Feb", day_labels))
+                             breaks = c(FEB_START, 32, 93, 154, 215, 276, 337),
+                             labels = c("Feb", "Apr", "Jun", "Aug", "Oct", "Dec", "Feb"))
+# Line key: recording year = solid (site colour, thicker); median of complete
+# ice years = dotted (site colour, thinner); 10-90th percentile of complete
+# ice years = shaded band.
+# Vertical lines (separate key): advance = solid, retreat = dashed (black).
+SERIES <- c(rec = "Recording year", med = "Median of complete ice years")
 p_top <- ggplot(clim2, aes(day)) +
   geom_rect(data = not_rec2, aes(xmin = xmin, xmax = xmax, ymin = -Inf, ymax = Inf),
             inherit.aes = FALSE, fill = "grey88") +
-  geom_ribbon(aes(ymin = 100 * lo, ymax = 100 * hi, fill = site), alpha = 0.25) +
-  geom_line(aes(y = 100 * med, colour = site), linewidth = 0.4, linetype = "dashed") +
-  geom_line(data = rec_year_ice, aes(y = 100 * sic, colour = site), linewidth = 0.55) +
-  geom_vline(data = marks2, aes(xintercept = day, linetype = event), linewidth = 0.4) +
+  geom_ribbon(aes(ymin = 100 * lo, ymax = 100 * hi, fill = site,
+                  alpha = "10\u201390th percentile")) +
+  geom_line(aes(y = 100 * med, colour = site, linetype = SERIES[["med"]]), linewidth = 0.35) +
+  geom_line(data = rec_year_ice, aes(y = 100 * sic, colour = site, linetype = SERIES[["rec"]]),
+            linewidth = 0.55) +
   facet_wrap(~ site, nrow = 1) +
   scale_colour_manual(values = SITE_COLORS, guide = "none") +
   scale_fill_manual(values = SITE_COLORS, guide = "none") +
-  scale_linetype_manual(values = c(advance = "solid", retreat = "dashed"), name = "Ice (15%)") +
+  scale_alpha_manual(values = 0.25, name = NULL,
+                     guide = guide_legend(order = 2, override.aes = list(fill = "grey45"))) +
+  scale_linetype_manual(values = setNames(c("solid", "11"), unname(SERIES)), breaks = unname(SERIES),
+                        name = NULL, guide = guide_legend(order = 1, override.aes = list(
+                          linewidth = c(0.55, 0.45), colour = "grey25"))) +
+  ggnewscale::new_scale("linetype") +
+  geom_vline(data = marks2, aes(xintercept = day, linetype = event), linewidth = 0.4) +
+  scale_linetype_manual(values = c(advance = "solid", retreat = "dashed"),
+                        labels = c(advance = "advance", retreat = "retreat"),
+                        name = "Recording year, 15% threshold:",
+                        guide = guide_legend(order = 3)) +
   x_axis + labs(x = NULL, y = "Sea-ice concentration (%)") + theme_ice +
-  theme(axis.text.x = element_blank(), legend.position = "top")
+  theme(axis.text.x = element_blank(), legend.position = "top", panel.spacing.x = unit(0.45, "cm"),
+        legend.key.width = unit(0.7, "cm"), legend.title = element_text(size = 7.5),
+        legend.box.spacing = unit(0, "cm"), legend.margin = margin(0, 6, 0, 6))
 p_bot <- ggplot(det2, aes(day, species)) +
   geom_rect(data = not_rec2, aes(xmin = xmin, xmax = xmax, ymin = -Inf, ymax = Inf),
             inherit.aes = FALSE, fill = "grey88") +
@@ -280,8 +300,8 @@ p_bot <- ggplot(det2, aes(day, species)) +
   scale_linetype_manual(values = c(advance = "solid", retreat = "dashed")) +
   scale_y_discrete(drop = FALSE) +
   x_axis + labs(x = NULL, y = "Detection days") + theme_ice +
-  theme(strip.text = element_blank())
-save_fig(p_top / p_bot + plot_layout(heights = c(1, 1.2)), "ice_climatology_detections", 10, 5)
+  theme(strip.text = element_blank(), panel.spacing.x = unit(0.45, "cm"))
+save_fig(p_top / p_bot + plot_layout(heights = c(1, 1.2)), "ice_climatology_detections", 8.5, 5)
 
 print(anova_tbl, width = Inf); print(synchrony)
 print(filter(rank_tbl, threshold_pct == 15) |> select(-threshold_pct), n = Inf, width = Inf)

@@ -48,9 +48,9 @@ VARS <- c(ice_conc = "Sea-ice concentration (%)",
           temperature_mid = "Temperature, mid-water (°C)",
           temperature_deep = "Temperature, deep (°C)",
           mixed_layer = "Mixed layer depth (m)",
-          FSLE = "FSLE (per day)",
-          EKE_mid = "EKE, mid-water (cm2 s-2)",
-          EKE_deep = "EKE, deep (cm2 s-2)")
+          FSLE = "FSLE (day⁻¹)",
+          EKE_mid = "EKE, mid-water (cm² s⁻²)",
+          EKE_deep = "EKE, deep (cm² s⁻²)")
 COMMON <- c(start = "03-05", end = "07-17")       # covered by all three recordings
 RECORDING <- tibble(site = c("EI", "KGI", "CI"),
                     start = as.Date(c("2014-03-05", "2015-02-10", "2016-02-04")),
@@ -162,12 +162,17 @@ write_csv(sig3(rec_split),  out_path("05_environmental_data", "site_year_tests_r
 # -----------------------------------------------------------------------------
 # Figure: annual mean per year at each site; recording years circled
 # -----------------------------------------------------------------------------
-ann <- yearly$annual
+# Horizontal jitter computed once (fixed seed) and stored in the data, so the
+# recording-year circles sit exactly on their coloured points.
+set.seed(1)
+ann <- yearly$annual |>
+  mutate(x_jit = as.integer(site) + runif(n(), -0.08, 0.08))
 rec_pts <- ann |> filter(year == RECORDING_YEAR[as.character(site)])
 p <- ggplot(ann, aes(site, value, colour = site)) +
   geom_boxplot(outlier.shape = NA, width = 0.5, colour = "grey60") +
-  geom_point(position = position_jitter(width = 0.08, seed = 1), size = 1, alpha = 0.6) +
-  geom_point(data = rec_pts, shape = 21, size = 3, stroke = 1, fill = NA, colour = "black") +
+  geom_point(aes(x = x_jit), size = 1, alpha = 0.6) +
+  geom_point(data = rec_pts, aes(x = x_jit), shape = 21, size = 3, stroke = 1,
+             fill = NA, colour = "black") +
   facet_wrap(~ factor(VARS[variable], VARS), scales = "free_y", ncol = 4) +
   scale_colour_manual(values = SITE_COLORS, guide = "none") +
   labs(x = NULL, y = "Annual mean") +
@@ -182,9 +187,9 @@ for (ext in c("png", "pdf")) ggsave(out_path("05_environmental_data", paste0("si
 ts <- env |>
   select(site, date, year, temperature_mid, temperature_deep) |>
   pivot_longer(c(temperature_mid, temperature_deep), names_to = "layer") |>
-  mutate(layer = factor(c(temperature_mid = "Mid-water (100-500 m)",
-                          temperature_deep = "Deep (500-1000 m)")[layer],
-                        c("Mid-water (100-500 m)", "Deep (500-1000 m)")),
+  mutate(layer = factor(c(temperature_mid = "Mid-water (100–500 m)",
+                          temperature_deep = "Deep (500–1000 m)")[layer],
+                        c("Mid-water (100–500 m)", "Deep (500–1000 m)")),
          site = factor(site, SITE_ORDER),
          doy = as.Date(paste0("2000-", format(date, "%m-%d"))))
 rec_shade <- RECORDING |> filter(site == "EI") |>
@@ -197,7 +202,9 @@ p2 <- ggplot(ts, aes(doy, value, group = year)) +
   geom_line(data = filter(ts, year != 2014), colour = "grey55", linewidth = 0.25) +
   geom_line(data = filter(ts, year == 2014), colour = "black", linewidth = 0.6) +
   facet_grid(layer ~ site) +
-  scale_x_date(date_labels = "%b", date_breaks = "3 months") +
+  scale_x_date(date_labels = "%b",
+               breaks = seq(as.Date("2000-01-01"), as.Date("2000-11-01"), by = "2 months"),
+               limits = as.Date(c("2000-01-01", "2000-12-31")), expand = c(0, 0)) +
   labs(x = NULL, y = "Temperature (°C)") +
   theme_bw(base_size = 9) +
   theme(strip.background = element_blank(), panel.grid.minor = element_blank())

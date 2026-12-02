@@ -10,6 +10,10 @@
 #           server, https://www.ncei.noaa.gov/thredds-ocean/dodsC/ncei/wod/
 # Outputs : DOWNLOAD_DIR/wod/wod_<probe>_<year>_region.csv (one per file with
 #             casts in the region; cache, so the script can be re-run)
+#           outputs/05b_hycom_comparison/wod_file_provenance.csv
+#             probe, year, url, accessed, id, date_created, date_modified,
+#             references_attribute (one row per WOD file read; identifies
+#             the quarterly WOD update build)
 #           outputs/05b_hycom_comparison/insitu_profiles.csv
 #             cast_id, probe, platform, time (UTC), lat, lon, depth_m,
 #             temperature (deg C), temperature_flag, temperature_profile_flag,
@@ -57,6 +61,11 @@ WOD_VARS     <- c(temperature = "Temperature", salinity = "Salinity",
                   oxygen = "Oxygen")
 WOD_DIR      <- file.path(DOWNLOAD_DIR, "wod")
 SECTION      <- "05b_hycom_comparison"
+# Provenance of every WOD file read (added 2026-12-01): the files are rebuilt
+# with each quarterly WOD update, so the global attributes `id` (build path,
+# e.g. .../wod_update_nc/Feb2026/...) and `date_created` identify the update
+# that was used. The `references` attribute is stale (it still names WOD18).
+WOD_PROVENANCE <- out_path(SECTION, "wod_file_provenance.csv")
 dir.create(WOD_DIR, recursive = TRUE, showWarnings = FALSE)
 
 # -----------------------------------------------------------------------------
@@ -83,6 +92,20 @@ cast_text <- function(nc, var, i) {
   trimws(as.character(out))
 }
 
+# Append the global attributes that identify a WOD file's update build to
+# WOD_PROVENANCE (one row per file read, with the access date).
+record_provenance <- function(nc, probe, year, url) {
+  att <- function(name) {
+    a <- ncatt_get(nc, 0, name)
+    if (isTRUE(a$hasatt)) as.character(a$value) else NA_character_
+  }
+  row <- tibble(probe = probe, year = year, url = url, accessed = Sys.Date(),
+                id = att("id"), date_created = att("date_created"),
+                date_modified = att("date_modified"),
+                references_attribute = att("references"))
+  write_csv(row, WOD_PROVENANCE, append = file.exists(WOD_PROVENANCE))
+}
+
 # All casts of one WOD file inside the region, as a long table (one row per
 # cast x depth).
 read_wod_file <- function(probe, year) {
@@ -93,6 +116,7 @@ read_wod_file <- function(probe, year) {
     return(NULL)
   }
   on.exit(nc_close(nc))
+  record_provenance(nc, probe, year, url)
 
   lat <- as.vector(ncvar_get(nc, "lat"))
   lon <- as.vector(ncvar_get(nc, "lon"))

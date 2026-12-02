@@ -88,10 +88,11 @@ A companion paper on baleen whales at the same sites is being written by Nicole 
 
 | Section | State |
 |---|---|
-| Title, authors | Placeholders |
-| Abstract | Drafted and revised 30 Nov. Check it against the journal limit. |
+| Title | "Species-specific habitat associations of Antarctic odontocetes in the South Shetland Islands" (set 1 Dec) |
+| Authors | Placeholder |
+| Abstract | Rewritten by Natalie 1 Dec (about 313 words). npj Acoustics shows no clear abstract limit, so it is kept at this length for now. |
 | **Introduction** | **Not written.** Contains one draft paragraph on the oceanographic setting, moved there from Study area, to adapt. |
-| Methods | Complete. Order: study area, acoustic detection, environmental data (with ocean-model comparison), water-column layers, sea ice, statistical analyses. A few placeholders (see §7). |
+| Methods | Complete; Study area and Acoustic detection rewritten by Natalie 1 Dec (sperm whale threshold 125 dB pp confirmed, killer whale method added, BW29 attributed to southern bottlenose whales). Order: study area, acoustic detection, environmental data (with ocean-model comparison), water-column layers, sea ice, statistical analyses. A few placeholders (see §7). |
 | Results | Complete: occurrence, sea ice, rare combinations, choice of ocean model, habitat associations, patterns across sites (3.6). |
 | **Discussion** | **Not written.** Contains draft notes on concurvity, site/year, sea ice and detections inside the ice edge, plus a list of further points. |
 | Data availability, Acknowledgements, Author contributions | Partly filled; placeholders remain. |
@@ -134,16 +135,11 @@ A companion paper on baleen whales at the same sites is being written by Nicole 
    - ambient noise from ice and wind affecting detection
    - validation used raw values, while the models use anomalies
    - the permutation result
-3. Title.
-4. Check the abstract against the journal limit.
 
 **Needs Natalie or co-authors, not the assistant**
 - Author list and affiliations, contributions, funding and grant numbers.
 - Data DOIs and the repository.
-- Sperm whale detector received-level threshold (to confirm with the analyst).
-- Killer whale detection method (placeholder).
 - Detection ranges.
-- BW29 attribution: southern bottlenose whale or *Mesoplodon* sp.?
 
 **Decisions pending**
 - Should main-text Figure 4 (detections vs. distance to the ice edge) be swapped with, or joined by, the ice-class occurrence figure (S7)? The recommendation so far is to swap them.

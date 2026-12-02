@@ -85,7 +85,9 @@ MODIS_DIR          <- file.path(DOWNLOAD_DIR, "modis")
 MODIS_MIN_COVERAGE <- 0.2  # min fraction of box ocean pixels with valid SST
 MIN_DAYS_PER_MONTH <- 5    # min matched days in a month to compute anomalies
 
-PRODUCT_COLORS <- c(Copernicus = "#0072B2", HYCOM = "#D55E00", MODIS = "#333333")
+# Copernicus black (the earlier blue was too close to the CI site colour),
+# HYCOM orange, MODIS points mid-grey so they stand apart from the black line
+PRODUCT_COLORS <- c(Copernicus = "black", HYCOM = "#D55E00", MODIS = "grey55")
 
 if (!file.exists(F_COP_PHY_DEPTH)) {
   stop("Copernicus input not found: ", F_COP_PHY_DEPTH,
@@ -281,7 +283,8 @@ theme_s1 <- theme_bw(base_size = 9) +
   theme(panel.grid.minor = element_blank(),
         strip.background = element_blank(),
         strip.text       = element_text(face = "bold", hjust = 0),
-        legend.position  = "top")
+        legend.position  = "top",
+        panel.spacing.x  = unit(0.4, "cm"))
 
 # (a) Surface temperature time series: model lines, MODIS days as points.
 ts_models <- bind_rows(

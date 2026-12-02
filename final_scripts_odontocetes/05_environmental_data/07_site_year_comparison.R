@@ -13,8 +13,10 @@
 #               differences between recordings are more likely site effects.
 #           (2) Was each site's recording period typical for that site?
 #               The mean over the recording window is compared with the same
-#               calendar window in every other year of the 10-year record.
-# Inputs  : F_ENV_DAILY (10-year daily predictors per site)
+#               calendar window in every other year of the site's record
+#               (whole calendar years EI 2009-2019, KGI 2010-2021,
+#               CI 2011-2021).
+# Inputs  : F_ENV_DAILY (daily predictors per site, 11-12 calendar years)
 # Outputs : outputs/05_environmental_data/site_year_variance.csv
 #           outputs/05_environmental_data/site_year_recording_percentile.csv
 #           outputs/05_environmental_data/site_year_comparison.png/.pdf
@@ -38,9 +40,9 @@ VARS <- c(ice_conc = "Sea-ice concentration (%)",
           temperature_mid = "Temperature, mid-water layer (°C)",
           temperature_deep = "Temperature, deep layer (°C)",
           mixed_layer = "Mixed layer depth (m)",
-          FSLE = "FSLE (per day)",
-          EKE_mid = "EKE, mid-water layer (cm2 s-2)",
-          EKE_deep = "EKE, deep layer (cm2 s-2)")
+          FSLE = "FSLE (day⁻¹)",
+          EKE_mid = "EKE, mid-water layer (cm² s⁻²)",
+          EKE_deep = "EKE, deep layer (cm² s⁻²)")
 # Chl-a removed (decision N. Posdaljian 2026-11-25: not used in the paper).
 RECORDING <- tibble(site = c("EI", "KGI", "CI"),
                     start = as.Date(c("2014-03-05", "2015-02-10", "2016-02-04")),
@@ -79,7 +81,8 @@ write_csv(partition, out_path("05_environmental_data", "site_year_variance.csv")
 
 # -----------------------------------------------------------------------------
 # 2. Was the recording period typical for its site? (same calendar window,
-#    every year of the 10-year record)
+#    every other year of the site's record: EI 2009-2019, KGI 2010-2021,
+#    CI 2011-2021)
 # -----------------------------------------------------------------------------
 window_mean <- function(d, start, end, shift_years, v) {
   s <- seq(start, by = paste(shift_years, "years"), length.out = 2)[2]
@@ -117,11 +120,13 @@ rec_dat <- plot_dat |>
 
 p <- ggplot(plot_dat, aes(month, value, colour = site, linetype = year)) +
   geom_line(linewidth = 0.4, alpha = 0.6) +
-  geom_point(data = rec_dat, size = 1.3) +
+  # Recording-month points: shape by year (e.g. KGI Jan 2016 is a square)
+  geom_point(data = rec_dat, aes(shape = year), size = 1.3) +
   facet_wrap(~ variable, scales = "free_y", ncol = 3) +
   scale_colour_manual(values = SITE_COLORS, name = "Site") +
   scale_linetype_manual(values = c("2014" = "solid", "2015" = "dashed", "2016" = "dotted"),
                         name = "Year") +
+  scale_shape_manual(values = c("2014" = 16, "2015" = 17, "2016" = 15), name = "Year") +
   scale_x_continuous(breaks = c(1, 4, 7, 10), labels = c("Jan", "Apr", "Jul", "Oct")) +
   labs(x = NULL, y = NULL) +
   theme_bw(base_size = 9) +

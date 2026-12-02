@@ -69,7 +69,9 @@ REGION_LAT  <- c(-63, -60)
 PROBE_LABELS <- c(apb = "Animal-borne (seal tag)", pfl = "Argo float",
                   ctd = "Ship CTD", osd = "Bottle / low-res. CTD",
                   xbt = "XBT (temperature only)")
-MODEL_COLORS <- c(Copernicus = "#0072B2", HYCOM = "#D55E00")
+# Copernicus in near-black (as in Fig. S3) so it is not confused with the CI
+# site blue; HYCOM orange
+MODEL_COLORS <- c(Copernicus = "grey15", HYCOM = "#D55E00")
 VAR_LABELS   <- c(temperature = "Temperature (°C)", salinity = "Salinity",
                   oxygen = "Oxygen (mmol m⁻³)")
 
@@ -218,28 +220,69 @@ boxes <- SITES |>
             ymin = box_lat_min, ymax = box_lat_max)
 
 bathy <- load_bathymetry(xlim = REGION_LON, ylim = REGION_LAT)
+# Shared map frame (map_helpers.R) with the scale bar bottom-left; the north
+# arrow is moved to the top-left, away from the seal-tag cluster off the
+# Peninsula.
+frame <- map_frame(xlim = REGION_LON, ylim = REGION_LAT, corner = "bl")
+frame[[1]] <- annotation_scale(location = "bl", width_hint = 0.2,
+                               bar_cols = c("white", INK_COLOR), text_col = INK_COLOR,
+                               line_col = INK_COLOR, height = unit(0.15, "cm"),
+                               pad_x = unit(0.15, "cm"), pad_y = unit(0.15, "cm"),
+                               text_cex = 0.6)
+frame[[2]] <- annotation_north_arrow(location = "tl", which_north = "true",
+                                     height = unit(0.6, "cm"), width = unit(0.45, "cm"),
+                                     pad_x = unit(0.15, "cm"), pad_y = unit(0.15, "cm"),
+                                     style = north_arrow_fancy_orienteering(
+                                       line_col = INK_COLOR,
+                                       fill = c("white", INK_COLOR),
+                                       text_col = INK_COLOR, text_size = 6))
+# Dense profile types (seal tags, floats, XBT) are drawn first and small; the
+# sparse ship CTD and bottle casts are drawn larger on top so they stay visible.
+FOREGROUND_PROBES <- PROBE_LABELS[c("ctd", "osd")]
+# Site markers and labels as in site_layers() (map_helpers.R), scaled down for
+# the 180-mm figure
+site_pts <- SITES |> mutate(site = factor(site, levels = SITE_ORDER))
+site_marks <- list(
+  geom_point(data = site_pts, aes(lon, lat, colour = site), shape = 21,
+             fill = "white", size = 2, stroke = 1, show.legend = FALSE),
+  scale_colour_manual(values = SITE_COLORS, guide = "none"),
+  geom_label(data = site_pts, aes(lon + 0.3, lat - 0.13, label = site),
+             size = 2.8, fontface = "bold", colour = INK_COLOR,
+             fill = alpha("white", 0.8), linewidth = 0,
+             label.padding = unit(0.1, "lines"))
+)
 map_panel <- ggplot() +
   bathymetry_layers(bathy, ocean_alpha = 0.6) +
   geom_rect(data = boxes, aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax),
-            fill = NA, colour = "black", linewidth = 0.6) +
-  site_layers() +
-  # site_layers() sets the site colour scale; the profile types get their own
+            fill = NA, colour = "black", linewidth = 0.4) +
+  site_marks +
+  # site_marks sets the site colour scale; the profile types get their own
   new_scale_colour() +
-  geom_point(data = used_casts, aes(lon, lat, colour = probe, shape = probe),
-             size = 1.4, alpha = 0.8) +
-  scale_colour_manual(values = c("#e66101", "#5e3c99", "#1b7837", "#b2182b", "grey20"),
+  geom_point(data = filter(used_casts, !probe %in% FOREGROUND_PROBES),
+             aes(lon, lat, colour = probe, shape = probe), size = 0.6, alpha = 0.8) +
+  geom_point(data = filter(used_casts, probe %in% FOREGROUND_PROBES),
+             aes(lon, lat, colour = probe, shape = probe), size = 1.8) +
+  scale_colour_manual(values = set_names(c("#e66101", "#5e3c99", "#1b7837", "#b2182b", "grey20"),
+                                         PROBE_LABELS),
                       name = "Profile type", drop = TRUE) +
-  scale_shape_manual(values = c(16, 17, 15, 18, 4), name = "Profile type", drop = TRUE) +
-  map_frame(xlim = REGION_LON, ylim = REGION_LAT, corner = "bl") +
-  # Legends below the map: horizontal depth bar and profile types in two rows
+  scale_shape_manual(values = set_names(c(16, 17, 15, 18, 4), PROBE_LABELS),
+                     name = "Profile type", drop = TRUE) +
+  frame +
+  # Legends below the map: horizontal depth bar and profile types in two columns
   guides(fill = guide_colourbar(direction = "horizontal", title.position = "top",
-                                barwidth = unit(5, "cm"), barheight = unit(0.35, "cm"),
+                                barwidth = unit(4.6, "cm"), barheight = unit(0.25, "cm"),
                                 order = 1),
-         colour = guide_legend(nrow = 3, title.position = "top", order = 2),
-         shape = guide_legend(nrow = 3, title.position = "top", order = 2)) +
-  theme(legend.position = "bottom", legend.box = "horizontal",
-        legend.key.height = unit(0.4, "cm"), legend.key.width = unit(0.4, "cm"),
-        legend.title = element_text(size = 9), legend.text = element_text(size = 8))
+         colour = guide_legend(ncol = 2, title.position = "top", order = 2,
+                               override.aes = list(size = 1.6)),
+         shape = guide_legend(ncol = 2, title.position = "top", order = 2)) +
+  theme(text = element_text(size = 8),
+        axis.text = element_text(size = 7, colour = INK_COLOR),
+        legend.position = "bottom", legend.box = "vertical",
+        legend.box.just = "left", legend.spacing.y = unit(0.1, "cm"),
+        legend.margin = margin(0, 0, 0, 0),
+        legend.key.height = unit(0.3, "cm"), legend.key.width = unit(0.3, "cm"),
+        legend.title = element_text(size = 7.5), legend.text = element_text(size = 7),
+        plot.margin = margin(2, 4, 2, 2))
 
 # (b) Bias and RMSE profiles: one row per metric, each with its own x scales
 level_plot_data <- by_level |>
@@ -252,27 +295,36 @@ metric_row <- function(metric, xlab, zero_line) {
   ggplot(level_plot_data, aes(.data[[metric]], model_depth_m, colour = model)) +
     { if (zero_line) geom_vline(xintercept = 0, colour = "grey50") } +
     geom_hline(yintercept = LAYERS$bottom_m[-nrow(LAYERS)], linetype = "dashed",
-               colour = "grey40") +
-    geom_path() +
-    geom_point(size = 0.9) +
+               colour = "grey40", linewidth = 0.3) +
+    geom_path(linewidth = 0.4) +
+    geom_point(size = 0.5) +
     facet_wrap(~variable, nrow = 1, scales = "free_x") +
+    scale_x_continuous(n.breaks = 4) +
     scale_y_continuous(transform = sqrt_rev, breaks = c(0, 50, 100, 200, 500, 1000)) +
     scale_colour_manual(values = MODEL_COLORS, name = NULL) +
     labs(x = xlab, y = "Depth (m)") +
-    theme_bw(base_size = 10) +
+    theme_bw(base_size = 8) +
     theme(panel.grid.minor = element_blank(),
-          strip.background = element_rect(fill = "grey92"))
+          panel.spacing.x = unit(0.3, "cm"),
+          axis.text = element_text(size = 7),
+          strip.background = element_rect(fill = "grey92"),
+          strip.text = element_text(size = 7, margin = margin(2, 2, 2, 2)))
 }
 profile_panel <- (metric_row("bias", "Bias (model − observed)", TRUE) /
                     metric_row("rmse", "RMSE", FALSE)) +
   plot_layout(guides = "collect") &
-  theme(legend.position = "top")
+  theme(legend.position = "top", legend.margin = margin(0, 0, 0, 0),
+        legend.text = element_text(size = 7.5))
 
 fig <- wrap_elements(map_panel) + wrap_elements(profile_panel) +
-  plot_layout(widths = c(1.15, 1.5)) +
-  plot_annotation(tag_levels = "a")
+  plot_layout(widths = c(0.95, 1.3)) +
+  plot_annotation(tag_levels = "a") &
+  theme(plot.tag = element_text(size = 9, face = "bold"))
 
-ggsave(out_path(SECTION, "FigS4_insitu_validation.png"), fig, width = 14, height = 8,
-       dpi = 600, device = ragg::agg_png, bg = "white")
-ggsave(out_path(SECTION, "FigS4_insitu_validation.pdf"), fig, width = 14, height = 8,
-       device = cairo_pdf)
+# Sized for the full text width (180 x 110 mm) so text prints at 7-8 pt
+FIG_W_IN <- 180 / 25.4
+FIG_H_IN <- 110 / 25.4
+ggsave(out_path(SECTION, "FigS4_insitu_validation.png"), fig, width = FIG_W_IN,
+       height = FIG_H_IN, dpi = 600, device = ragg::agg_png, bg = "white")
+ggsave(out_path(SECTION, "FigS4_insitu_validation.pdf"), fig, width = FIG_W_IN,
+       height = FIG_H_IN, device = cairo_pdf)

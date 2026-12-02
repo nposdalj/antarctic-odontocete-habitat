@@ -48,7 +48,8 @@
 #             shallower), so deep means represent only the cells deep enough;
 #             the depth below which less than half of the box has water is
 #             saved in low_coverage_depth.csv for the figure legend.
-#           - The input files span each site's 10-year window, so the
+#           - The input files span each site's reference period (whole
+#             calendar years: EI 2009-2019, KGI 2010-2021, CI 2011-2021), so the
 #             continuous section can show the model at a site outside its
 #             recording period; the actual recording periods are outlined.
 #           - All days are shown (no sea-ice filter).
@@ -210,7 +211,7 @@ layer_markers <- LAYERS |>
   mutate(
     # label at the layer's midpoint on the square-root depth axis
     depth_m = ((sqrt(top_m) + sqrt(bottom_m)) / 2)^2,
-    label = paste0(sub(" [(].*", "", label), "\n", top_m, "-", bottom_m, " m\n(",
+    label = paste0(sub(" [(].*", "", label), "\n", top_m, "–", bottom_m, " m\n(",
                    map_chr(layer, \(l) if (l == "surface") "all species"
                                        else paste(layer_species[[l]], collapse = ", ")),
                    ")")
@@ -373,7 +374,7 @@ o2_notes <- o2_deepest |>
     # vertical centre of the grey area, in square-root depth
     y = ((sqrt(deepest_m) + sqrt(max_depth_m)) / 2)^2,
     label = paste0("No model oxygen below ", round(deepest_m), " m:\n",
-                   "deep-layer oxygen averages ", deep_top_m, "-",
+                   "deep-layer oxygen averages ", deep_top_m, "–",
                    round(deepest_m), " m")
   )
 
@@ -429,22 +430,26 @@ ts_points <- phy |>
 
 # Potential-density anomaly on a T-S grid covering all sites (same axes in
 # every panel). Inputs are potential temperature and practical salinity, so
-# sigma-theta is evaluated at zero pressure (UNESCO EOS-80).
-ts_pad <- 0.05
+# sigma-theta is evaluated at zero pressure (UNESCO EOS-80). The grid extends
+# a little further above the warmest point (ts_top_pad) to leave a clear strip
+# for the contour labels, so they do not overprint data (e.g. KGI near 26.8).
+ts_pad     <- 0.05
+ts_top_pad <- 0.45
 sigma_grid <- expand_grid(
   salinity    = seq(min(ts_points$salinity) - ts_pad,
                     max(ts_points$salinity) + ts_pad, length.out = 200),
   temperature = seq(min(ts_points$temperature) - ts_pad * 4,
-                    max(ts_points$temperature) + ts_pad * 4, length.out = 200)
+                    max(ts_points$temperature) + ts_top_pad, length.out = 200)
 ) |>
   mutate(sigma_theta = swSigmaTheta(salinity, temperature, pressure = 0,
                                     eos = "unesco"))
 
 # Contour labels: every second isopycnal (0.2 kg m-3), placed where the
-# isopycnal crosses a line just below the top of the panel. The crossing
-# salinity is found by root-finding on the same equation of state.
+# isopycnal crosses a line in the label strip just below the top of the
+# panel. The crossing salinity is found by root-finding on the same equation
+# of state.
 sigma_contour_step <- 0.1
-label_temperature  <- max(sigma_grid$temperature) - 0.25
+label_temperature  <- max(sigma_grid$temperature) - 0.17
 salinity_range     <- range(sigma_grid$salinity)
 sigma_at <- function(s) swSigmaTheta(s, label_temperature, pressure = 0,
                                      eos = "unesco")
@@ -472,13 +477,15 @@ ts_plot <- ggplot(ts_points, aes(x = salinity, y = temperature)) +
   geom_contour(data = sigma_grid, aes(z = sigma_theta),
                binwidth = sigma_contour_step, color = "grey75",
                linewidth = 0.3) +
-  geom_label(data = sigma_labels, aes(label = label), size = 2.3,
+  geom_label(data = sigma_labels, aes(label = label), size = 2.6,
              color = "grey35", fill = "white", linewidth = 0,
              label.padding = unit(0.06, "lines")) +
   geom_line(data = freezing_line, linetype = "dashed", color = "grey40",
             linewidth = 0.3) +
   geom_point(aes(color = depth_m), size = 0.5, alpha = 0.5, shape = 16) +
-  scale_color_viridis_c(option = "mako", direction = -1,
+  # mako without its near-white end (end = 0.8), so the shallowest (0-30 m)
+  # points stay visible on the white background; deep points dark
+  scale_color_viridis_c(option = "mako", direction = -1, begin = 0, end = 0.8,
                         transform = "sqrt", breaks = depth_breaks[-1],
                         name = "Depth (m)") +
   facet_wrap(~ site, nrow = 1) +
@@ -486,18 +493,20 @@ ts_plot <- ggplot(ts_points, aes(x = salinity, y = temperature)) +
   coord_cartesian(xlim = range(sigma_grid$salinity),
                   ylim = range(sigma_grid$temperature), expand = FALSE) +
   labs(x = "Salinity", y = section_label_temp) +
-  theme_bw(base_size = 10) +
+  theme_bw(base_size = 9) +
   theme(panel.grid = element_blank(),
+        axis.text = element_text(size = 8),
         strip.background = element_rect(fill = "grey92"),
-        strip.text = element_text(face = "bold"),
+        strip.text = element_text(face = "bold", size = 9),
         panel.spacing = unit(0.8, "lines"),
-        legend.key.height = unit(1.1, "cm"))
+        legend.key.height = unit(0.9, "cm"))
 
+# 9 x 3.6 in: 8-9 pt text prints at ~6.3-7 pt at the 7.1-in text width
 ggsave(out_path(out_section, "ts_diagram.png"), ts_plot,
-       width = 11, height = 4.2, dpi = 600, device = ragg::agg_png,
+       width = 9, height = 3.6, dpi = 600, device = ragg::agg_png,
        bg = "white")
 ggsave(out_path(out_section, "ts_diagram.pdf"), ts_plot,
-       width = 11, height = 4.2, device = cairo_pdf)
+       width = 9, height = 3.6, device = cairo_pdf)
 
 # -----------------------------------------------------------------------------
 # 8. Table: layer means over each recording period

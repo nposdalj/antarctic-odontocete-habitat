@@ -86,6 +86,22 @@ lb_fail_phrase <- combo_phrase(filter(hab_diag, ljung_box_p <= 0.05))
 ar1_models <- rd("06_statistical_analyses", "stage3", "tables", "ar1_sensitivity_models.csv")
 ar1_terms <- rd("06_statistical_analyses", "stage3", "tables", "ar1_sensitivity_terms.csv")
 n_ar1_supported <- sum(ar1_models$ar1_supported, na.rm = TRUE)
+# Models where AR(1) did not lower AIC by > 2 (terms tested without AR(1)) but
+# the AR(1) refit converged: how many of their terms stay significant when
+# AR(1) is included anyway (Supplementary Note 5).
+forced <- ar1_terms |>
+  filter(!ar1_supported, !is.na(p_ar1))
+forced_models <- distinct(forced, species, site)
+n_forced_terms <- nrow(forced)
+n_forced_sig <- sum(forced$p_ar1 <= 0.05)
+forced_phrase <- forced_models |>
+  mutate(sp = factor(species, names(SP_TEXT)), site = factor(site, c("EI", "KGI", "CI"))) |>
+  arrange(sp, site) |>
+  group_by(sp) |>
+  summarise(txt = paste(SP_TEXT[as.character(first(sp))], "at", and_list(as.character(site))),
+            .groups = "drop") |>
+  pull(txt) |>
+  and_list()
 ar1_supported_phrase <- combo_phrase(filter(ar1_models, ar1_supported))
 n_terms_testable <- sum(!is.na(ar1_terms$holds))
 n_terms_hold <- sum(ar1_terms$holds, na.rm = TRUE)

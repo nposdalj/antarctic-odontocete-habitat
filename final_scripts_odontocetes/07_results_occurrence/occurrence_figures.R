@@ -34,8 +34,9 @@
 BASE_DIR <- "."
 source(file.path(BASE_DIR, "final_scripts_odontocetes", "config.R"))
 # Deseasoning settings and functions, so figure (iii) shows the predictors
-# exactly as they enter the habitat models (anomalies from the 10-yr
-# climatology, log10 lagged chl-a)
+# exactly as they enter the habitat models (anomalies from each site's
+# reference-period climatology, whole calendar years EI 2009-2019, KGI
+# 2010-2021, CI 2011-2021; log10 lagged chl-a)
 source(file.path(FINAL_DIR, "06_statistical_analyses", "00_gam_parameters.R"))
 source(file.path(FINAL_DIR, "06_statistical_analyses", "00_gam_functions.R"))
 
@@ -55,11 +56,12 @@ RARE_SPECIES <- "BW58"
 
 # Environmental variables for figure (iii), in panel order, with axis labels:
 # the habitat-model predictors as they enter the models (revised 2026-11-19),
-# plus sea-ice concentration (sea-ice models, raw). "anom." = anomaly from the
-# 10-yr climatology; layers: surface 0-100 m, mid-water 100-500 m, deep
+# plus sea-ice concentration (sea-ice models, raw; plotted in %). "anom." =
+# anomaly from the site's reference-period climatology (EI 2009-2019, KGI
+# 2010-2021, CI 2011-2021); layers: surface 0-100 m, mid-water 100-500 m, deep
 # 500-1000 m. Mid-water variables are used by sperm, pilot and killer whales; chl-a is not used.
 ENV_VARS <- c(
-  ice_conc                 = "Sea ice\n(fraction)",
+  ice_conc                 = "Sea ice\n(%)",
   temperature_surface_anom = "Temp. anom.,\n0–100 m (°C)",
   temperature_mid_anom     = "Temp. anom.,\n100–500 m (°C)",
   temperature_deep_anom    = "Temp. anom.,\n500–1000 m (°C)",
@@ -82,8 +84,19 @@ save_figure <- function(plot, file_stem, height_in, width_in = FIG_WIDTH_IN) {
 }
 
 # Wrapped common name + code for panel strips, e.g. "Sperm whale\n(Pm)".
+# Signal types whose name already carries the code (BW37, BW58) are labelled
+# "BW37 signal type" rather than repeating the code.
 species_label <- function(code) {
-  map_chr(code, ~ paste0(str_wrap(SPECIES[[.x]]$name, 14), "\n(", .x, ")"))
+  map_chr(code, function(x) {
+    if (startsWith(SPECIES[[x]]$name, x)) str_wrap(paste(x, "signal type"), 14)
+    else paste0(str_wrap(SPECIES[[x]]$name, 14), "\n(", x, ")")
+  })
+}
+
+# Month labels with the year shown only under January (and the first tick).
+month_year_labels <- function(x) {
+  first <- seq_along(x) == which(!is.na(x))[1]
+  ifelse(!is.na(x) & (month(x) == 1 | first), format(x, "%b\n%Y"), format(x, "%b"))
 }
 
 theme_occurrence <- theme_bw(base_size = 8) +
@@ -181,19 +194,27 @@ plot_weekly <- function(species_codes) {
 # Weekly mean presence minutes per recorded day (decision N. Posdaljian
 # 2026-11-25: show presence in the units of the habitat-model response instead
 # of days with detections). Free y axis per species; weeks recorded without
-# detections show a grey baseline tick, unrecorded periods are shaded.
+# detections show a thin grey vertical tick at zero (height 4% of the panel's
+# maximum), unrecorded periods are shaded grey.
 plot_weekly_minutes <- function(species_codes) {
   wk <- weekly %>%
     filter(species %in% species_codes) %>%
     mutate(species = factor(species, levels = species_codes,
                             labels = species_label(species_codes)),
            week_mid = week_start + 3.5)
+  # Zero-presence weeks: tick height = 4% of each panel's (free) y range
+  zero_wk <- wk %>%
+    group_by(species) %>%
+    mutate(stub = 0.04 * max(min_per_day)) %>%
+    ungroup() %>%
+    filter(min_per_day == 0)
   ggplot(wk, aes(x = week_mid)) +
     geom_rect(data = no_recording, inherit.aes = FALSE,
               aes(xmin = xmin, xmax = xmax, ymin = -Inf, ymax = Inf),
               fill = "grey72") +
-    geom_segment(aes(xend = week_mid, y = 0, yend = 0), colour = "grey55",
-                 linewidth = 1.2) +
+    geom_segment(data = zero_wk, inherit.aes = FALSE,
+                 aes(x = week_mid, xend = week_mid, y = 0, yend = stub),
+                 colour = "grey45", linewidth = 0.3) +
     geom_col(data = filter(wk, min_per_day > 0),
              aes(y = min_per_day, fill = as.character(site)), width = 6) +
     facet_grid(species ~ ., switch = "y", scales = "free_y") +
@@ -278,7 +299,7 @@ plot_env_site <- function(site_code, env) {
     geom_tile(fill = SITE_COLORS[[site_code]], height = 0.7, width = 1) +
     scale_y_discrete(drop = FALSE) +
     scale_x_date(limits = x_lim, expand = c(0, 0), date_breaks = "1 month",
-                 date_labels = "%b\n%Y") +
+                 labels = month_year_labels) +
     labs(x = NULL, y = "Detection\ndays") +
     theme_occurrence +
     theme(panel.grid.major.y = element_line(colour = "grey92", linewidth = 0.3))
@@ -294,7 +315,8 @@ if (!file.exists(F_ENV_DAILY)) {
   env <- read_csv(F_ENV_DAILY, show_col_types = FALSE) |>
     mutate(date = as.Date(date))
   # Same transformation as 01_stage1_automated_selection.R: log10 lagged chl-a,
-  # then anomalies from the 10-yr periodic-spline climatology.
+  # then anomalies from the periodic-spline climatology over each site's
+  # reference period (EI 2009-2019, KGI 2010-2021, CI 2011-2021).
   if (CHL_LOG10) env <- mutate(env, across(any_of(LAG_COLUMNS), log10))
   anom_sources <- intersect(sub("_anom$", "", ANOM_PANELS), names(env))
   env <- add_anomalies(env, build_climatology(env, anom_sources), anom_sources)
@@ -304,6 +326,8 @@ if (!file.exists(F_ENV_DAILY)) {
     message("Figure (iii): variables not in ", basename(F_ENV_DAILY),
             " and not plotted: ", paste(missing_vars, collapse = ", "))
   }
+  # Sea ice plotted in % (as in the other figures); display only
+  env <- mutate(env, ice_conc = 100 * ice_conc)
   for (site_code in SITE_ORDER) {
     p <- plot_env_site(site_code, env)
     if (!is.null(p)) {

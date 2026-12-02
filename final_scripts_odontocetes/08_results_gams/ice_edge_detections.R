@@ -25,8 +25,9 @@ BASE_DIR <- "."
 source(file.path(BASE_DIR, "final_scripts_odontocetes", "config.R"))
 suppressPackageStartupMessages(library(tidyverse))
 
-SP <- c(Pm = "Sperm whale", Gm = "Long-finned pilot whale", Oo = "Killer whale",
-        BW29 = "Southern bottlenose whale (BW29)", BW37 = "BW37", BW58 = "BW58")
+SP <- c(Pm = "Sperm whale (Pm)", Gm = "Long-finned pilot whale (Gm)", Oo = "Killer whale (Oo)",
+        BW29 = "Southern bottlenose whale (BW29)", BW37 = "BW37 signal type",
+        BW58 = "BW58 signal type")
 SECTION <- "08_results_gams"
 
 ice <- read_csv(out_path("03_sea_ice", "amsr2_daily_site.csv"), show_col_types = FALSE) |>
@@ -80,5 +81,5 @@ p <- ggplot(pres, aes(dist_ice_edge_km, species)) +
   theme_bw(base_size = 9) +
   theme(strip.background = element_blank(), panel.grid.minor = element_blank())
 for (ext in c("png", "pdf")) ggsave(out_path(SECTION, paste0("ice_edge_detections.", ext)), p,
-                                    width = 8, height = 3.8, dpi = 300)
+                                    width = 8, height = 3.8, dpi = 600)
 print(tab, n = Inf, width = Inf)

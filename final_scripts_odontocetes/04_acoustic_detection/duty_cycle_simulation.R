@@ -194,7 +194,7 @@ fig_data <- sim_results %>%
                names_to = "metric", values_to = "pct") %>%
   mutate(metric = factor(metric,
                          levels = c("pct_events_kept", "pct_bins_kept", "pct_days_kept"),
-                         labels = c("Detection events", "5-min presence bins",
+                         labels = c("Detection events", "Positive 5-min bins",
                                     "Presence days"))) %>%
   group_by(cycle, cycle_label, on_fraction, species, metric) %>%
   summarise(mean = mean(pct), lo = min(pct), hi = max(pct), .groups = "drop")
@@ -232,7 +232,9 @@ p_sim <- ggplot(fig_data, aes(x = species, colour = cycle_label)) +
   scale_shape_manual(values = c("Detected at this site" = 16,
                                 "Not detected at this site" = 21),
                      name = NULL) +
-  scale_y_continuous(limits = c(60, 100), breaks = seq(60, 100, 10)) +
+  # Lowest retention (any species, duty cycle, phase) is ~76%, and the lowest
+  # on-time line 75%, so the axis starts at 70%
+  scale_y_continuous(limits = c(70, 100), breaks = seq(70, 100, 10)) +
   # No in-figure caption: the explanation is in the manuscript figure legend
   # (04_acoustic_detection/methods_draft.md).
   labs(x = NULL, y = "Retained relative to continuous recording (%)") +

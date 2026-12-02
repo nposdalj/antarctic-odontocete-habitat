@@ -238,6 +238,31 @@ schematic_head <- arrow(length = unit(0.2, "cm"), type = "closed", angle = 25)
 schematic_site_labels <- list(KGI = c(-0.52, 0.15), EI = c(0.30, 0.10),
                               CI = c(0.32, 0.13))
 
+# Manual scale bar for the schematic map (top right): 100 km in five 20 km
+# segments (ellipsoidal distance along the bar's parallel), label above.
+sb_lat <- -60.30; sb_right <- -51.2; sb_half_h <- 0.022
+sb_km_per_deg <- as.numeric(sf::st_distance(
+  st_sfc(st_point(c(sb_right - 1, sb_lat)), crs = 4326),
+  st_sfc(st_point(c(sb_right, sb_lat)), crs = 4326))) / 1000
+sb_left <- sb_right - 100 / sb_km_per_deg
+sb_edges <- seq(sb_left, sb_right, length.out = 6)
+scale_bar_layers <- list(
+  annotate("rect", xmin = head(sb_edges, -1), xmax = sb_edges[-1],
+           ymin = sb_lat - sb_half_h, ymax = sb_lat + sb_half_h,
+           fill = rep(c("white", INK_COLOR), length.out = 5),
+           colour = INK_COLOR, linewidth = 0.3),
+  annotate("label", x = (sb_left + sb_right) / 2, y = sb_lat + sb_half_h + 0.075,
+           label = "100 km", size = 3.5, colour = INK_COLOR,
+           fill = alpha("white", 0.8), linewidth = 0,
+           label.padding = unit(0.06, "lines")),
+  annotation_north_arrow(location = "tr", which_north = "true",
+                         height = unit(1, "cm"), width = unit(0.8, "cm"),
+                         pad_x = unit(0.6, "cm"), pad_y = unit(1.5, "cm"),
+                         style = north_arrow_fancy_orienteering(
+                           line_col = INK_COLOR, fill = c("white", INK_COLOR),
+                           text_col = INK_COLOR))
+)
+
 build_map <- function(show_schematics) {
   schematic_layers <- if (show_schematics) {
     list(
@@ -318,7 +343,11 @@ build_map <- function(show_schematics) {
                  arrow = vector_head) +
     # Scale bar and north arrow move to the top right on the schematic map,
     # where they do not overlap the Antarctic Slope Front.
-    map_frame(corner = if (show_schematics) "tr" else "br") +
+    # On the schematic map the helper's scale bar (label left of the bar,
+    # touching it) is replaced by a manual 100 km bar with its label centred
+    # above it; the north arrow is moved down to make room.
+    (if (show_schematics) c(map_frame(corner = "tr")[-(1:2)], scale_bar_layers) else
+       map_frame(corner = "br")) +
     # Compact legends (top right) so the locator inset fits below them
     guides(fill = guide_colourbar(order = 1, theme = theme(
       legend.key.height = unit(2, "cm")))) +
