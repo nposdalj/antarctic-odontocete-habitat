@@ -141,6 +141,36 @@ write_csv(diagnostics_table(ice$summaries, ice_ar1),
 hab <- read_stage(RESULTS_STAGE)
 hab_ar1 <- read_ar1(RESULTS_STAGE)
 
+# Cyclic terms (FSLV orientation): the shape from the stage tables gives the
+# peak and trough of the smooth over the full circle (-90 to 90 deg), which
+# can fall outside the orientations actually observed in the model data
+# (box-mean orientation varied over a narrow range). Report instead the
+# orientations of the highest and lowest partial effect within the observed
+# range (decision N. Posdaljian 2026-12-03). Assumes the observed values do
+# not wrap across +-90 deg (checked below).
+cyclic_observed_shape <- function(obj, v) {
+  dat <- obj$model$model
+  obs <- dat[[v]]
+  stopifnot(diff(range(obs)) < 150)
+  grid <- tibble(!!v := seq(min(obs), max(obs), length.out = SHAPE_GRID_N))
+  for (w in setdiff(names(dat)[-1], v)) grid[[w]] <- median(dat[[w]])
+  est <- smooth_estimates(obj$model, select = paste0("s(", v, ")"), data = grid)$.estimate
+  sprintf("cyclic; observed %d° to %d°: highest at %d°, lowest at %d°",
+          round(min(obs)), round(max(obs)),
+          round(grid[[v]][which.max(est)]), round(grid[[v]][which.min(est)]))
+}
+cyclic_shapes <- map_dfr(read_stage_models(RESULTS_STAGE), function(obj) {
+  cyc <- obj$terms |> filter(variable %in% names(CYCLIC_VARS), startsWith(shape, "cyclic"))
+  map_dfr(cyc$variable, \(v) tibble(species = obj$species, site = obj$site, variable = v,
+                                    shape_observed = cyclic_observed_shape(obj, v)))
+})
+if (nrow(cyclic_shapes) > 0) {
+  hab$terms <- hab$terms |>
+    left_join(cyclic_shapes, by = c("species", "site", "variable")) |>
+    mutate(shape = coalesce(shape_observed, shape)) |>
+    select(-shape_observed)
+}
+
 # Long form: one row per term, ready for formatting in the manuscript.
 main_terms <- hab$terms |>
   left_join(hab$summaries |>
