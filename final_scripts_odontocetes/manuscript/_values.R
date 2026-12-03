@@ -421,3 +421,47 @@ ice_sync_r <- function(pair) f2(ice_sync$spearman_r[ice_sync$metric == "cumulati
 phase_pct <- function(st, sp, ph) ice_phase$pct_days_detected[ice_phase$site == st &
                                                                 ice_phase$species == sp &
                                                                 ice_phase$phase == ph]
+
+# ---- Visual and opportunistic records (09_visual_sightings; context only) ----
+vis <- rd("09_visual_sightings", "records_clean.csv") |>
+  mutate(nearest_km = pmin(dist_EI_km, dist_KGI_km, dist_CI_km))
+vis_q <- rd("09_visual_sightings", "query_info.csv")
+long_date <- function(d) paste(as.integer(format(d, "%d")), format(d, "%B %Y"))
+vis_access <- long_date(as.Date(vis_q$accessed))
+vis_region <- sprintf("%g--%g°S, %g--%g°W", abs(vis_q$lat_max), abs(vis_q$lat_min),
+                      abs(vis_q$lon_max), abs(vis_q$lon_min))
+vis_n_total <- nrow(vis)
+vis_n <- function(g) sum(vis$group == g)
+vis_near <- function(g, s, km = 100) sum(vis$group == g & vis[[paste0("dist_", s, "_km")]] <= km)
+vis_min_km <- function(g) round(min(vis$nearest_km[vis$group == g]))
+vis_years <- range(vis$year, na.rm = TRUE)
+vis_dated <- filter(vis, !is.na(month))
+vis_pct_summer <- round(100 * mean(vis_dated$month %in% c(11, 12, 1:4)))
+vis_n_winter <- sum(vis_dated$month %in% 5:10)
+vis_n_eco <- sum(!is.na(vis$ecotype))
+eco_n <- function(e) sum(vis$ecotype == e, na.rm = TRUE)
+eco_min_km <- function(e) round(min(vis$nearest_km[vis$ecotype %in% e]))
+# nearest record of an ecotype: distance (km), site, and date
+eco_nearest <- function(e, rank = 1) {
+  d <- vis |> filter(ecotype == e) |> arrange(nearest_km) |> slice(rank)
+  site <- c("EI", "KGI", "CI")[which.min(c(d$dist_EI_km, d$dist_KGI_km, d$dist_CI_km))]
+  list(km = round(d$nearest_km), site = site, date = long_date(as.Date(d$date)))
+}
+vis_pct_hw_inat <- round(100 * mean(grepl("Happywhale|iNaturalist", coalesce(vis$dataset, ""))))
+
+vis_group_text <- c("Sperm whale" = "Sperm whales", "Long-finned pilot whale" = "Long-finned pilot whales",
+                    "Killer whale" = "Killer whales", "Southern bottlenose whale" = "Southern bottlenose whales",
+                    "Other / unidentified beaked whales" = "Other or unidentified beaked whales")
+visual_table <- function() {
+  vis |>
+    mutate(Group = factor(vis_group_text[group], vis_group_text)) |>
+    group_by(Group) |>
+    summarise(Region = n(),
+              EI = sum(dist_EI_km <= 100), KGI = sum(dist_KGI_km <= 100), CI = sum(dist_CI_km <= 100),
+              `Nearest (km)` = as.character(round(min(nearest_km))),
+              Years = paste(min(year, na.rm = TRUE), max(year, na.rm = TRUE), sep = "--"),
+              .groups = "drop") |>
+    mutate(Group = as.character(Group))
+}
+gbif_dl <- rd("09_visual_sightings", "gbif_download_info.csv")
+gbif_doi_url <- paste0("https://doi.org/", gbif_dl$doi)

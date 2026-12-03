@@ -83,3 +83,39 @@ the cited finding; "check" = details (author list, DOI, pages) still to confirm.
 - Chassignet EP, Hurlburt HE, Smedstad OM, Halliwell GR, Hogan PJ, Wallcraft AJ, Baraille R, Bleck R (2007) The HYCOM (HYbrid Coordinate Ocean Model) data assimilative system. J Mar Syst 65:60-83. doi:10.1016/j.jmarsys.2005.09.016 (optional: general HYCOM reference, not product-specific)
 - Mishonov AV, Boyer TP, Baranova OK, Bouchard CN, Cross S, Garcia HE, Locarnini RA, Paver CR, Reagan JR, Wang Z, Seidov D, Grodsky AI, Beauchamp JG (2024) World Ocean Database 2023. Bouchard C (Tech Ed), NOAA Atlas NESDIS 97, 206 pp. doi:10.25923/z885-h264 (CITED. The yearly files downloaded on 19 Nov 2026 are WOD23 quarterly-update builds, e.g. ctd 2014-2016 from the Feb 2026 build; their 'references' attribute still says WOD18, which is stale)
 - HYCOM data acknowledgement (hycom.org/publications/acknowledgements/hycom-data), for Acknowledgements: "Funding for the development of HYCOM has been provided by the National Ocean Partnership Program and the Office of Naval Research. Data assimilative products using HYCOM are funded by the U.S. Navy. Computer time was made available by the DoD High Performance Computing Modernization Program. The output is publicly available at https://hycom.org." (copy the wording from the live page)
+
+# References added 2026-12-03: visual records and killer whale ecotypes (TO VERIFY before citing)
+
+- Pitman RL, Ensor P (2003) Three forms of killer whales (Orcinus orca) in Antarctic waters. J Cetacean Res Manage 5:131-139. (CITED in Methods and Discussion; [REF to verify]: volume/pages from memory)
+- Pitman RL, Durban JW, Greenfelder M, Guinet C, Jorgensen M, Olson PA, Plana J, Tixier P, Towers JR (2011) Observations of a distinctive morphotype of killer whale (Orcinus orca), type D, from subantarctic waters. Polar Biol 34:303-306. doi:10.1007/s00300-010-0871-3 (CITED for Type D; [REF to verify]: author list and DOI from memory)
+- Durban JW, Fearnbach H, Burrows DG, Ylitalo GM, Pitman RL (2017) Morphological and ecological evidence for two sympatric forms of Type B killer whale around the Antarctic Peninsula. Polar Biol 40:231-236. doi:10.1007/s00300-016-1942-x (CITED for B1/B2; DOI verified in Natalie's literature workbook; confirm author list and pages, workbook gives 231-246)
+- Pitman RL, Durban JW (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales (Orcinus orca), type B, in Antarctic Peninsula waters. Mar Mamm Sci 28:16-36. doi:10.1111/j.1748-7692.2010.00453.x (CITED in Discussion; verified in Natalie's literature workbook)
+- OBIS (2026) Ocean Biodiversity Information System. Intergovernmental Oceanographic Commission of UNESCO. https://obis.org (accessed 3 Dec 2026). (CITED as data source)
+- GBIF.org (3 December 2026) GBIF Occurrence Download. https://doi.org/10.15468/dl.fc9d5k (CITED in Data availability; download key 0000621-261203113834103, 658 records; same query as the analysed API records, which also number 658. Created by 09_visual_sightings/01_obis_gbif_sightings.R)
+- Provenzano E, Chamberlain S (2024?) robis: Ocean Biodiversity Information System (OBIS) client. R package. [REF to verify: citation("robis")]
+- Chamberlain S, et al. rgbif: Interface to the Global Biodiversity Information Facility API. R package. [REF to verify: citation("rgbif")]
+- Happywhale datasets in OBIS (e.g., "Happywhale - Killer whale in Southern Ocean"): check whether the dataset licence asks for a specific citation or acknowledgement.
+
+# References added 2026-12-03: Introduction and Discussion draft paragraphs
+
+Already in references.bib (no action): Heywood2004, Thompson2009, Sangra2011, Sangra2017, MoffatMeredith2018, Dotto2021, Veny2022, Veny2024, Trickey2015. Already listed above: Tew Kai et al. 2009, Virgili et al. 2022, Miller & Miller 2018, Zimmer et al. 2008, Pitman & Durban 2012, Durban et al. 2017.
+
+Verified in Natalie's literature-review workbook (Dec 2026):
+- Cavanagh RD, et al. (2020) Marine Ecosystem Assessment for the Southern Ocean: birds and marine mammals in a changing climate. Front Ecol Evol 8:566936. doi:10.3389/fevo.2020.566936 (Introduction)
+- Clay TA, Carroll G, Cimino MA, Miksis-Olds JL, Kowarski KA, Lyons AP, Miller PI, Moore TS, Warren JD, Hazen EL (2025) Environmental drivers of foraging by deep-diving cetaceans: roles of mesoscale oceanography and light-driven cycles. Prog Oceanogr 239:103581. doi:10.1016/j.pocean.2025.103581 (Introduction; Discussion)
+- Barlow J, Cheeseman T, Trickey JS (2021) Acoustic detections of beaked whales, narrow-band high-frequency pulses and other odontocete cetaceans in the Southern Ocean using an autonomous towed hydrophone recorder. Deep-Sea Res II 193:104973. doi:10.1016/j.dsr2.2021.104973 (Introduction)
+- Baumann-Pickering S, et al. (2013) Species-specific beaked whale echolocation signals. J Acoust Soc Am 134:2293-2301. doi:10.1121/1.4817832 (Introduction)
+- Scheidat M, Friedlaender A, Kock K-H, Lehnert L, Boebel O, Roberts J, Williams R (2011) Cetacean surveys in the Southern Ocean using icebreaker-supported helicopters. Polar Biol 34:1513-1522. doi:10.1007/s00300-011-1010-5 (Introduction)
+- Hazen EL, Nowacek DP, St. Laurent L, Halpin PN, Moretti DJ (2011) The relationship among oceanography, prey fields, and beaked whale foraging habitat in the Tongue of the Ocean. PLoS ONE 6:e19269. doi:10.1371/journal.pone.0019269 (Discussion)
+- Barile C, Berrow S, O'Brien J (2021) Oceanographic drivers of Cuvier's (Ziphius cavirostris) and Sowerby's (Mesoplodon bidens) beaked whales acoustic occurrence along the Irish shelf edge. J Mar Sci Eng 9:1081. doi:10.3390/jmse9101081 (Discussion)
+
+Not in the workbook: [REF to verify] before citing:
+- Constable AJ, et al. (2014) Climate change and Southern Ocean ecosystems I: how changes in physical habitats directly affect marine biota. Glob Change Biol 20:3004-3025. (Introduction; details from memory)
+- Rogers AD, et al. (2020) Antarctic futures: an assessment of climate-driven changes in ecosystem structure, function, and service provisioning in the Southern Ocean. Annu Rev Mar Sci 12:87-120. (Introduction; details from memory)
+- Cotté C, et al. (2011): Introduction cites it for predator–oceanographic structure associations; exact paper not identified (possibly Cotté et al. on southern elephant seals and mesoscale features). Confirm which paper is meant.
+- Della Penna A, et al. (2015): likely "Quasi-planktonic behavior of foraging top marine predators", Sci Rep 5:18063. Confirm.
+- Kasamatsu F, Joyce GG (1995) Current status of odontocetes in the Antarctic. Antarct Sci 7:365-379. doi:10.1017/S0954102095000514 (Introduction gap statement; verified in workbook)
+- Santora JA, Brown ET (2010) Spatial distribution patterns of southern bottlenose whales, Hyperoodon planifrons, near the South Shetland Islands, Antarctica. Mar Mamm Sci 26:960-968. (Introduction gap statement; in workbook without volume/pages/DOI: [REF to verify] volume/pages from memory)
+- Meister, M. Temporal patterns in the acoustic presence of marine mammals off Elephant Island, Antarctica. Bachelor's thesis, Univ. Bremen (2017). https://awi-test.eprints-hosting.org/49003/1/MMeister_Bacholerarbeit.pdf (CITED in Introduction gap statement; kept by Natalie 2026-12-03. Nature-style thesis format: the thesis type goes in the reference entry, not in the text. Check the npj Acoustics guide to authors)
+- Åsvestad L, Ahonen H, Menze S, Lowther A, Lindstrøm U, Krafft BA (2024) Seasonal acoustic presence of marine mammals at the South Orkney Islands, Scotia Sea. R Soc Open Sci 11:230233. doi:10.1098/rsos.230233 (Introduction gap statement; verified in workbook: sampling rate did not capture most odontocete signals)
+- NOTE: the IWC report (Baggett et al.) is NOT cited; it uses the same recordings as this manuscript.

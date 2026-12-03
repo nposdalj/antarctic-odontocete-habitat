@@ -1,0 +1,37 @@
+group,species,source,dataset,basis,records
+Sperm whale,Physeter macrocephalus,OBIS,Happywhale - Sperm whale in Southern Ocean,HumanObservation,2
+Sperm whale,Physeter macrocephalus,GBIF,Whaling Survey,MATERIAL_CITATION,1
+Sperm whale,Physeter macrocephalus,OBIS,iNaturalist research-grade observations,HumanObservation,1
+Long-finned pilot whale,Globicephala melas,OBIS,IWC/ICDR,HumanObservation,5
+Long-finned pilot whale,"Globicephala Lesson,",GBIF,UK Royal Navy Marine Mammal Observations,HUMAN_OBSERVATION,1
+Long-finned pilot whale,Globicephala melas,GBIF,Whaling Survey,MATERIAL_CITATION,1
+Killer whale,Orcinus orca,OBIS,Happywhale - Killer whale in Southern Ocean,HumanObservation,203
+Killer whale,Orcinus orca,OBIS,iNaturalist research-grade observations,HumanObservation,43
+Killer whale,Orcinus orca,OBIS,ae3aa69a-bbb1-4951-8d4d-dd8938f0a8be,HumanObservation,27
+Killer whale,Orcinus orca,OBIS,UK Royal Navy Marine Mammal Observations,HumanObservation,6
+Killer whale,Orcinus orca,OBIS,CAML,HumanObservation,3
+Killer whale,Orcinus orca,GBIF,NABU|naturgucker,HUMAN_OBSERVATION,2
+Killer whale,Orcinus orca,OBIS,Acoustic detections in Northeast and South Atlantic,MachineObservation,2
+Killer whale,Orcinus orca,GBIF,Whaling Survey,MATERIAL_CITATION,1
+Killer whale,Orcinus orca,GBIF,a38128a2-1e8e-41fb-993a-b7f9da247b13,HUMAN_OBSERVATION,1
+Killer whale,Orcinus orca,GBIF,iNaturalist research-grade observations,HUMAN_OBSERVATION,1
+Killer whale,Orcinus orca,OBIS,AADC,HumanObservation,1
+Killer whale,Orcinus orca,OBIS,Happywhale - Killer whale in South Atlantic Ocean,HumanObservation,1
+Killer whale,Orcinus orca,OBIS,Private,HumanObservation,1
+Southern bottlenose whale,Hyperoodon planifrons,OBIS,iNaturalist research-grade observations,HumanObservation,4
+Southern bottlenose whale,Hyperoodon planifrons,OBIS,Happywhale - Southern bottlenose whale in Southern Ocean,HumanObservation,3
+Southern bottlenose whale,Hyperoodon planifrons,GBIF,NMNH Extant Biology,HUMAN_OBSERVATION,2
+Southern bottlenose whale,Hyperoodon planifrons,OBIS,ae3aa69a-bbb1-4951-8d4d-dd8938f0a8be,HumanObservation,2
+Southern bottlenose whale,Hyperoodon planifrons,GBIF,Whaling Survey,MATERIAL_CITATION,1
+Southern bottlenose whale,Hyperoodon planifrons,GBIF,iNaturalist research-grade observations,HUMAN_OBSERVATION,1
+Southern bottlenose whale,Hyperoodon planifrons,OBIS,Happywhale - Southern bottlenose whale in South Atlantic Ocean,HumanObservation,1
+Other / unidentified beaked whales,Berardius arnuxii,OBIS,Happywhale - Arnoux's beaked whale in Southern Ocean,HumanObservation,2
+Other / unidentified beaked whales,Berardius arnuxii,OBIS,iNaturalist research-grade observations,HumanObservation,2
+Other / unidentified beaked whales,Mesoplodon layardii,OBIS,Happywhale - Layard's beaked whale in Southern Ocean,HumanObservation,2
+Other / unidentified beaked whales,Berardius arnuxii,GBIF,NMNH Extant Biology,HUMAN_OBSERVATION,1
+Other / unidentified beaked whales,Berardius arnuxii,GBIF,Whaling Survey,MATERIAL_CITATION,1
+Other / unidentified beaked whales,"Mesoplodon Gervais,",GBIF,Whaling Survey,MATERIAL_CITATION,1
+Other / unidentified beaked whales,Mesoplodon grayi,OBIS,CAML,HumanObservation,1
+Other / unidentified beaked whales,Mesoplodon layardii,GBIF,iNaturalist research-grade observations,HUMAN_OBSERVATION,1
+Other / unidentified beaked whales,Mesoplodon layardii,OBIS,CAML,HumanObservation,1
+Other / unidentified beaked whales,NA,OBIS,UK Royal Navy Marine Mammal Observations,HumanObservation,1
