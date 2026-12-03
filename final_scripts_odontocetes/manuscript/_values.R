@@ -465,3 +465,64 @@ visual_table <- function() {
 }
 gbif_dl <- rd("09_visual_sightings", "gbif_download_info.csv")
 gbif_doi_url <- paste0("https://doi.org/", gbif_dl$doi)
+
+# --- Surface fronts around the recorders (11_fsle_exploration) ----------------
+fs_thr <- rd("11_fsle_exploration", "fsle_threshold.csv")
+fs_thr <- fs_thr$value[fs_thr$quantity == "strong_threshold_fsle"]
+fs_sum <- rd("11_fsle_exploration", "fsle_summary_site_period.csv") |> filter(box == "box20")
+# Mean % of box cells with strong FSLE per day; period "deployment" or
+# "reference_same_months_2011_2019".
+fs_pct_strong <- function(s, p = "reference_same_months_2011_2019")
+  round(100 * fs_sum$frac_strong_mean[fs_sum$site == s & fs_sum$period == p])
+fs_map_r <- rd("11_fsle_exploration", "fsle_strong_frequency_map_stats.csv") |>
+  distinct(site, spatial_r_dep_vs_ref)
+fs_r <- function(s) f2(fs_map_r$spatial_r_dep_vs_ref[fs_map_r$site == s])
+fs_pers <- rd("11_fsle_exploration", "fsle_persistence.csv")
+fs_episode <- range(fs_pers$strong_episode_median_days)
+fs_episode_p90 <- range(fs_pers$strong_episode_p90_days)
+fs_efold <- range(fs_pers$box20_fsle_efold_days)
+fs_orient <- rd("11_fsle_exploration", "orient_axial_stats.csv") |>
+  filter(box == "box20", group == "deployment")
+fs_orient_mean <- function(s) round(fs_orient$mean_dir_deg[fs_orient$site == s])
+fs_orient_sd <- round(range(fs_orient$axial_sd_deg))
+# EI 2014: monthly box-mean FSLE and share of days with sperm whale detections.
+fs_ei_daily <- rd("11_fsle_exploration", "fsle_box_daily_metrics.csv") |>
+  filter(site == "EI", box == "box20", format(date, "%Y") == "2014") |>
+  inner_join(rd("04_acoustic_detection", "presence_daily.csv") |> filter(site == "EI") |>
+               select(date, Pm, BW37), by = "date") |>
+  mutate(month = as.integer(format(date, "%m")))
+fs_ei_month <- function(m) {
+  d <- filter(fs_ei_daily, month == m)
+  list(fsle = sprintf("%.3f", mean(d$fsle_mean)), pm_pct = round(100 * mean(d$Pm > 0)),
+       n_days = nrow(d))
+}
+fs_ei_months_rec <- fs_ei_daily |> group_by(month) |> summarise(f = mean(fsle_mean))
+fs_march_strongest <- fs_ei_months_rec$month[which.min(fs_ei_months_rec$f)] == 3
+fs_may_weakest <- fs_ei_months_rec$month[which.max(fs_ei_months_rec$f)] == 5
+# Detection vs non-detection days, all modeled species x site (04_all_combos_contrast.R).
+fs_cmb <- rd("11_fsle_exploration", "all_combos_det_vs_nondet.csv")
+fs_cmb_p <- function(sp, s, col) {
+  p <- fs_cmb[[col]][fs_cmb$species == sp & fs_cmb$site == s]
+  if (p < 0.01) "< 0.01" else paste("=", f2(p))
+}
+fs_cmb_other <- fs_cmb |> filter(!(paste(species, site) %in% c("Pm EI", "BW37 EI")))
+fs_n_cmb <- nrow(fs_cmb)
+fs_other_min_p <- f2(min(fs_cmb_other$p_shift))
+fs_ei_pm_diff <- sprintf("%.3f", with(fs_cmb[fs_cmb$species == "Pm" & fs_cmb$site == "EI", ],
+                                      fsle_det - fsle_nondet))
+
+# --- Discussion helpers --------------------------------------------------------
+sy_d <- function(v, pr) sy_pairs$mean_diff[sy_pairs$window == "annual" & sy_pairs$variable == v &
+                                             sy_pairs$pair == pr]
+ci_colder <- f1(range(c(sy_d("temperature_mid", "EI - CI"), sy_d("temperature_mid", "KGI - CI"),
+                        sy_d("temperature_deep", "EI - CI"), sy_d("temperature_deep", "KGI - CI"))))
+ci_more_ice <- round(range(-c(sy_d("ice_conc", "EI - CI"), sy_d("ice_conc", "KGI - CI"))))
+ci_mld_shallower <- round(range(c(sy_d("mixed_layer", "EI - CI"), sy_d("mixed_layer", "KGI - CI"))))
+dryad_sites <- rd("10_dryad", "sites.csv")
+site_km <- function(a, b) {
+  p <- pi / 180; A <- dryad_sites[dryad_sites$site == a, ]; B <- dryad_sites[dryad_sites$site == b, ]
+  h <- sin((B$latitude - A$latitude) * p / 2)^2 +
+    cos(A$latitude * p) * cos(B$latitude * p) * sin((B$longitude - A$longitude) * p / 2)^2
+  round(2 * 6371 * asin(sqrt(h)))
+}
+dev_range <- range(hab_models$dev_expl_model_pct, na.rm = TRUE)

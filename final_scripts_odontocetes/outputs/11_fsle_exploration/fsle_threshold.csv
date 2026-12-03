@@ -1,0 +1,5 @@
+quantity,value,note
+strong_threshold_fsle,-0.21098041534423828,"fsle_max <= value is 'strong' (|FSLE| >= pooled 90th pct; 3 sites, +/-40 km, 2011-2019)"
+q50,-0.07877349853515625,pooled median
+q25,-0.13099193572998047,pooled 25th pct
+frac_zero,0.08968773088791343,fraction of cell-days with fsle_max == 0
