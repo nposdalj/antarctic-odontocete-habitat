@@ -132,10 +132,11 @@ heavy_ice_species <- ice_occ |> filter(ice_class == ">50", n_detection_bins > 0)
 # `hlines`: rows after which a horizontal rule is drawn (e.g. between species).
 # "%" in captions is escaped (in LaTeX it starts a comment and cuts the caption).
 latex_table <- function(d, caption, widths = NULL, size = 8, long = FALSE, align = NULL,
-                        hlines = NULL) {
+                        hlines = NULL, escape = TRUE) {
+  # escape = FALSE when cells contain LaTeX (e.g. \autocite); escape them by hand
   k <- kbl(d, format = "latex", booktabs = TRUE, longtable = long,
            caption = gsub("%", "\\%", caption, fixed = TRUE),
-           align = align, linesep = "")
+           align = align, linesep = "", escape = escape)
   k <- kable_styling(k, font_size = size,
                      latex_options = c(if (long) "repeat_header" else "hold_position"))
   if (!is.null(widths)) for (i in seq_along(widths)) if (!is.na(widths[i]))
