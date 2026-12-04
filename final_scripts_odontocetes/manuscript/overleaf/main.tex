@@ -1,4 +1,7 @@
-% Options for packages loaded elsewhere
+% Compiler: pdfLaTeX (Overleaf default; fastest). XeLaTeX also works.
+% Fast compiles while editing: uncomment the next line to show figures as empty
+% boxes (or use Recompile > Compile mode > Fast [draft] in Overleaf).
+% \PassOptionsToPackage{draft}{graphicx}
 % Options for packages loaded elsewhere
 \PassOptionsToPackage{unicode}{hyperref}
 \PassOptionsToPackage{hyphens}{url}
@@ -22,7 +25,14 @@
   \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
 \fi
 \usepackage{lmodern}
-\ifPDFTeX\else
+\ifPDFTeX
+  % pdfLaTeX: Times (newtx) and the few Unicode symbols inputenc lacks
+  \usepackage{newtxtext,newtxmath}
+  \DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+  \DeclareUnicodeCharacter{2264}{\ensuremath{\leq}}
+  \DeclareUnicodeCharacter{2212}{\textminus}
+  \DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
+\else
   % xetex/luatex font selection
   % TeX Gyre Termes (Times clone, ships with TeX Live/Overleaf), loaded by file name
   \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
@@ -1224,9 +1234,9 @@ the heterogeneous habitats of the South Shetland region.
 
 Passive acoustic recordings were collected at three sites along the
 northern shelf slope of the South Shetland Islands, Antarctica: Elephant
-Island (EI; 60°53.214′S, 55°57.238′W; 762 m seafloor depth), King George
-Island (KGI; 61°27.469′S, 57°56.515′W; 768 m), and Clarence Island (CI;
-61°15.112′S, 53°29.006′W; 1033 m) (Figure~\ref{fig-map}). High-frequency
+Island (EI; 60°53.214$^{\prime}$S, 55°57.238$^{\prime}$W; 762 m seafloor depth), King George
+Island (KGI; 61°27.469$^{\prime}$S, 57°56.515$^{\prime}$W; 768 m), and Clarence Island (CI;
+61°15.112$^{\prime}$S, 53°29.006$^{\prime}$W; 1033 m) (Figure~\ref{fig-map}). High-frequency
 Acoustic Recording Packages (HARPs)\autocite{wiggins2007} were deployed
 sequentially at the three sites and sampled at 200 kHz. The EI
 deployment spanned 5 March--17 July 2014 (134 days), the KGI deployment
@@ -1260,9 +1270,9 @@ three recording sites.
 \toprule
 Site & Latitude & Longitude & Depth (m) & Start (UTC) & End (UTC) & Duration (d) & Duty cycle\\
 \midrule
-Elephant Island (EI) & 60°53.214′S & 55°57.238′W & 762 & 2014-03-05 00:00 & 2014-07-17 12:03 & 134 & 5 of 6 min\\
-King George Island (KGI) & 61°27.469′S & 57°56.515′W & 768 & 2015-02-10 00:00 & 2016-01-29 13:15 & 353 & 10 of 13.33 min\\
-Clarence Island (CI) & 61°15.112′S & 53°29.006′W & 1033 & 2016-02-03 23:59 & 2016-12-02 05:15 & 302 & Continuous\\
+Elephant Island (EI) & 60°53.214$^{\prime}$S & 55°57.238$^{\prime}$W & 762 & 2014-03-05 00:00 & 2014-07-17 12:03 & 134 & 5 of 6 min\\
+King George Island (KGI) & 61°27.469$^{\prime}$S & 57°56.515$^{\prime}$W & 768 & 2015-02-10 00:00 & 2016-01-29 13:15 & 353 & 10 of 13.33 min\\
+Clarence Island (CI) & 61°15.112$^{\prime}$S & 53°29.006$^{\prime}$W & 1033 & 2016-02-03 23:59 & 2016-12-02 05:15 & 302 & Continuous\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1746,9 +1756,9 @@ species uses, based on tag studies (Table \ref{tab:species}).
 Predictor & Represents & Layer & Units & Form & Model & Source\\
 \midrule
 Potential temperature & Water mass & Mean of each layer used & °C & Anomaly & Habitat & Copernicus PHY\\
-FSLE (backward-in-time) & Surface fronts and stirring & Surface & day⁻¹ & Raw & Habitat & AVISO+\\
+FSLE (backward-in-time) & Surface fronts and stirring & Surface & day$^{-}$¹ & Raw & Habitat & AVISO+\\
 FSLV orientation (cyclic) & Orientation of surface fronts & Surface & ° & Raw & Habitat & AVISO+\\
-EKE, ½(u′² + v′²) per grid cell & Eddy activity at foraging depth & Mid-water and/or deep & cm² s⁻² & Raw & Habitat & Copernicus PHY\\
+EKE, ½(u$^{\prime}$² + v$^{\prime}$²) per grid cell & Eddy activity at foraging depth & Mid-water and/or deep & cm² s$^{-}$² & Raw & Habitat & Copernicus PHY\\
 Mixed layer depth & Stratification & Surface & m & Anomaly & Habitat & Copernicus PHY\\
 \midrule
 Sea-ice concentration & Seasonal ice cover & Surface & \% & Raw & Sea-ice models; ice cutoff & AMSR2 ASI (Univ. Bremen)\\
