@@ -2427,30 +2427,6 @@ Discussion.
 
 \begin{table}[!h]
 \centering
-\caption{\label{tab:diagnostics}Diagnostics of the final habitat models. Tweedie p: estimated power parameter. Min k-index p: smallest p-value of the basis-dimension check across terms. Max concurvity: largest worst-case concurvity among terms. Lag-1 ACF and Ljung–Box p (lags 1--5 bins): residual autocorrelation; p ≤ 0.05 indicates remaining autocorrelation. ΔAIC with AR(1): change in AIC when an AR(1) process was added in glmmTMB (values < −2 indicate support for AR(1); -- = AR(1) model did not converge).}
-\centering
-\fontsize{8}{10}\selectfont
-\begin{tabular}[t]{llrllllll}
-\toprule
-Species & Site & Bin (d) & Tweedie p & Min k-index p & Max concurvity & Lag-1 ACF & Ljung–Box p & ΔAIC with AR(1)\\
-\midrule
-Sperm whale & EI & 4 & 1.48 & 0.068 & 0.54 & 0.45 & 0.005 & -28.4\\
-Sperm whale & CI & 4 & 1.57 & 0.052 & 0.46 & 0.17 & 0.260 & -21.7\\
-Long-finned pilot whale & EI & 4 & 1.33 & 0.150 & 0.42 & 0.10 & 0.430 & 5.9\\
-Long-finned pilot whale & KGI & 4 & 1.27 & 0.388 & 0.55 & 0.12 & 0.100 & 3.1\\
-Long-finned pilot whale & CI & 4 & 1.37 & 0.492 & 0.31 & 0.21 & 0.027 & 3.4\\
-Killer whale & CI & 2 & 1.37 & 0.445 & 0.31 & 0.15 & 0.180 & -18.7\\
-Southern bottlenose whale & EI & 4 & 1.63 & 0.455 & 0.00 & 0.26 & 0.620 & -4.2\\
-Southern bottlenose whale & KGI & 4 & 1.20 & 0.358 & 0.05 & 0.39 & 0.025 & --\\
-Southern bottlenose whale & CI & 4 & 1.47 & 0.035 & 0.46 & 0.50 & <0.001 & -2.3\\
-BW37 beaked whale & EI & 4 & 1.10 & 0.540 & 0.26 & 0.01 & 0.470 & 2.0\\
-BW37 beaked whale & KGI & 4 & 1.17 & 0.552 & 0.06 & -0.10 & 0.550 & 2.4\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[!h]
-\centering
 \caption{\label{tab:permutation}Time-shift permutation test of the final habitat models (Methods). Dev.: deviance explained by the observed model. Null median and 95th: deviance explained by the models selected in 200 runs with predictors shifted to other years at the same time of year. p: permutation p-value; p (BH): Benjamini--Hochberg-adjusted across the 11 models.}
 \centering
 \fontsize{8}{10}\selectfont
@@ -2469,6 +2445,30 @@ BW29 & KGI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 21.3 
 BW29 & CI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 42.7 & 41.9 & 67.2 & 0.49 & 0.60\\
 BW37 & EI & FSLE + FSLV orientation & 47.8 & 39.3 & 61.0 & 0.32 & 0.51\\
 BW37 & KGI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 43.3 & 29.4 & 44.4 & 0.08 & 0.51\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!h]
+\centering
+\caption{\label{tab:diagnostics}Diagnostics of the final habitat models. Tweedie p: estimated power parameter. Min k-index p: smallest p-value of the basis-dimension check across terms. Max concurvity: largest worst-case concurvity among terms. Lag-1 ACF and Ljung–Box p (lags 1--5 bins): residual autocorrelation; p ≤ 0.05 indicates remaining autocorrelation. ΔAIC with AR(1): change in AIC when an AR(1) process was added in glmmTMB (values < −2 indicate support for AR(1); -- = AR(1) model did not converge).}
+\centering
+\fontsize{8}{10}\selectfont
+\begin{tabular}[t]{llrllllll}
+\toprule
+Species & Site & Bin (d) & Tweedie p & Min k-index p & Max concurvity & Lag-1 ACF & Ljung–Box p & ΔAIC with AR(1)\\
+\midrule
+Sperm whale & EI & 4 & 1.48 & 0.068 & 0.54 & 0.45 & 0.005 & -28.4\\
+Sperm whale & CI & 4 & 1.57 & 0.052 & 0.46 & 0.17 & 0.260 & -21.7\\
+Long-finned pilot whale & EI & 4 & 1.33 & 0.150 & 0.42 & 0.10 & 0.430 & 5.9\\
+Long-finned pilot whale & KGI & 4 & 1.27 & 0.388 & 0.55 & 0.12 & 0.100 & 3.1\\
+Long-finned pilot whale & CI & 4 & 1.37 & 0.492 & 0.31 & 0.21 & 0.027 & 3.4\\
+Killer whale & CI & 2 & 1.37 & 0.445 & 0.31 & 0.15 & 0.180 & -18.7\\
+Southern bottlenose whale & EI & 4 & 1.63 & 0.455 & 0.00 & 0.26 & 0.620 & -4.2\\
+Southern bottlenose whale & KGI & 4 & 1.20 & 0.358 & 0.05 & 0.39 & 0.025 & --\\
+Southern bottlenose whale & CI & 4 & 1.47 & 0.035 & 0.46 & 0.50 & <0.001 & -2.3\\
+BW37 beaked whale & EI & 4 & 1.10 & 0.540 & 0.26 & 0.01 & 0.470 & 2.0\\
+BW37 beaked whale & KGI & 4 & 1.17 & 0.552 & 0.06 & -0.10 & 0.550 & 2.4\\
 \bottomrule
 \end{tabular}
 \end{table}

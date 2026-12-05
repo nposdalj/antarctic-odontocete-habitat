@@ -562,6 +562,17 @@ ice_cutoff_table() |>
 AR(1) was supported (ΔAIC < −2) in `r n_ar1_supported` of `r n_models` models: `r ar1_supported_phrase`. Across all models, `r n_terms_hold` of the `r n_terms_testable` testable terms remained significant (`r n_terms_untestable` terms could not be tested because a reduced model failed to converge). Terms that were not significant once AR(1) was included: `r holding_phrase("ar1")`. Terms that were not significant when refit by maximum likelihood even without AR(1): `r holding_phrase("ml")`. In the models where AR(1) did not lower AIC by more than 2, terms were tested without AR(1); when AR(1) was nevertheless included in these models (`r forced_phrase`), only `r n_forced_sig` of their `r n_forced_terms` terms remained significant, so the robustness of these terms depends on the AIC criterion. Effects that are not robust are interpreted cautiously in the Discussion.
 
 ```{r}
+#| label: permutation
+permutation_table() |>
+  latex_table(paste("Time-shift permutation test of the final habitat models (Methods). Dev.: deviance",
+                    "explained by the observed model. Null median and 95th: deviance explained by the",
+                    "models selected in", perm_n, "runs with predictors shifted to other years at the",
+                    "same time of year. p: permutation p-value; p (BH): Benjamini--Hochberg-adjusted",
+                    "across the 11 models."),
+              widths = c("1.2cm", "0.9cm", "5.2cm", NA, NA, NA, NA, NA), size = 8)
+```
+
+```{r}
 #| label: diagnostics
 diagnostics_table() |>
   latex_table(paste("Diagnostics of the final habitat models. Tweedie p: estimated power parameter.",
@@ -571,17 +582,6 @@ diagnostics_table() |>
                     "remaining autocorrelation. ΔAIC with AR(1): change in AIC when an AR(1) process",
                     "was added in glmmTMB (values < −2 indicate support for AR(1); -- = AR(1) model",
                     "did not converge)."))
-```
-
-```{r}
-#| label: permutation
-permutation_table() |>
-  latex_table(paste("Time-shift permutation test of the final habitat models (Methods). Dev.: deviance",
-                    "explained by the observed model. Null median and 95th: deviance explained by the",
-                    "models selected in", perm_n, "runs with predictors shifted to other years at the",
-                    "same time of year. p: permutation p-value; p (BH): Benjamini--Hochberg-adjusted",
-                    "across the 11 models."),
-              widths = c("1.2cm", "0.9cm", "5.2cm", NA, NA, NA, NA, NA), size = 8)
 ```
 
 ![**Time-shift permutation test.** Histograms show the deviance explained by the model selected in each of `r perm_n` runs per model, in which the predictors were replaced by the same site's predictors from another year (1--10 years earlier or later, at the same time of year ±60 days); model selection was repeated in each run. Runs in which no term was significant (0% deviance explained) fall in the first bar. Black vertical line: observed model. Each panel gives the observed deviance explained and the unadjusted permutation $p$-value (Benjamini--Hochberg-adjusted values in Table \ref{tab:permutation}). Colours mark the site (EI pink, KGI purple, CI blue).](../outputs/06_statistical_analyses/permutation/permutation_null.png){#fig-permutation width=65%}
