@@ -88,7 +88,7 @@ ar1_terms <- rd("06_statistical_analyses", "stage3", "tables", "ar1_sensitivity_
 n_ar1_supported <- sum(ar1_models$ar1_supported, na.rm = TRUE)
 # Models where AR(1) did not lower AIC by > 2 (terms tested without AR(1)) but
 # the AR(1) refit converged: how many of their terms stay significant when
-# AR(1) is included anyway (Supplementary Note 5).
+# AR(1) is included anyway (Supplementary Note 6).
 forced <- ar1_terms |>
   filter(!ar1_supported, !is.na(p_ar1))
 forced_models <- distinct(forced, species, site)
