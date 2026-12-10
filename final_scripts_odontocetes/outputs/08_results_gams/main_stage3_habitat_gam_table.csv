@@ -1,16 +1,16 @@
 species,species_name,site,status,n_bins,n_detection_bins,low_sample,term_cap,dev_expl_model_pct,terms
-Pm,Sperm whale,EI,modeled,34,23,FALSE,34,80.8,"FSLE (d-1) (edf 1.94, p <0.001, 53.9%); FSLV orientation (°; cyclic, -90 = 90) (edf 1.24, p 0.014, 5.2%); Anomaly: Mixed layer depth (m) (edf 0.9, p 0.003, 8.9%); Anomaly: Temperature (°C), deep layer (500-1000 m) (edf 0.95, p <0.001, 16%)"
+Pm,Sperm whale,EI,modeled,34,23,FALSE,34,75.6,"FSLE (d-1) (edf 2.23, p <0.001, 48.7%); Anomaly: Mixed layer depth (m) (edf 1.17, p 0.007, 8.3%); Anomaly: Temperature (°C), deep layer (500-1000 m) (edf 0.94, p <0.001, 13.9%)"
 Pm,Sperm whale,KGI,descriptive only,89,0,FALSE,NA,NA,NA
 Pm,Sperm whale,CI,modeled,76,65,FALSE,76,48.9,"FSLE (d-1) (edf 0.94, p <0.001, 13%); Anomaly: Temperature (°C), deep layer (500-1000 m) (edf 2.63, p <0.001, 38%); EKE (cm2 s-2), mid-water layer (100-500 m) (edf 1.84, p <0.001, 12.3%)"
 Gm,Long-finned pilot whale,EI,modeled (low sample),34,19,TRUE,34,83.7,"Anomaly: Mixed layer depth (m) (edf 1.78, p 0.006, 6.4%); Anomaly: Temperature (°C), surface layer (0-100 m) (edf 2.74, p 0.004, 20.2%); Anomaly: Temperature (°C), mid-water layer (100-500 m) (edf 0.93, p <0.001, 8.3%)"
 Gm,Long-finned pilot whale,KGI,modeled (low sample),66,18,TRUE,66,55.7,"Anomaly: Mixed layer depth (m) (edf 1.76, p <0.001, 24.1%); Anomaly: Temperature (°C), surface layer (0-100 m) (edf 0.97, p <0.001, 55.7%)"
-Gm,Long-finned pilot whale,CI,modeled (low sample),62,11,TRUE,62,64.1,"FSLV orientation (°; cyclic, -90 = 90) (edf 1.35, p 0.027, 10.6%); Anomaly: Mixed layer depth (m) (edf 1.6, p <0.001, 28.7%); Anomaly: Temperature (°C), surface layer (0-100 m) (edf 0.9, p 0.002, 13.9%)"
+Gm,Long-finned pilot whale,CI,modeled (low sample),62,11,TRUE,62,53.4,"Anomaly: Mixed layer depth (m) (edf 1.58, p 0.006, 20.4%); Anomaly: Temperature (°C), surface layer (0-100 m) (edf 0.93, p <0.001, 26.1%)"
 Oo,Killer whale,EI,descriptive only,68,3,FALSE,NA,NA,NA
 Oo,Killer whale,KGI,descriptive only,177,3,FALSE,NA,NA,NA
 Oo,Killer whale,CI,modeled (low sample),152,11,TRUE,152,26.7,"Anomaly: Temperature (°C), surface layer (0-100 m) (edf 1.65, p 0.006, 24.8%); EKE (cm2 s-2), mid-water layer (100-500 m) (edf 0.88, p 0.007, 18.3%)"
 BW29,Southern bottlenose whale,EI,modeled,34,26,FALSE,34,29.9,"EKE (cm2 s-2), deep layer (500-1000 m) (edf 1.69, p <0.001, 29.9%)"
 BW29,Southern bottlenose whale,KGI,modeled (low sample),57,20,TRUE,57,21.3,"Anomaly: Mixed layer depth (m) (edf 1.36, p 0.024, 11.8%); Anomaly: Temperature (°C), deep layer (500-1000 m) (edf 0.83, p 0.024, 9%)"
 BW29,Southern bottlenose whale,CI,modeled,51,24,FALSE,51,42.7,"Anomaly: Mixed layer depth (m) (edf 0.89, p 0.005, 7.2%); Anomaly: Temperature (°C), deep layer (500-1000 m) (edf 0.97, p <0.001, 39.2%)"
-BW37,BW37 beaked whale,EI,modeled (low sample),34,17,TRUE,34,47.8,"FSLE (d-1) (edf 1.84, p <0.001, 34.7%); FSLV orientation (°; cyclic, -90 = 90) (edf 1.35, p 0.029, 11.5%)"
+BW37,BW37 beaked whale,EI,modeled (low sample),34,17,TRUE,34,36.3,"FSLE (d-1) (edf 1.81, p <0.001, 36.3%)"
 BW37,BW37 beaked whale,KGI,modeled,58,27,FALSE,58,43.3,"Anomaly: Mixed layer depth (m) (edf 1.35, p 0.025, 7.5%); Anomaly: Temperature (°C), deep layer (500-1000 m) (edf 1.83, p <0.001, 37.3%)"
 BW37,BW37 beaked whale,CI,descriptive only,52,7,FALSE,NA,NA,NA

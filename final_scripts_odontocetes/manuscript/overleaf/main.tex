@@ -13,7 +13,7 @@
 \usepackage{xcolor}
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{amsmath,amssymb}
-\setcounter{secnumdepth}{5}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -172,9 +172,9 @@
   \newcommand\listtablename{List of Tables}
 \fi
 \ifdefined\figurename
-  \renewcommand*\figurename{Figure}
+  \renewcommand*\figurename{Fig.}
 \else
-  \newcommand\figurename{Figure}
+  \newcommand\figurename{Fig.}
 \fi
 \ifdefined\tablename
   \renewcommand*\tablename{Table}
@@ -198,7 +198,7 @@
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
 \hypersetup{
-  pdftitle={Species-specific habitat associations of Antarctic odontocetes in the South Shetland Islands},
+  pdftitle={Odontocete acoustic occurrence, sea ice and ocean conditions at the South Shetland Islands},
   colorlinks=true,
   linkcolor={blue},
   filecolor={Maroon},
@@ -207,7 +207,7 @@
   pdfcreator={LaTeX via pandoc}}
 
 
-\title{Species-specific habitat associations of Antarctic odontocetes in
+\title{Odontocete acoustic occurrence, sea ice and ocean conditions at
 the South Shetland Islands}
 \author{}
 \date{}
@@ -226,7 +226,6 @@ Alba~Solsona-Berga\textsuperscript{1},
 M.~Vanesa~Reyes~Reyes\textsuperscript{2,3},
 Mariana~L.~Melcón\textsuperscript{2},
 Miguel~A.~Iñíguez\textsuperscript{2,3},
-John~A.~Hildebrand\textsuperscript{1},
 Simone~Baumann-Pickering\textsuperscript{1}
 
 \vspace{0.6em}
@@ -244,23 +243,20 @@ Simone~Baumann-Pickering\textsuperscript{1}
 
 Antarctic odontocetes are important upper-trophic-level predators and
 potential indicators of ecosystem change, yet their year-round
-occurrence and habitat use remain poorly understood. We combined
-multi-season passive acoustic recordings from three sites near Elephant,
-King George and Clarence Islands (2014--2016) with environmental data to
-examine odontocete occurrence across contrasting oceanographic
-environments. Occurrence varied among species and sites, which differed
-in water-column structure, sea-ice exposure and mesoscale conditions.
-Clarence Island, influenced by Weddell Sea waters, was generally colder
-at mid-water and deep layers and experienced greater sea-ice exposure.
-Sperm and killer whales were detected during periods of greater than
-50\% sea-ice concentration, whereas long-finned pilot whales and beaked
-whale signal types occurred predominantly under lower ice
-concentrations. Habitat models revealed species-specific associations
-with temperature anomalies, mixed-layer depth and mesoscale features,
-although these relationships require validation across multiple years.
-Our findings highlight the value of integrating passive acoustics with
-three-dimensional oceanographic data to understand predator
-distributions in dynamic Antarctic environments.
+occurrence and habitat use remain poorly understood. We combined passive
+acoustic recordings near Elephant, King George and Clarence Islands
+(2014--2016) with environmental data to examine odontocete occurrence
+across contrasting oceanographic environments. Occurrence varied among
+species and sites/years. Clarence Island, influenced by Weddell Sea
+waters, was colder at mid-water and deep layers and had more sea ice
+across the multi-year record. Sperm and killer whales were detected at
+greater than 50\% sea-ice concentration, whereas long-finned pilot
+whales and beaked whale signal types occurred mainly at lower
+concentrations. Habitat models retained temperature anomalies,
+mixed-layer depth and mesoscale features, but no model outperformed
+models fitted to other years' predictors, so these associations are
+hypotheses for multi-year studies. Our findings highlight the value of
+integrating passive acoustics with three-dimensional oceanographic data.
 
 \section{Introduction}\label{introduction}
 
@@ -356,13 +352,12 @@ attributed to southern bottlenose whales, and the unidentified beaked
 whale signal types BW37 and BW58. We examine associations between
 acoustic presence and sea ice, water-column temperature and mixed-layer
 depth (MLD), and mesoscale oceanographic features, including surface
-finite-size Lyapunov exponents (FSLE), finite-size Lyapunov vector
-(FSLV) orientation, and eddy kinetic energy (EKE) at ecologically
-relevant depths. We also characterize longer-term environmental
-differences among the three recording sites to place the deployment-year
-observations in a broader regional context. Because each site was
-sampled in a different year, geographic and interannual effects cannot
-be fully separated. Our objective is to characterize patterns of
+finite-size Lyapunov exponents (FSLE) and eddy kinetic energy (EKE) at
+ecologically relevant depths. We also characterize longer-term
+environmental differences among the three recording sites to place the
+deployment-year observations in a broader regional context. Because each
+site was sampled in a different year, geographic and interannual effects
+cannot be fully separated. Our objective is to characterize patterns of
 acoustic occurrence and identify candidate environmental associations
 that generate testable hypotheses for future studies, rather than to
 infer definitive habitat preferences.
@@ -378,31 +373,37 @@ also varied relative to each site's longer-term record. Across annual
 means from 2011-2019, Clarence Island (CI) was colder in the mid-water
 and deep layers, experienced greater sea-ice cover, had a shallower
 mixed layer, and exhibited weaker FSLE and lower EKE than Elephant
-Island (EI) and King George Island (KGI) in nearly every year (site
-effect \(p\) \textless{} 0.001 for all variables except surface
-temperature). EI and KGI had similar water-mass temperatures,
-mixed-layer depths, and sea-ice conditions, differing primarily in eddy
-activity and FSLE (Table \ref{tab:siteyeartest}; Figures
-\ref{fig-siteyeartest} and \ref{fig-siteyear}; Supplementary Note 1).
-The recording periods also captured unusual conditions within the
-longer-term records at each site. At EI in 2014, the deep layer was the
-coldest, deep-layer EKE was the highest, and the mixed layer was the
-shallowest of the 11-year reference period. At KGI in 2015--2016,
-sea-ice concentration was the highest of the 9-year reference period,
-whereas at CI in 2016, the mixed layer was the deepest of the 11-year
-reference period (Table \ref{tab:recrank}; Figure \ref{fig-ei2014}).
+Island (EI) and King George Island (KGI) in nearly every year (one-way
+ANOVA site effect: \(F\) = 13.7--425 with 2 and 12--16 df, \(p\)
+\textless{} 0.001, for all variables except surface temperature, \(F\) =
+2.3 with 2 and 16 df, \(p\) = 0.132). EI and KGI had similar water-mass
+temperatures, mixed-layer depths, and sea-ice conditions, differing
+primarily in eddy activity and FSLE (Supplementary Table
+\ref{tab:siteyeartest}; Supplementary Figs. \ref{fig-siteyeartest} and
+\ref{fig-siteyear}; Supplementary Note 1). The recording periods also
+captured unusual conditions within the longer-term records at each site.
+At EI in 2014, the deep layer was the coldest, deep-layer EKE was the
+highest, and the mixed layer was the shallowest of the 11-year reference
+period. This cold deep anomaly at EI could not be checked against
+in-situ profiles and was not reproduced by the HYCOM model
+(Supplementary Note 1). At KGI in 2015--2016, sea-ice concentration was
+the highest of the 9-year reference period, whereas at CI in 2016, the
+mixed layer was the deepest of the 11-year reference period
+(Supplementary Table \ref{tab:recrank}; Supplementary Fig.
+\ref{fig-ei2014}).
 
 \subsection{Acoustic occurrence}\label{sec-occ}
 
 Odontocetes were detected at all three recording sites, although
 acoustic occurrence varied substantially among species and sites/years
-(Table \ref{tab:occurrence}; Figure \ref{fig-weekly}; daily presence
+(Table \ref{tab:occurrence}; Fig. \ref{fig-weekly}; daily presence
 alongside habitat predictors is shown for each site in Supplementary
-Note 2, Figures \ref{fig-envEI}--\ref{fig-envCI}). Because each site was
-recorded in a different year (EI in 2014, KGI in 2015--2016, and CI in
-2016), differences in acoustic occurrence are interpreted as site/year
-differences rather than isolated geographic effects. The
-species-specific patterns of occurrence are described below.
+Note 2, Supplementary Figs. \ref{fig-envEI}--\ref{fig-envCI}). Because
+each site was recorded in a different year (EI in 2014, KGI in
+2015--2016, and CI in 2016), differences in acoustic occurrence are
+interpreted as site/year differences rather than isolated geographic
+effects. The species-specific patterns of occurrence are described
+below.
 
 Sperm whales were the most frequently detected species at EI (66 days
 (49\%) of 135 recording days) and CI (182 days (60\%) of 303 days), by
@@ -420,22 +421,21 @@ detected at KGI from July through October. At CI, detections were sparse
 and occurred mainly from June to September, with single detection days
 in February and March.
 
-Southern bottlenose whales (BW29) were detected at all three sites (EI
-57 days (42\%); KGI 27 days (8\%); CI 51 days (17\%)). At EI, detections
-increased toward winter, reaching 82\% of days in July. At KGI,
-detections occurred only from February through June. At CI, detections
-occurred in late summer and autumn, mainly in March, and again from
-October, after single detection days in August and September; whales
-were detected on both recording days in December. BW37 was detected on
-28 days (21\%) at EI, 50 days (14\%) at KGI, and 11 days (4\%) at CI.
-Detections occurred mainly in late summer and autumn, with a second
-period at KGI in November and December (63\% of days in November) and
-five detection days at CI in November. Killer whales and BW58 were
-detected rarely. Killer whales were detected on 3, 3, and 14 days at EI,
-KGI, and CI, respectively. BW58 was detected on 3 days in total, at EI
-and KGI only. Species--site combinations with too few detections for
-habitat modeling are described in Supplementary Note 3 (Table
-\ref{tab:rare}).
+BW29 was detected at all three sites (EI 57 days (42\%); KGI 27 days
+(8\%); CI 51 days (17\%)). At EI, detections increased toward winter,
+reaching 82\% of days in July. At KGI, detections occurred only from
+February through June. At CI, detections occurred in late summer and
+autumn, mainly in March, and again from October, after single detection
+days in August and September; BW29 was detected on both recording days
+in December. BW37 was detected on 28 days (21\%) at EI, 50 days (14\%)
+at KGI, and 11 days (4\%) at CI. Detections occurred mainly in late
+summer and autumn, with a second period at KGI in November and December
+(63\% of days in November) and five detection days at CI in November.
+Killer whales and BW58 were detected rarely. Killer whales were detected
+on 3, 3, and 14 days at EI, KGI, and CI, respectively. BW58 was detected
+on 3 days in total, at EI and KGI only. Species--site combinations with
+too few detections for habitat modeling are described in Supplementary
+Note 3 (Supplementary Table \ref{tab:rare}).
 
 \begin{table}[!h]
 \centering
@@ -484,30 +484,30 @@ Sea-ice conditions during recording differed among sites/years. Elephant
 Island (EI) was ice-free throughout the recording period, with all
 four-day bins below 5\% ice concentration. At King George Island (KGI)
 and Clarence Island (CI), ice concentrations exceeded 50\% in 16 and 7
-four-day bins, respectively (Figure \ref{fig-iceocc}). Sperm whales and
+four-day bins, respectively (Fig. \ref{fig-iceocc}). Sperm whales and
 killer whales were the only species detected in bins with more than 50\%
 ice. At CI, sperm whales were detected in all 7 of 7 bins above 50\%
 ice. Killer whales were detected in 6 of 15 two-day bins above 50\% ice,
 the highest proportion of bins with detections of any ice class for that
 species. Long-finned pilot whales were detected in bins with up to
 15--50\% ice at CI (2 of 9 bins), but not above 50\%; at KGI, they were
-detected only in bins with less than 5\% ice. Southern bottlenose whales
-and BW37 were detected only in bins with less than 5\% ice. At KGI and
-CI, no beaked whale detections occurred in any of the 26 and 20 bins,
-respectively, with ice concentrations of 5\% or greater. Sea-ice models
-could therefore be fitted only at CI, for sperm whales, killer whales
-and long-finned pilot whales; elsewhere, ice did not vary during
-recording (EI), the species was never detected with ice, or detections
-were too few (Table \ref{tab:seaice}; Figure \ref{fig-icecurves}). Sperm
-whale and killer whale presence peaked at intermediate to high ice
-concentrations. Only the killer whale effect remained significant when
-residual autocorrelation was modeled; the pilot whale effect was not
-significant. Sea-ice conditions in each deployment year relative to the
-longer-term record, and detections relative to the 15\% ice edge, are
-described in Supplementary Note 4 (Figures \ref{fig-iceheat},
-\ref{fig-icetimeline}, \ref{fig-iceedge} and \ref{fig-icemaps}). The
-sea-ice cutoffs applied in the habitat models are listed in Table
-\ref{tab:icecut}.
+detected only in bins with less than 5\% ice. BW29 and BW37 were
+detected only in bins with less than 5\% ice. At KGI and CI, no beaked
+whale detections occurred in any of the 26 and 20 bins, respectively,
+with ice concentrations of 5\% or greater. Sea-ice models could
+therefore be fitted only at CI, for sperm whales, killer whales and
+long-finned pilot whales; elsewhere, ice did not vary during recording
+(EI), the species was never detected with ice, or detections were too
+few (Supplementary Table \ref{tab:seaice}; Supplementary Fig.
+\ref{fig-icecurves}). Sperm whale and killer whale presence peaked at
+intermediate to high ice concentrations. Only the killer whale effect
+remained significant when residual autocorrelation was modeled; the
+pilot whale effect was not significant. Sea-ice conditions in each
+deployment year relative to the longer-term record, and detections
+relative to the 15\% ice edge, are described in Supplementary Note 4
+(Supplementary Figs. \ref{fig-iceheat}, \ref{fig-icetimeline},
+\ref{fig-iceedge} and \ref{fig-icemaps}). The sea-ice cutoffs applied in
+the habitat models are listed in Supplementary Table \ref{tab:icecut}.
 
 \begin{figure}[H]
 
@@ -530,67 +530,79 @@ whales, 2 days). BW58 is not shown.}
 
 \subsection{Habitat associations}\label{habitat-associations}
 
-The final habitat models explained 21.3--83.7\% of the deviance (Table
-\ref{tab:habitat}; Figure \ref{fig-curves}; Supplementary Note 5, Figure
-\ref{fig-curvesall}), and no term in any final model had a VIF above
-1.41 (model diagnostics in Supplementary Note 6, Table
-\ref{tab:diagnostics}). These associations are exploratory because each
+The final habitat models explained 21.3--83.7\% of the deviance (Fig.
+\ref{fig-curves}; Supplementary Note 5, Supplementary Table
+\ref{tab:habitat} and Supplementary Fig. \ref{fig-curvesall}), and no
+term in any final model had a VIF above 1.22 (model diagnostics in
+Supplementary Note 6, Supplementary Table \ref{tab:diagnostics}).
+However, models selected after replacing the predictors with the same
+site's predictors from other years explained a median of 18.1--72.5\% of
+the deviance, and the observed models for BW29 at EI, BW29 at KGI, and
+Gm at CI explained less than this null median (Supplementary Table
+\ref{tab:permutation}), so deviance explained alone does not indicate a
+meaningful association. These associations are exploratory because each
 species--site model is based on a single recording year and a limited
-number of independent time bins. Of the 26 testable terms, 15 remained
+number of independent time bins. Of the 23 testable terms, 11 remained
 significant in the AR(1) sensitivity analysis, in which each model was
 refitted with an AR(1) process where this lowered AIC by more than 2 and
-otherwise refitted by maximum likelihood without AR(1)
-(Section~\ref{sec-stats}). These terms are called robust below; terms
-that were not significant in this analysis are called not robust and are
-marked † in Table \ref{tab:habitat}.
+otherwise refitted by maximum likelihood without AR(1) (Methods,
+\emph{Statistical analyses}). These terms are called AR(1)-stable below;
+terms that were not significant in this analysis are marked † in
+Supplementary Table \ref{tab:habitat}. When AR(1) was nevertheless
+included in the models in which it did not lower AIC (long-finned pilot
+whales at EI, KGI, and CI and BW37 at EI and KGI), only 2 of their 10
+terms remained significant, so AR(1) stability is a weak criterion. Term
+\(p\)-values are from the final models after backward selection, were
+not corrected for multiple testing across the 11 models, and are
+descriptive.
 
 \emph{Sperm whales.} At EI, sperm whale presence peaked at intermediate
 FSLE, decreased with deeper-than-usual mixed layers and decreased with
-warmer-than-usual deep water; all three associations were robust.
-Presence also varied with FSLV orientation, but this association was not
-robust. At CI, presence increased with warmer-than-usual deep water
-(robust), decreased with FSLE and showed a U-shaped relationship with
-mid-water EKE (neither robust). Thus, the fitted relationship with
+warmer-than-usual deep water; the FSLE and mixed-layer associations were
+AR(1)-stable, but the deep-temperature association was not. At CI,
+presence increased with warmer-than-usual deep water (AR(1)-stable),
+decreased with FSLE and showed a U-shaped relationship with mid-water
+EKE (neither AR(1)-stable). Thus, the fitted relationship with
 deep-water temperature had opposite directions at EI and CI. However,
 deep water at EI was colder than usual on almost every recording day in
-2014 (Figure~\ref{fig-ei2014}), so the EI relationship represents a
-restricted range of cold anomalies. The two sites therefore do not
-provide a comparison across the same range of deep-water conditions.
+2014 (Supplementary Fig. \ref{fig-ei2014}), so the EI relationship
+represents a restricted range of cold anomalies. The two sites therefore
+do not provide a comparison across the same range of deep-water
+conditions.
 
 \emph{Long-finned pilot whales.} All three pilot whale models were
 classified as low-sample models. Surface temperature anomaly was
-retained at all three sites and was robust: presence increased with
-warmer-than-usual surface water at EI and KGI but decreased at CI. At
-EI, presence also increased with mid-water temperature anomaly (robust).
-Mixed layer depth anomaly was retained at all three sites, with
-different fitted relationships: presence was U-shaped at EI, peaked at
-intermediate anomalies at KGI and increased with deeper-than-usual mixed
-layers at CI; all three associations were robust. At CI, presence also
-varied with FSLV orientation (robust).
+retained at all three sites and was AR(1)-stable: presence increased
+with warmer-than-usual surface water at EI and KGI but decreased at CI.
+At EI, presence also increased with mid-water temperature anomaly
+(AR(1)-stable). Mixed layer depth anomaly was retained at all three
+sites, with different fitted relationships: presence was U-shaped at EI
+and peaked at intermediate anomalies at KGI and CI; the associations at
+EI and KGI were AR(1)-stable, but that at CI was not.
 
 \emph{Killer whales.} At CI, the low-sample model retained surface
 temperature anomaly, with a U-shaped fitted relationship, and mid-water
 EKE, with presence decreasing as EKE increased. Neither association was
-robust.
+AR(1)-stable.
 
-\emph{Beaked whales.} Southern bottlenose whale (BW29) presence
-decreased with deep-layer EKE at EI and with deeper-than-usual mixed
-layers at KGI and CI. Deep temperature anomaly was also retained at KGI,
-where presence increased with temperature, and at CI, where presence
-decreased with temperature. None of the BW29 associations was robust.
-BW37 presence at EI was U-shaped with FSLE and varied with FSLV
-orientation; both associations were robust. At KGI, BW37 presence peaked
-at intermediate deep temperature anomalies (robust) and showed a
-U-shaped relationship with mixed layer depth anomaly (not robust).
+\emph{Beaked whales.} BW29 presence decreased with deep-layer EKE at EI
+and with deeper-than-usual mixed layers at KGI and CI. Deep temperature
+anomaly was also retained at KGI, where presence increased with
+temperature, and at CI, where presence decreased with temperature. None
+of the BW29 associations was AR(1)-stable. BW37 presence at EI was
+U-shaped with FSLE (AR(1)-stable). At KGI, BW37 presence peaked at
+intermediate deep temperature anomalies (AR(1)-stable) and showed a
+U-shaped relationship with mixed layer depth anomaly (not AR(1)-stable).
 
 In the time-shift permutation test, no final model explained more
 deviance than models selected using predictors shifted to other years
-(permutation \(p\) = 0.08--0.79; Benjamini--Hochberg-adjusted \(p\) ≥
-0.51; Supplementary Note 6; Table \ref{tab:permutation}; Figure
-\ref{fig-permutation}). The fitted associations should therefore be
-treated as hypotheses for future multi-year studies, not as established
-species--habitat relationships. Predictors that recurred across species
-and sites/years are compared in Supplementary Note 7.
+(permutation \(p\) = 0.06--0.73; Benjamini--Hochberg-adjusted \(p\) ≥
+0.47; Supplementary Note 6; Supplementary Table \ref{tab:permutation};
+Supplementary Fig. \ref{fig-permutation}). The fitted associations
+should therefore be treated as hypotheses for future multi-year studies,
+not as established species--habitat relationships. Predictors that
+recurred across species and sites/years are compared in Supplementary
+Note 5.
 
 \begin{figure}[H]
 
@@ -603,95 +615,41 @@ and sites/years are compared in Supplementary Note 7.
 \caption{\label{fig-curves}\textbf{Habitat model partial effects.}
 Partial effects (log scale, centered) of the predictors retained in the
 final habitat GAMs with two or more terms. Rows are species--site models
-(codes as in Figure \ref{fig-weekly}), colored by site (EI pink, KGI
-purple, CI blue); columns are predictors. Lines show the fitted smooth
-over the range observed at that site and shading its 95\% confidence
-band (clipped at the panel limits); solid lines are robust terms and
-dashed lines terms that were not robust in the AR(1) sensitivity
+(codes as in Fig. \ref{fig-weekly}), colored by site (EI rose, KGI gold,
+CI navy); columns are predictors. Lines show the fitted smooth over the
+range observed at that site and shading its 95\% confidence band
+(clipped at the panel limits); solid lines are AR(1)-stable terms and
+dashed lines terms that were not significant in the AR(1) sensitivity
 analysis. \(p\)-values are from the final model. Shaded areas at the
 bottom of each panel show the predictor distribution in all bins (grey)
 and in bins with detections (site color, scaled by the proportion of
 bins with detections). Empty cells mark predictors not retained. The
-single-term model is shown in Figure \ref{fig-curvesall}; all terms are
-listed in Table \ref{tab:habitat}.}
+single-term models are shown in Supplementary Fig. \ref{fig-curvesall};
+all terms are listed in Supplementary Table \ref{tab:habitat}.}
 
 \end{figure}%
-
-\begingroup\fontsize{8}{10}\selectfont
-
-\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1.9cm}l>{\raggedright\arraybackslash}p{1.3cm}l>{\raggedright\arraybackslash}p{3.6cm}lll>{\raggedright\arraybackslash}p{2.2cm}}
-\caption{\label{tab:habitat}Final habitat models (Tweedie GAMs) for each species and site. Predictors are anomalies from each site's climatology except FSLE, FSLV orientation and EKE. Term deviance explained is the decrease in deviance explained when the term is removed and the model refit, so terms need not sum to the model total. Shape describes the fitted smooth. ‡ Low-sample model (10--20 bins with detections). † Term not significant in the AR(1) sensitivity analysis: refit with an AR(1) process where it lowered AIC by more than 2, otherwise refit by maximum likelihood without AR(1) (Supplementary Note 6). Bins were 4 days long (killer whales, 2 days).}\\
-\toprule
-Species & Site & Bins (det.) & Dev. (\%) & Term & edf & p & Term dev. (\%) & Shape\\
-\midrule
-\endfirsthead
-\caption[]{Final habitat models (Tweedie GAMs) for each species and site. Predictors are anomalies from each site's climatology except FSLE, FSLV orientation and EKE. Term deviance explained is the decrease in deviance explained when the term is removed and the model refit, so terms need not sum to the model total. Shape describes the fitted smooth. ‡ Low-sample model (10--20 bins with detections). † Term not significant in the AR(1) sensitivity analysis: refit with an AR(1) process where it lowered AIC by more than 2, otherwise refit by maximum likelihood without AR(1) (Supplementary Note 6). Bins were 4 days long (killer whales, 2 days). \textit{(continued)}}\\
-\toprule
-Species & Site & Bins (det.) & Dev. (\%) & Term & edf & p & Term dev. (\%) & Shape\\
-\midrule
-\endhead
-
-\endfoot
-\bottomrule
-\endlastfoot
-Sperm whale & EI & 34 (23) & 80.8 & FSLE & 1.94 & <0.001 & 53.9 & peaked\\
- &  &  &  & FSLV orientation† & 1.24 & 0.014 & 5.2 & cyclic; observed -14° to 44°: highest at 30°, lowest at -14°\\
- &  &  &  & Mixed layer depth anomaly & 0.90 & 0.003 & 8.9 & decreasing\\
- &  &  &  & Temperature anomaly, deep layer & 0.95 & <0.001 & 16.0 & decreasing\\
- & KGI & 89 (0) & -- & not modeled (<10 bins with detections) &  &  &  & \\
- & CI & 76 (65) & 48.9 & FSLE† & 0.94 & <0.001 & 13.0 & decreasing\\
- &  &  &  & Temperature anomaly, deep layer & 2.63 & <0.001 & 38.0 & increasing\\
- &  &  &  & EKE, mid-water layer† & 1.84 & <0.001 & 12.3 & U-shaped\\
-\midrule
-Long-finned pilot whale & EI & 34 (19)‡ & 83.7 & Mixed layer depth anomaly & 1.78 & 0.006 & 6.4 & U-shaped\\
- &  &  &  & Temperature anomaly, surface layer & 2.74 & 0.004 & 20.2 & increasing\\
- &  &  &  & Temperature anomaly, mid-water layer & 0.93 & <0.001 & 8.3 & increasing\\
- & KGI & 66 (18)‡ & 55.7 & Mixed layer depth anomaly & 1.76 & <0.001 & 24.1 & peaked\\
- &  &  &  & Temperature anomaly, surface layer & 0.97 & <0.001 & 55.7 & increasing\\
- & CI & 62 (11)‡ & 64.1 & FSLV orientation & 1.35 & 0.027 & 10.6 & cyclic; observed -22° to 69°: highest at -14°, lowest at 69°\\
- &  &  &  & Mixed layer depth anomaly & 1.60 & <0.001 & 28.7 & increasing\\
- &  &  &  & Temperature anomaly, surface layer & 0.90 & 0.002 & 13.9 & decreasing\\
-\midrule
-Killer whale & EI & 68 (3) & -- & not modeled (<10 bins with detections) &  &  &  & \\
- & KGI & 177 (3) & -- & not modeled (<10 bins with detections) &  &  &  & \\
- & CI & 152 (11)‡ & 26.7 & Temperature anomaly, surface layer† & 1.65 & 0.006 & 24.8 & U-shaped\\
- &  &  &  & EKE, mid-water layer† & 0.88 & 0.007 & 18.3 & decreasing\\
-\midrule
-Southern bottlenose whale & EI & 34 (26) & 29.9 & EKE, deep layer† & 1.69 & <0.001 & 29.9 & decreasing\\
- & KGI & 57 (20)‡ & 21.3 & Mixed layer depth anomaly† & 1.36 & 0.024 & 11.8 & decreasing\\
- &  &  &  & Temperature anomaly, deep layer† & 0.83 & 0.024 & 9.0 & increasing\\
- & CI & 51 (24) & 42.7 & Mixed layer depth anomaly† & 0.89 & 0.005 & 7.2 & decreasing\\
- &  &  &  & Temperature anomaly, deep layer† & 0.97 & <0.001 & 39.2 & decreasing\\
-\midrule
-BW37 beaked whale & EI & 34 (17)‡ & 47.8 & FSLE & 1.84 & <0.001 & 34.7 & U-shaped\\
- &  &  &  & FSLV orientation & 1.35 & 0.029 & 11.5 & cyclic; observed -14° to 44°: highest at -14°, lowest at 26°\\
- & KGI & 58 (27) & 43.3 & Mixed layer depth anomaly† & 1.35 & 0.025 & 7.5 & U-shaped\\
- &  &  &  & Temperature anomaly, deep layer & 1.83 & <0.001 & 37.3 & peaked\\
- & CI & 52 (7) & -- & not modeled (<10 bins with detections) &  &  &  & \\*
-\end{longtable}
-\endgroup{}
 
 \section{Discussion}\label{discussion}
 
 The variation in odontocete acoustic occurrence among the three
 deployments occurred against a background of persistent regional
-hydrographic differences, but the spatial patterns cannot be interpreted
-independently of the years sampled. Sperm whales were frequently
-detected at EI and CI but not at KGI; long-finned pilot whales and BW29
-signals occurred at all three sites, with the highest occurrence at EI,
-while BW37 signals were least frequent at CI. Killer whales and BW58
-signals were detected rarely. The multi-year environmental comparison
-indicates that Clarence Island (CI) was consistently colder at mid-water
-and deep layers and generally experienced greater sea-ice exposure than
-Elephant Island (EI) and King George Island (KGI), whereas EI and KGI
-were more similar in water-mass temperature and mixed-layer depth.
-Across annual means from 2011-2019, CI was 1.2--1.4 °C colder than EI
-and KGI in both the mid-water and deep layers, had 13--15 percentage
-points greater mean sea-ice concentration, a mixed layer about 8--9 m
-shallower, and lower mid-water and deep EKE. These differences are
-consistent with the regional circulation, in which waters with stronger
-Weddell Sea influence enter Bransfield Strait from the east and interact
-with Bellingshausen Sea-influenced waters and the Bransfield
+hydrographic differences. Sperm whales were frequently detected at EI
+and CI but not at KGI; long-finned pilot whales and BW29 signals
+occurred at all three sites, with the highest occurrence at EI, while
+BW37 signals were least frequent at CI. Killer whales and BW58 signals
+were detected rarely. The multi-year environmental comparison indicates
+that Clarence Island (CI) was consistently colder at mid-water and deep
+layers and had greater mean sea-ice concentration across the multi-year
+record than Elephant Island (EI) and King George Island (KGI), whereas
+EI and KGI were more similar in water-mass temperature and mixed-layer
+depth. Across annual means from 2011-2019, CI was 1.2--1.4 °C colder
+than EI and KGI in both the mid-water and deep layers, had 13--15
+percentage points greater mean sea-ice concentration, a mixed layer
+about 8--9 m shallower, and lower mid-water and deep EKE. These
+differences are consistent with the regional circulation, in which
+waters with stronger Weddell Sea influence enter Bransfield Strait from
+the east and interact with Bellingshausen Sea-influenced waters and the
+Bransfield
 Current\autocite{heywood2004,thompson2009,sangra2011,sangra2017,dotto2021,moffat2018}.
 The recorder sites were separated by approximately 124 km (EI--KGI), 139
 km (EI--CI), and 239 km (KGI--CI), yet sampled measurably different
@@ -716,9 +674,7 @@ the greatest sea-ice exposure, and CI in 2016 had the deepest mixed
 layer. Such conditions could have altered where prey occurred in the
 water column or how prey were aggregated, but they could also have
 coincided with changes in animal movement, seasonal behavior, or vocal
-activity. Consequently, the regional hydrography provides context for
-interpreting the detections, rather than a basis for attributing the
-observed differences to geography alone.
+activity.
 
 The occurrence of sperm whales and killer whales during periods of high
 sea-ice concentration, compared with the predominance of long-finned
@@ -759,12 +715,12 @@ complicated by the diversity of Antarctic killer whale
 ecotypes\autocite{durban2017}. Type B killer whales, for example, are
 known to hunt in pack ice using specialized cooperative
 strategies\autocite{pitman2012}. Regional occurrence records included
-several Antarctic ecotype labels (Supplementary Note 8; Table
-\ref{tab:visual}; Figure \ref{fig-sightings}), but these assignments
-were largely based on observer remarks and the ecotypes of our acoustic
-detections are unknown. The records therefore provide regional context
-but cannot establish which ecotypes were detected or explain their
-association with high-ice conditions.
+several Antarctic ecotype labels (Supplementary Note 7; Supplementary
+Table \ref{tab:visual}; Supplementary Fig. \ref{fig-sightings}), but
+these assignments were largely based on observer remarks and the
+ecotypes of our acoustic detections are unknown. The records therefore
+provide regional context but cannot establish which ecotypes were
+detected or explain their association with high-ice conditions.
 
 In contrast, pilot whales and the BW29 and BW37 signal types were
 detected predominantly under low-ice conditions, and beaked-whale
@@ -797,8 +753,12 @@ The differing directions of fitted temperature relationships among taxa
 and sites likely reflect the fact that temperature represents different
 water masses and ecological conditions across the region. The sperm
 whale deep-temperature relationship differed between EI and CI, but EI
-sampled an unusually cold range of deep-water anomalies, limiting direct
-comparison. Long-finned pilot whale presence increased with
+sampled an unusually cold range of deep-water anomalies that HYCOM did
+not reproduce, limiting direct comparison. At CI, the sperm whale and
+BW29 deep-temperature terms were fitted over anomalies of only -0.16 to
+0.17 °C, so their steep fitted slopes describe small departures whose
+accuracy in the reanalysis is unknown and should not be read as thermal
+thresholds. Long-finned pilot whale presence increased with
 warmer-than-usual surface temperature at EI and KGI but decreased at CI.
 Pilot whales use both surface waters and deeper foraging habitat, with
 dive behavior varying across diel and geographic
@@ -807,8 +767,8 @@ pilot whales have also been documented foraging in slope waters around
 the Kerguelen Islands\autocite{fontaine2015}. These studies establish
 that pilot whales use a vertically structured habitat, but do not
 explain the contrasting temperature relationships observed here. The
-BW29 temperature and MLD terms, none of which was robust, are discussed
-in Supplementary Note 5.
+BW29 temperature and MLD terms, none of which was AR(1)-stable, are
+discussed in Supplementary Note 5.
 
 MLD may provide information about upper-ocean stratification and
 seasonal mixing that is not captured by temperature alone. Changes in
@@ -825,24 +785,17 @@ selection of MLD in the models is therefore a reason to investigate
 stratification further, not evidence that mixed-layer depth directly
 controls odontocete foraging.
 
-Surface FSLE and FSLV orientation, together with mid-water or deep-layer
-EKE, were retained in fewer models than temperature and mixed-layer
-depth, and their relationships with acoustic presence varied among taxa
-and sites. The sites differed consistently in surface stirring: site
-explained 83.8\% of the variance in annual mean FSLE over 2011-2019, and
-on an average day strong FSLE covered 12\% of the grid cells in the ±20
-km box at EI, 10\% at KGI, and 5\% at CI. Strong FSLE features were
-short-lived, lasting a median of 1--2 days at a given grid cell, but
-recurred in similar locations. In contrast, box-mean FSLV orientation
-was similar across sites, seasons, and years, indicating a broadly
-consistent dominant filament alignment. The sites therefore differed in
-how often strong surface filaments occurred but shared a similar mean
-filament alignment, and the orientation terms retained in the models
-reflect small departures from this common alignment rather than
-differences in dominant orientation among sites. More broadly, the
-variable relationships argue against a simple interpretation in which
-stronger fronts or greater eddy activity consistently increase
-odontocete acoustic presence.
+Surface FSLE and mid-water or deep-layer EKE were retained in fewer
+models than temperature and mixed-layer depth, and their relationships
+with acoustic presence varied among taxa and sites. The sites differed
+consistently in surface stirring: site explained 83.8\% of the variance
+in annual mean FSLE over 2011-2019, and on an average day strong FSLE
+covered 12\% of the grid cells in the ±20 km box at EI, 10\% at KGI, and
+5\% at CI. Strong FSLE features were short-lived, lasting a median of
+1--2 days at a given grid cell, but recurred in similar locations. More
+broadly, the variable relationships argue against a simple
+interpretation in which stronger fronts or greater eddy activity
+consistently increase odontocete acoustic presence.
 
 Mesoscale circulation may nonetheless influence predator habitat
 indirectly, through transport, retention, and convergence of prey. Top
@@ -853,24 +806,23 @@ and fronts and eddies structure Southern Ocean pelagic food webs,
 although responses depend on the physical and biological
 context\autocite{bost2009}. These studies do not show that the same
 mechanisms operate around the South Shetland Islands, and the predictors
-used here describe different parts of the water column: FSLE and FSLV
-orientation describe surface Lagrangian structures, whereas EKE
-describes current variability in the mid-water and deep layers. Surface
-fronts may affect deep-diving predators if they are associated with
-vertically coherent circulation or with transport pathways linking
-surface and subsurface habitats, but this cannot be assumed from a
-surface metric, and EKE measures current variability rather than prey
-abundance or aggregation. Surface fronts around the recorders, including
-the seasonal FSLE contrast underlying the sperm whale association at EI,
-are described in Supplementary Note 9 (Figures \ref{fig-fslefreq} and
-\ref{fig-fsleei}).
+used here describe different parts of the water column: FSLE describes
+surface Lagrangian structures, whereas EKE describes current variability
+in the mid-water and deep layers. Surface fronts may affect deep-diving
+predators if they are associated with vertically coherent circulation or
+with transport pathways linking surface and subsurface habitats, but
+this cannot be assumed from a surface metric, and EKE measures current
+variability rather than prey abundance or aggregation. Surface fronts
+around the recorders, including the seasonal FSLE contrast underlying
+the sperm whale association at EI, are described in Supplementary Note 8
+(Supplementary Figs. \ref{fig-fslefreq} and \ref{fig-fsleei}).
 
 The habitat models explained between 21.3\% and 83.7\% of deviance, and
-15 of 26 testable terms remained significant in the AR(1) sensitivity
+11 of 23 testable terms remained significant in the AR(1) sensitivity
 analysis. Nevertheless, residual autocorrelation remained in 4 models.
 More importantly, none of the observed models explained significantly
 more deviance than models selected using predictors shifted to other
-years (Benjamini--Hochberg-adjusted permutation p ≥ 0.51). The observed
+years (Benjamini--Hochberg-adjusted permutation p ≥ 0.47). The observed
 model fits were therefore not distinguishable from fits obtained using
 environmental predictors from other years at the same time of year. The
 fitted smooths may reflect coincident temporal structure in the acoustic
@@ -895,7 +847,11 @@ conditions unique to 2014, 2015, and 2016 during the acoustic
 observations. Low detection counts in several species--site combinations
 (Supplementary Note 3), differences in recording duty cycle, and
 unmodeled variation in ambient noise and sound propagation add further
-uncertainty.
+uncertainty. The ocean reanalysis was validated against in-situ profiles
+as raw layer means, which are dominated by seasonal and spatial
+variation, whereas the models used daily anomalies, whose accuracy could
+not be assessed as directly (Methods, \emph{Model comparison and
+validation}).
 
 Finally, acoustic presence is not equivalent to animal occupancy or
 abundance. For beaked whales in particular, click production is
@@ -949,26 +905,28 @@ Passive acoustic recordings were collected at three sites along the
 northern shelf slope of the South Shetland Islands, Antarctica: Elephant
 Island (EI; 60°53.214$^{\prime}$S, 55°57.238$^{\prime}$W; 762 m seafloor depth), King George
 Island (KGI; 61°27.469$^{\prime}$S, 57°56.515$^{\prime}$W; 768 m), and Clarence Island (CI;
-61°15.112$^{\prime}$S, 53°29.006$^{\prime}$W; 1033 m) (Figure~\ref{fig-map}). High-frequency
+61°15.112$^{\prime}$S, 53°29.006$^{\prime}$W; 1033 m) (Fig. \ref{fig-map}). High-frequency
 Acoustic Recording Packages (HARPs)\autocite{wiggins2007} were deployed
 sequentially at the three sites and sampled at 200 kHz. The EI
 deployment spanned 5 March--17 July 2014 (134 days), the KGI deployment
 spanned 10 February 2015--29 January 2016 (353 days), and the CI
 deployment spanned 3 February--2 December 2016 (302 days) (Table
-\ref{tab:deploy}). Recording effort differed among deployments: EI
-recordings were duty-cycled at 5 min on every 6 min, KGI recordings at
-10 min on every 13.33 min, and CI recordings were continuous.
+\ref{tab:deploy}). Durations are given as complete days; recording-day
+counts in the Results include the partial first and last days. Recording
+effort differed among deployments: EI recordings were duty-cycled at 5
+min on every 6 min, KGI recordings at 10 min on every 13.33 min, and CI
+recordings were continuous.
 
-The study-area map (Figure~\ref{fig-map}) shows the recorder locations
-in relation to regional bathymetry and circulation. Bathymetry was
-obtained from the Global Multi-Resolution Topography synthesis (GMRT
-v4.4.1; accessed 11 May 2026 via GMRT MapTool)\autocite{ryan2009} and
-contoured at 500-m intervals. Mean surface currents for 2009--2021 were
-obtained from the Copernicus Marine Service global ocean physics
-reanalysis (GLOBAL\_MULTIYEAR\_PHY\_001\_030, dataset version 202311;
-monthly means at 0.5 m; accessed 17 November 2026). The positions of the
-Southern Antarctic Circumpolar Current Front and the Southern Boundary
-of the Antarctic Circumpolar Current were taken from Orsi et
+The study-area map (Fig. \ref{fig-map}) shows the recorder locations in
+relation to regional bathymetry and circulation. Bathymetry was obtained
+from the Global Multi-Resolution Topography synthesis (GMRT v4.4.1;
+accessed 11 May 2026 via GMRT MapTool)\autocite{ryan2009} and contoured
+at 500-m intervals. Mean surface currents for 2009--2021 were obtained
+from the Copernicus Marine Service global ocean physics reanalysis
+(GLOBAL\_MULTIYEAR\_PHY\_001\_030, dataset version 202311; monthly means
+at 0.5 m; accessed 17 November 2026). The positions of the Southern
+Antarctic Circumpolar Current Front and the Southern Boundary of the
+Antarctic Circumpolar Current were taken from Orsi et
 al.\autocite{orsi1995}. Schematic pathways of regional water masses and
 circulation features, digitized from Damini et al.\autocite{damini2025}
 (their Fig. 1), are shown to illustrate the oceanographic setting of the
@@ -984,8 +942,8 @@ three recording sites.
 
 \caption{\label{fig-map}\textbf{Study area and regional circulation.}
 Circles mark the High-frequency Acoustic Recording Package (HARP) sites
-at Elephant Island (EI; 2014; pink), King George Island (KGI;
-2015--2016; purple), and Clarence Island (CI; 2016; blue), shown on GMRT
+at Elephant Island (EI; 2014; rose), King George Island (KGI;
+2015--2016; gold), and Clarence Island (CI; 2016; navy), shown on GMRT
 bathymetry (v4.4.1)\autocite{ryan2009} with 500-m isobaths. Dark grey
 arrows show mean surface currents for 2009--2021 from the Copernicus
 Marine Service global ocean physics reanalysis
@@ -1043,7 +1001,9 @@ excluded if their received level was below 125 dB\(_{\mathrm{pp}}\) re 1
 µPa, their peak frequency exceeded 50 kHz, or their spectral shape
 indicated high-frequency clicks. Ship passages were also removed.
 Remaining detections were reviewed by an expert analyst using
-DetEdit\autocite{solsonaberga2020}.
+DetEdit\autocite{solsonaberga2020}. Because no sperm whale clicks were
+detected at KGI, the KGI LTSAs were also scanned visually to confirm
+their absence.
 
 Killer whale (\emph{Orcinus orca}) echolocation clicks were manually
 detected by an expert analyst through visual scanning of hourly
@@ -1080,15 +1040,16 @@ recorded every 6 min) and the KGI duty cycle (10 min recorded every
 13.33 min). For each duty cycle, subsampling was repeated at 100 random
 phase offsets. The proportions of detection events, positive 5-min bins
 and presence days retained were calculated for each taxon and compared
-with the continuous recordings (Supplementary Note 10; Table
-\ref{tab:duty}; Figure \ref{fig-duty}). On average, both duty cycles
-retained at least 89.6\% of positive 5-min bins and presence days across
-taxa. The lowest retention was for sperm whales under the KGI duty
-cycle; all other taxa retained at least 96.5\% of presence days. These
-retention rates were higher than the proportion of time recorded under
-either duty cycle (83.3\% for EI and 75.0\% for KGI). Because the loss
-of detections was substantially smaller than the reduction in recording
-time, acoustic presence was not scaled by recording effort.
+with the continuous recordings (Supplementary Note 9; Supplementary
+Table \ref{tab:duty}; Supplementary Fig. \ref{fig-duty}). On average,
+both duty cycles retained at least 89.6\% of positive 5-min bins and
+presence days across taxa. The lowest retention was for sperm whales
+under the KGI duty cycle; all other taxa retained at least 96.5\% of
+presence days. These retention rates were higher than the proportion of
+time recorded under either duty cycle (83.3\% for EI and 75.0\% for
+KGI). Because the loss of detections was substantially smaller than the
+reduction in recording time, acoustic presence was not scaled by
+recording effort.
 
 \subsection{Environmental data}\label{sec-env}
 
@@ -1106,9 +1067,9 @@ depth. Mixed layer depth is defined in this product as the depth at
 which density exceeds its value at 10 m by the amount equivalent to a
 0.2 °C temperature decrease under local surface conditions. The
 biogeochemistry hindcast was used only for dissolved oxygen in the
-description and validation of the water column (Section~\ref{sec-water},
-Section~\ref{sec-valid}). Sea ice was taken from satellite observations
-(Section~\ref{sec-ice}).
+description and validation of the water column (\emph{Water-column
+structure} and \emph{Model comparison and validation}). Sea ice was
+taken from satellite observations (\emph{Sea ice}).
 
 Each variable was averaged daily over all ocean grid cells within ±20 km
 of each recorder (approximately 40 × 40 km). This box is larger than the
@@ -1128,14 +1089,13 @@ contained 32--45 physics cells (EI 32, KGI 36, CI 45) and 3--6
 biogeochemistry cells (EI 6, KGI 3, CI 3) at the surface, whereas a ±10
 km box would contain at most one cell of the 1/4° biogeochemistry
 product (one cell spans \textasciitilde28 km in latitude). The same box
-was used for sea ice (Section~\ref{sec-ice}) and for the description of
-the water column (Section~\ref{sec-water}).
+was used for sea ice (\emph{Sea ice}) and for the description of the
+water column (\emph{Water-column structure}).
 
 Similar to the companion baleen whale study (Schriber et al., in prep.),
 fronts and surface mesoscale stirring were described with
-backward-in-time finite-size Lyapunov exponents (FSLEs) and the
-orientations of the associated finite-size Lyapunov vectors
-(FSLVs)\autocite{dovidio2004}. These were obtained from the AVISO+ FSLE
+backward-in-time finite-size Lyapunov exponents
+(FSLEs)\autocite{dovidio2004}. These were obtained from the AVISO+ FSLE
 product, computed from DUACS delayed-time multi-satellite absolute
 geostrophic velocities (version DT2024; 1/25°, daily; accessed 17--18
 November 2026;
@@ -1144,25 +1104,14 @@ FSLE included grid cells with an FSLE of zero, where the
 particle-separation threshold was not reached within the integration
 time; these zeros are valid values, not missing data. Backward-in-time
 FSLEs in this product are negative, so more negative values indicate
-stronger stirring. FSLV orientation (AVISO+ variable theta\_max, the
-orientation of the eigenvector associated with the maximum eigenvalue of
-the Cauchy--Green strain tensor) describes the axis along which
-filaments and fronts are aligned, not a direction of flow. It was taken
-as degrees anticlockwise from east, so that 0° indicates an east--west
-alignment and ±90° a north--south alignment; the AVISO+ documentation
-does not state the reference direction, and this convention was
-consistent with the alignment of FSLE ridges in the gridded fields. FSLV
-orientation is axial, meaning that orientations 180° apart describe the
-same front, so it was averaged by doubling the angles, taking the
-circular mean, and halving the result, using only the cells with nonzero
-FSLE (on average 87--95\% of the box per day).
+stronger stirring.
 
 Water-column variables were averaged over three depth layers (see
-Section~\ref{sec-water}): surface (0--100 m), mid-water (100--500 m),
-and deep (500--1000 m). Each layer mean was weighted by thickness: each
-model level represents the depth interval between the midpoints to its
-neighbouring levels, and its weight is the overlap of that interval with
-the layer. Only grid cells with water at a level contributed, so
+\emph{Water-column structure}): surface (0--100 m), mid-water (100--500
+m), and deep (500--1000 m). Each layer mean was weighted by thickness:
+each model level represents the depth interval between the midpoints to
+its neighbouring levels, and its weight is the overlap of that interval
+with the layer. Only grid cells with water at a level contributed, so
 deep-layer means represent the parts of the box deep enough to reach
 them. Eddy kinetic energy (EKE) was calculated in each grid cell and at
 each model level as \(\frac{1}{2}(u'^2 + v'^2)\), where \(u'\) and
@@ -1183,8 +1132,8 @@ days) and 1 January 2011 to 31 December 2021 at CI (11 years, 4018
 days). The same period was used for every variable and depth layer at a
 site, and the records had no missing days. All days of the reference
 period, not only recording days, were used to calculate the monthly
-climatologies used to deseason predictors (Section~\ref{sec-stats}) and
-the mean velocity of each grid cell and model level used for EKE.
+climatologies used to deseason predictors (\emph{Statistical analyses})
+and the mean velocity of each grid cell and model level used for EKE.
 Climatologies and mean velocities were calculated separately for each
 site from its own box. No predictor had missing values on any recording
 day.
@@ -1214,7 +1163,7 @@ model levels. Agreement between the products was evaluated using mean
 difference (bias), root-mean-square error (RMSE), and Pearson
 correlation coefficient (\(r\)), calculated for both raw values and
 anomalies relative to each product's monthly means over the matched days
-(Figure~\ref{fig-hycom}).
+(Supplementary Fig. \ref{fig-hycom}).
 
 The Copernicus and HYCOM models were also evaluated against in-situ
 profiles from the World Ocean Database (WOD23 with quarterly
@@ -1224,7 +1173,7 @@ comprised 915 profiles from instrumented seals, Argo floats, ship-based
 conductivity--temperature--depth (CTD) casts, bottle casts, and
 expendable bathythermographs. Only observations and profiles that passed
 World Ocean Database quality control were retained, and 903 profiles had
-at least one such observation matched to both models (Figure
+at least one such observation matched to both models (Supplementary Fig.
 \ref{fig-insitu}a). For each profile, both models were sampled at the
 nearest grid cell containing water on the profile date, using the daily
 Copernicus mean and the HYCOM time step closest to the profile time.
@@ -1243,60 +1192,60 @@ water-column temperature predictors retained in the habitat models,
 whereas Copernicus mid-water salinity and dissolved oxygen agreed poorly
 with in-situ observations. Detailed comparisons with HYCOM, satellite
 observations, and in-situ profiles are provided in Supplementary Note
-11.
+10.
 
 \subsection{Water-column structure}\label{sec-water}
 
 To describe water-column conditions at each site, daily potential
 temperature and practical salinity from the physics reanalysis and
-dissolved oxygen from the biogeochemistry hindcast
-(Section~\ref{sec-env}) were averaged across the same ±20 km box used
-for the other environmental variables. Values were extracted at each
-model level from 0.5 to 1000 m. Because the shelf slope crosses each
-box, the area containing ocean water decreases with depth; consequently,
-means at deeper levels represent only the grid cells with water at those
-depths. Dissolved oxygen was unavailable below the deepest water
-represented in the coarser biogeochemistry grid: 773 m at KGI and 1046 m
-at CI.
+dissolved oxygen from the biogeochemistry hindcast (\emph{Environmental
+data}) were averaged across the same ±20 km box used for the other
+environmental variables. Values were extracted at each model level from
+0.5 to 1000 m. Because the shelf slope crosses each box, the area
+containing ocean water decreases with depth; consequently, means at
+deeper levels represent only the grid cells with water at those depths.
+Dissolved oxygen was unavailable below the deepest water represented in
+the coarser biogeochemistry grid: 773 m at KGI and 1046 m at CI.
 
 We divided the upper 1000 m into three layers, which were used both to
 describe water-column structure and to define habitat predictors
-(Section~\ref{sec-stats}): surface (0--100 m), mid-water (100--500 m),
-and deep (500--1000 m). Layer boundaries were selected using two
+(\emph{Statistical analyses}): surface (0--100 m), mid-water (100--500
+m), and deep (500--1000 m). Layer boundaries were selected using two
 independent lines of evidence from the reanalysis at all three sites
-(Supplementary Note 12; Figure~\ref{fig-layers}). First, depths were
-grouped according to the similarity of their daily temperature--salinity
-anomalies over each site's reference period using depth-constrained
-clustering (CONISS)\autocite{grimm1987}. Second, we identified
-characteristic water-mass features from the mixed-layer record and mean
-profiles over each site's reference period: the deepest winter mixed
-layer, the Winter Water temperature minimum, the main pycnocline, and
-the warm-water core of Circumpolar Deep Water. The 100 m surface-layer
-boundary lies below the deepest winter mixed layer and the Winter Water
-minimum (51--92 m), and coincides with coherence breaks at EI and KGI
-(102--118 m). At CI, the three-group clustering placed its upper break
-at 222 m (52 m in the four-group solution), so the surface-layer
-boundary there rests on the water-mass evidence. The mid-water layer
-contains the warm Circumpolar Deep Water core (temperature maximum at
-266--454 m); its 500 m lower boundary lies near coherence breaks below
-that core at EI and CI (462--502 m; 692 m at KGI). The deep layer
-extends to 1000 m, above the depths where less than half of the KGI and
-CI boxes contain water (below approximately 1060 m).
+(Supplementary Note 11; Supplementary Fig. \ref{fig-layers}). First,
+depths were grouped according to the similarity of their daily
+temperature--salinity anomalies over each site's reference period using
+depth-constrained clustering (CONISS)\autocite{grimm1987}. Second, we
+identified characteristic water-mass features from the mixed-layer
+record and mean profiles over each site's reference period: the deepest
+winter mixed layer, the Winter Water temperature minimum, the main
+pycnocline, and the warm-water core of Circumpolar Deep Water. The 100 m
+surface-layer boundary lies below the deepest winter mixed layer and the
+Winter Water minimum (51--92 m), and coincides with coherence breaks at
+EI and KGI (102--118 m). At CI, the three-group clustering placed its
+upper break at 222 m (52 m in the four-group solution), so the
+surface-layer boundary there rests on the water-mass evidence. The
+mid-water layer contains the warm Circumpolar Deep Water core
+(temperature maximum at 266--454 m); its 500 m lower boundary lies near
+coherence breaks below that core at EI and CI (462--502 m; 692 m at
+KGI). The deep layer extends to 1000 m, above the depths where less than
+half of the KGI and CI boxes contain water (below approximately 1060 m).
 
 Daily profiles were linearly interpolated onto a regular grid in
 square-root depth (300 levels, with no extrapolation) to create
-continuous depth--time sections from January 2014 to December 2016
-(Figure~\ref{fig-sections}). The environmental box used for each period
+continuous depth--time sections from January 2014 to December 2016 (Fig.
+\ref{fig-sections}). The environmental box used for each period
 corresponded to the site recording, or about to begin recording, at that
 time: EI for 2014, KGI for January 2015 -- January 2016, and CI for
 February -- December 2016. Daily AMSR2 sea-ice concentration for the
-corresponding box was plotted above each section (see
-Section~\ref{sec-ice} for methods).
+corresponding box was plotted above each section (see \emph{Sea ice} for
+methods).
 
 Temperature--salinity diagrams were generated for each site's recording
 period, with contours of potential density anomaly (\(\sigma_\theta\))
 calculated at zero pressure using the UNESCO EOS-80 equation of state
-(oce R package 1.8-3)\autocite{kelley2024} (Figure~\ref{fig-ts}).
+(oce R package 1.8-3)\autocite{kelley2024} (Supplementary Fig.
+\ref{fig-ts}).
 
 \begin{figure}[H]
 
@@ -1334,12 +1283,11 @@ whale). The grey area marks depths at KGI with no model oxygen (below
 Daily sea-ice concentration was obtained from the University of Bremen
 AMSR2 ASI product (version 5.4; 6.25 km polar stereographic
 grid)\autocite{spreen2008} for 2013--2021 and averaged over the same ±20
-km box used for the other environmental variables
-(Section~\ref{sec-env}). Open-water pixels were assigned a concentration
-of zero, so the daily box mean represents the fraction of the box
-covered by sea ice. Gaps of up to 5 days caused by missing satellite
-swaths were filled by linear interpolation for multi-year descriptive
-analyses only.
+km box used for the other environmental variables (\emph{Environmental
+data}). Open-water pixels were assigned a concentration of zero, so the
+daily box mean represents the fraction of the box covered by sea ice.
+Gaps of up to 5 days caused by missing satellite swaths were filled by
+linear interpolation for multi-year descriptive analyses only.
 
 For each day, we also calculated the signed distance from the recorder
 to the nearest 15\% sea-ice concentration boundary. Distance was
@@ -1352,46 +1300,47 @@ ice cells with fewer than two ice-covered neighbours were also treated
 as noise. At 6.25 km resolution, AMSR2 cannot resolve leads or other
 small openings within the pack. We therefore compared selected days with
 detections under heavy ice against MODIS Terra and Aqua true-colour
-imagery from NASA Worldview (Figure~\ref{fig-icemaps}).
+imagery from NASA Worldview (Supplementary Fig. \ref{fig-icemaps}).
 
 Acoustic occurrence was first described in relation to sea-ice
 conditions by calculating the percentage of time bins with detections in
 four sea-ice concentration classes (0--5\%, 5--15\%, 15--50\%, and
-\textgreater50\%; Figure \ref{fig-iceocc}). Daily detections were also
-examined in relation to signed distance from the ice edge (Figure
-\ref{fig-iceedge}). Sea ice was then treated differently in the two
-model types (Section~\ref{sec-stats}). Sea-ice models related acoustic
-presence to sea-ice concentration using all recording bins, describing
-how occurrence varied with seasonal ice advance and retreat. Habitat
-models were intended to evaluate associations with other environmental
-conditions only when a species could plausibly be present. For each
-species, we therefore excluded bins with sea-ice concentrations above
-the highest bin-mean concentration at which that species was detected at
-any site. This filtering removed no bins containing detections and no
-bins from EI; the species-specific cutoffs and numbers of bins excluded
-are reported in Table \ref{tab:icecut}. Sea-ice concentration was
-consequently not included as a candidate predictor in the habitat
-models.
+\textgreater50\%; Fig. \ref{fig-iceocc}). Daily detections were also
+examined in relation to signed distance from the ice edge (Supplementary
+Fig. \ref{fig-iceedge}). Sea ice was then treated differently in the two
+model types (\emph{Statistical analyses}). Sea-ice models related
+acoustic presence to sea-ice concentration using all recording bins,
+describing how occurrence varied with seasonal ice advance and retreat.
+Habitat models were intended to evaluate associations with other
+environmental conditions only when a species could plausibly be present.
+For each species, we therefore excluded bins with sea-ice concentrations
+above the highest bin-mean concentration at which that species was
+detected at any site. This filtering removed no bins containing
+detections and no bins from EI; the species-specific cutoffs and numbers
+of bins excluded are reported in Supplementary Table \ref{tab:icecut}.
+Sea-ice concentration was consequently not included as a candidate
+predictor in the habitat models.
 
 To place the recording years in a longer-term context, sea-ice phenology
 was described for each complete ice year (1 March through the end of
 February) of the AMSR2 record within each site's reference period:
-2013--2018 at EI and 2013--2020 at KGI and CI (Figure~\ref{fig-iceheat},
-Figure~\ref{fig-icetimeline}). Following Stammerjohn et
-al.\autocite{stammerjohn2008}, ice advance was defined as the first day
-of the ice year beginning a run of at least five consecutive days with a
-box-mean sea-ice concentration of at least 15\%. Retreat was defined as
-the last day of the final such run, and ice-season duration was
-calculated as the number of days between advance and retreat. We also
-calculated the number of ice days (days with at least 15\% ice), maximum
-and mean sea-ice concentration, and cumulative ice exposure, expressed
-as the sum of daily concentrations in full-ice-day equivalents.
-Differences among sites and years in these annual metrics were
-partitioned using a two-way analysis of variance (site + year) over the
-ice years common to all sites (2013--2018). Each recording day was also
-assigned to one of five phases of its ice year: before advance, the
-first 30 days after advance, the ice season, the last 30 days before
-retreat, or after retreat. These analyses were descriptive.
+2013--2018 at EI and 2013--2020 at KGI and CI (Supplementary Fig.
+\ref{fig-iceheat}, Supplementary Fig. \ref{fig-icetimeline}). Following
+Stammerjohn et al.\autocite{stammerjohn2008}, ice advance was defined as
+the first day of the ice year beginning a run of at least five
+consecutive days with a box-mean sea-ice concentration of at least 15\%.
+Retreat was defined as the last day of the final such run, and
+ice-season duration was calculated as the number of days between advance
+and retreat. We also calculated the number of ice days (days with at
+least 15\% ice), maximum and mean sea-ice concentration, and cumulative
+ice exposure, expressed as the sum of daily concentrations in
+full-ice-day equivalents. Differences among sites and years in these
+annual metrics were partitioned using a two-way analysis of variance
+(site + year) over the ice years common to all sites (2013--2018). Each
+recording day was also assigned to one of five phases of its ice year:
+before advance, the first 30 days after advance, the ice season, the
+last 30 days before retreat, or after retreat. These analyses were
+descriptive.
 
 \subsection{Visual and opportunistic occurrence
 records}\label{sec-visual}
@@ -1435,8 +1384,8 @@ and BW37, whose residual autocorrelation persisted for 6, 11, and 17
 days, respectively. The response variable was the mean daily presence
 minutes within each bin. Species--site combinations with fewer than 10
 bins containing detections were not modeled and are described only in
-Supplementary Note 3 (Table \ref{tab:rare}) (sperm whales at KGI, killer
-whales at EI and KGI, and BW37 at CI). Models with 10--20
+Supplementary Note 3 (Supplementary Table \ref{tab:rare}) (sperm whales
+at KGI, killer whales at EI and KGI, and BW37 at CI). Models with 10--20
 detection-containing bins were classified as low-sample models
 (long-finned pilot whales at EI, KGI, and CI, killer whales at CI,
 southern bottlenose whales at KGI, and BW37 at EI).
@@ -1444,32 +1393,33 @@ southern bottlenose whales at KGI, and BW37 at EI).
 We fitted two types of models. Sea-ice models related acoustic presence
 to sea-ice concentration using all bins to describe seasonal patterns of
 occurrence. Because residuals from these models were strongly
-autocorrelated, their results are reported in the supplement (Table
-\ref{tab:seaice}; Figure \ref{fig-icecurves}); occurrence across sea-ice
-concentration classes and in relation to the ice edge is described in
-the Results. Sea-ice models were fitted only for species detected in at
-least one bin with sea ice. Where all detections occurred in ice-free
-bins, this pattern is reported without a fitted curve because the
-decline in occurrence above the highest concentration associated with
-detections could not be estimated. Habitat models related presence to
-the remaining environmental predictors and were restricted to bins with
-sea-ice concentrations no greater than the highest concentration at
-which the species was detected (Section~\ref{sec-ice}). Because seasonal
-occurrence patterns were evaluated separately using the sea-ice models,
-habitat models were designed to assess associations with environmental
+autocorrelated, their results are reported in the supplement
+(Supplementary Table \ref{tab:seaice}; Supplementary Fig.
+\ref{fig-icecurves}); occurrence across sea-ice concentration classes
+and in relation to the ice edge is described in the Results. Sea-ice
+models were fitted only for species detected in at least one bin with
+sea ice. Where all detections occurred in ice-free bins, this pattern is
+reported without a fitted curve because the decline in occurrence above
+the highest concentration associated with detections could not be
+estimated. Habitat models related presence to the remaining
+environmental predictors and were restricted to bins with sea-ice
+concentrations no greater than the highest concentration at which the
+species was detected (\emph{Sea ice}). Because seasonal occurrence
+patterns were evaluated separately using the sea-ice models, habitat
+models were designed to assess associations with environmental
 conditions that were unusual for the time of year. All habitat
 predictors with a seasonal cycle were therefore expressed as anomalies
 from a monthly climatology of each site's 11--12-year reference period
-(Section~\ref{sec-env}): the mean of each calendar month over all days
-of the reference period was interpolated to daily values with a periodic
-cubic spline anchored at the middle of each month, and the result was
-subtracted from the daily values.
+(\emph{Environmental data}): the mean of each calendar month over all
+days of the reference period was interpolated to daily values with a
+periodic cubic spline anchored at the middle of each month, and the
+result was subtracted from the daily values.
 
-EKE, FSLE, and FSLV orientation have little seasonal variation (the
-seasonal cycle explained no more than 8\% of their daily variance at any
-site) and were therefore included as raw values. Candidate predictors
-were defined a priori for each species based on its foraging depths and
-the oceanographic processes expected to concentrate its prey. The same
+EKE and FSLE have little seasonal variation (the seasonal cycle
+explained no more than 8\% of their daily variance at any site) and were
+therefore included as raw values. Candidate predictors were defined a
+priori for each species based on its foraging depths and the
+oceanographic processes expected to concentrate its prey. The same
 candidate set was used at every site where a species was modeled (Tables
 \ref{tab:pred} and \ref{tab:species}). Backward-in-time FSLE represented
 surface fronts, identifying Lagrangian structures associated with
@@ -1477,8 +1427,6 @@ water-mass convergence and plankton accumulation\autocite{dovidio2004};
 such structures are tracked by top
 predators\autocite{tewkai2009,cotte2011,dellapenna2015} and are
 important foraging habitat in the Southern Ocean\autocite{bost2009}.
-FSLV orientation was included as a second surface-front predictor,
-similar to the companion baleen whale study (Schriber et al., in prep.).
 Mixed layer depth anomaly represented stratification, a commonly used
 predictor in dynamic cetacean habitat models\autocite{becker2016}. EKE
 represented eddy activity at the depths used by each species; eddies
@@ -1491,15 +1439,15 @@ predictor was motivated by the influence of warm Upper Circumpolar Deep
 Water intrusions on the Antarctic Peninsula shelf
 ecosystem\autocite{prezelin2000,couto2017}. Temperature was also the
 only water-mass variable reproduced well by the reanalysis in all three
-layers (Supplementary Note 11; layer-mean \(r\) = 0.74--0.89, compared
+layers (Supplementary Note 10; layer-mean \(r\) = 0.74--0.89, compared
 with mid-water salinity \(r\) = 0.19 and oxygen \(r\) ≤ 0.15). Surface
-fronts, front orientation, and stratification were candidate predictors
-for all species; temperature and EKE were included for the layers each
-species uses, based on tag studies (Table \ref{tab:species}).
+fronts and stratification were candidate predictors for all species;
+temperature and EKE were included for the layers each species uses,
+based on tag studies (Table \ref{tab:species}).
 
 \begin{table}[!h]
 \centering
-\caption{\label{tab:pred}Environmental predictors. Habitat-model candidates are listed first; sea-ice concentration was used only in the sea-ice models and to set the ice cutoff for the habitat models (Section \ref{sec-ice}). Layers: surface 0--100 m; mid-water 100--500 m; deep 500--1000 m. The layers used by each species are given in Table \ref{tab:species}.}
+\caption{\label{tab:pred}Environmental predictors. Habitat-model candidates are listed first; sea-ice concentration was used only in the sea-ice models and to set the ice cutoff for the habitat models (Methods, Sea ice). Layers: surface 0--100 m; mid-water 100--500 m; deep 500--1000 m. The layers used by each species are given in Table \ref{tab:species}.}
 \centering
 \fontsize{8}{10}\selectfont
 \begin{tabular}[t]{>{\raggedright\arraybackslash}p{3cm}>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{1.3cm}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}p{1.8cm}}
@@ -1508,7 +1456,6 @@ Predictor & Represents & Layer & Units & Form & Model & Source\\
 \midrule
 Potential temperature & Water mass & Mean of each layer used & °C & Anomaly & Habitat & Copernicus PHY\\
 FSLE (backward-in-time) & Surface fronts and stirring & Surface & day$^{-}$¹ & Raw & Habitat & AVISO+\\
-FSLV orientation (cyclic) & Orientation of surface fronts & Surface & ° & Raw & Habitat & AVISO+\\
 EKE, ½(u$^{\prime}$² + v$^{\prime}$²) per grid cell & Eddy activity at foraging depth & Mid-water and/or deep & cm² s$^{-}$² & Raw & Habitat & Copernicus PHY\\
 Mixed layer depth & Stratification & Surface & m & Anomaly & Habitat & Copernicus PHY\\
 \midrule
@@ -1519,18 +1466,18 @@ Sea-ice concentration & Seasonal ice cover & Surface & \% & Raw & Sea-ice models
 
 \begin{table}[!h]
 \centering
-\caption{\label{tab:species}Foraging depths, water-column layers and candidate predictors of each species. Surface fronts (FSLE, FSLV orientation) and stratification (mixed layer depth, MLD) were candidates for all species; temperature (anomaly) and EKE were included in the layers each species forages in. Surface temperature was included for pilot and killer whales, which spend much of their time near the surface. No dive data exist for southern bottlenose whales or for the species producing BW37, so their foraging depths were taken from closely related deep-diving beaked whales (northern bottlenose, Blainville's and Cuvier's beaked whales).}
+\caption{\label{tab:species}Foraging depths, water-column layers and candidate predictors of each species. Surface fronts (FSLE) and stratification (mixed layer depth, MLD) were candidates for all species; temperature (anomaly) and EKE were included in the layers each species forages in. Surface temperature was included for pilot and killer whales, which spend much of their time near the surface. No dive data exist for southern bottlenose whales or for the species producing BW37, so their foraging depths were taken from closely related deep-diving beaked whales (northern bottlenose, Blainville's and Cuvier's beaked whales).}
 \centering
 \fontsize{8}{10}\selectfont
 \begin{tabular}[t]{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{7.4cm}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{3.6cm}}
 \toprule
 Species & Foraging depths (tag studies) & Layers & Candidate predictors\\
 \midrule
-Sperm whale & Foraging dives: mean individual maximum 644--985 m (Atlantic, Gulf of Mexico, Ligurian Sea; 37 whales)\autocite{watwood2006}; South Georgia male: natural foraging dives mean 345 m, maximum 1343 m\autocite{towers2019} & Mid-water, deep & FSLE, FSLV, MLD; temperature and EKE (mid-water, deep)\\
-Long-finned pilot whale & Mostly in the top $\sim$16 m by day, deep dives after dusk to 360--648 m (Ligurian Sea)\autocite{baird2002}; 60\% of time above 7 m, maximum 828 m (Faroe Islands)\autocite{heidejorgensen2002}; foraging dives 121--615 m (northern Norway)\autocite{visser2017} & Surface, mid-water & FSLE, FSLV, MLD; temperature (surface, mid-water); EKE (mid-water)\\
-Killer whale & Antarctic Peninsula and Ross Sea: mean dive depth 36--43 m (types A, B1) and 115--122 m (types B2, C), types B2/C regularly 300--500 m, maxima 550--710 m\autocite{pitman2020}; sub-Antarctic: mostly 7.5--50 m, foraging bouts to $\sim$370 m\autocite{reisinger2015} & Surface, mid-water & FSLE, FSLV, MLD; temperature (surface, mid-water); EKE (mid-water)\\
-Southern bottlenose whale (BW29) & No tag data. Northern bottlenose whale: regular dives > 800 m, maximum 1453 m\autocite{hooker1999} & Deep & FSLE, FSLV, MLD; temperature and EKE (deep)\\
-BW37 beaked whale & No tag data for Gray's beaked whale. Blainville's beaked whale: foraging dives mean 835 m; Cuvier's beaked whale: mean 1070 m\autocite{tyack2006} & Deep & FSLE, FSLV, MLD; temperature and EKE (deep)\\
+Sperm whale & Foraging dives: mean individual maximum 644--985 m (Atlantic, Gulf of Mexico, Ligurian Sea; 37 whales)\autocite{watwood2006}; South Georgia male: natural foraging dives mean 345 m, maximum 1343 m\autocite{towers2019} & Mid-water, deep & FSLE, MLD; temperature and EKE (mid-water, deep)\\
+Long-finned pilot whale & Mostly in the top $\sim$16 m by day, deep dives after dusk to 360--648 m (Ligurian Sea)\autocite{baird2002}; 60\% of time above 7 m, maximum 828 m (Faroe Islands)\autocite{heidejorgensen2002}; foraging dives 121--615 m (northern Norway)\autocite{visser2017} & Surface, mid-water & FSLE, MLD; temperature (surface, mid-water); EKE (mid-water)\\
+Killer whale & Antarctic Peninsula and Ross Sea: mean dive depth 36--43 m (types A, B1) and 115--122 m (types B2, C), types B2/C regularly 300--500 m, maxima 550--710 m\autocite{pitman2020}; sub-Antarctic: mostly 7.5--50 m, foraging bouts to $\sim$370 m\autocite{reisinger2015} & Surface, mid-water & FSLE, MLD; temperature (surface, mid-water); EKE (mid-water)\\
+Southern bottlenose whale (BW29) & No tag data. Northern bottlenose whale: regular dives > 800 m, maximum 1453 m\autocite{hooker1999} & Deep & FSLE, MLD; temperature and EKE (deep)\\
+BW37 beaked whale & No tag data for Gray's beaked whale. Blainville's beaked whale: foraging dives mean 835 m; Cuvier's beaked whale: mean 1070 m\autocite{tyack2006} & Deep & FSLE, MLD; temperature and EKE (deep)\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1538,10 +1485,8 @@ BW37 beaked whale & No tag data for Gray's beaked whale. Blainville's beaked wha
 All models used a Tweedie distribution with a log link, with the power
 parameter estimated between 1.1 and 1.9. Smoothing parameters were
 estimated using restricted maximum likelihood (REML), with thin-plate
-regression splines and a basis dimension of 4. FSLV orientation was
-modeled using a cyclic cubic spline joined at ±90°, because orientations
-separated by 180° are equivalent\autocite{haller2015}. For each species
-and site, terms were removed by backward selection using additional
+regression splines and a basis dimension of 4. For each species and
+site, terms were removed by backward selection using additional
 shrinkage of smooth terms (\texttt{select\ =\ TRUE}) until all remaining
 terms were significant (\(p\) ≤ 0.05); terms with approximately one
 effective degree of freedom are effectively linear\autocite{marra2011}.
@@ -1549,7 +1494,7 @@ Final models were then checked for collinearity. If any term had a
 variance inflation factor (VIF) greater than 5\autocite{zuur2010}, the
 least significant term among those exceeding the threshold was to be
 removed and model selection repeated. No final model required this step;
-the highest VIF was 1.41.
+the highest VIF was 1.22.
 
 Because the models were intended to describe habitat associations rather
 than make predictions, the number of terms was not capped. A common
@@ -1558,31 +1503,28 @@ estimated term\autocite{peduzzi1996,harrell2015}, although subsequent
 simulations suggest that 5--9 observations per term may often be
 adequate\autocite{vittinghoff2007}. Considering either all bins or, for
 low-sample models, the bins containing detections (which carry most of
-the information), 6 final models had fewer than 10 observations per term
-(sperm whales at EI (4 terms, 8.5 bins per term), long-finned pilot
-whales at EI (3 terms, 6.3 bins with detections per term), long-finned
-pilot whales at KGI (2 terms, 9.0 bins with detections per term),
-long-finned pilot whales at CI (3 terms, 3.7 bins with detections per
-term), killer whales at CI (2 terms, 5.5 bins with detections per term),
-and BW37 at EI (2 terms, 8.5 bins with detections per term)). Of these,
-all except long-finned pilot whales at CI met the relaxed guideline of
-5--9 observations per term. With shrinkage, smooth terms in the final
-models had a median of 1.4 effective degrees of freedom (range
+the information), 4 final models had fewer than 10 observations per term
+(long-finned pilot whales at EI (3 terms, 6.3 bins with detections per
+term), long-finned pilot whales at KGI (2 terms, 9.0 bins with
+detections per term), long-finned pilot whales at CI (2 terms, 5.5 bins
+with detections per term), and killer whales at CI (2 terms, 5.5 bins
+with detections per term)). Of these, all of these met the relaxed
+guideline of 5--9 observations per term. With shrinkage, smooth terms in
+the final models had a median of 1.4 effective degrees of freedom (range
 0.8--2.7).
 
 Model fit was evaluated using residual diagnostics, basis-dimension
-checks, and concurvity (Table \ref{tab:diagnostics}). Residual
-autocorrelation was assessed using Ljung--Box tests over lags of 1--5
-bins; bins excluded by the sea-ice filter were treated as gaps in the
-time series. As a sensitivity analysis, each final model was refitted
-with an additional first-order autoregressive {[}AR(1){]} process in
-glmmTMB\autocite{brooks2017}, retaining the same smooth terms and
-representing FSLV orientation as \(\sin 2\theta\) and \(\cos 2\theta\).
-AR(1) was retained when it reduced AIC by more than 2. Each term was
-then tested using a likelihood-ratio test, in the model with AR(1) where
-it was retained and otherwise in the same glmmTMB model without AR(1),
-fitted by maximum likelihood (Supplementary Note 6). Analyses were
-conducted in R 4.5.1\autocite{rcoreteam2025}, using mgcv
+checks, and concurvity (Supplementary Table \ref{tab:diagnostics}).
+Residual autocorrelation was assessed using Ljung--Box tests over lags
+of 1--5 bins; bins excluded by the sea-ice filter were treated as gaps
+in the time series. As a sensitivity analysis, each final model was
+refitted with an additional first-order autoregressive {[}AR(1){]}
+process in glmmTMB\autocite{brooks2017}, retaining the same smooth
+terms. AR(1) was retained when it reduced AIC by more than 2. Each term
+was then tested using a likelihood-ratio test, in the model with AR(1)
+where it was retained and otherwise in the same glmmTMB model without
+AR(1), fitted by maximum likelihood (Supplementary Note 6). Analyses
+were conducted in R 4.5.1\autocite{rcoreteam2025}, using mgcv
 1.9.3\autocite{wood2017}, car 3.1.3\autocite{fox2019}, gratia
 0.11.1\autocite{simpson2024}, and glmmTMB 1.1.15.2\autocite{brooks2017}.
 
@@ -1604,11 +1546,11 @@ shifted run; runs with no significant terms were assigned 0\% deviance
 explained. The permutation \(p\)-value was the proportion of runs,
 including the observed model, whose selected model explained at least as
 much deviance as the observed model. Values were adjusted across the 11
-models using the Benjamini--Hochberg procedure (Table
-\ref{tab:permutation}; Figure \ref{fig-permutation}). Because shifted
-predictors were drawn from the same site and season and the selection
-procedure was repeated, this test is conservative. Its power is also low
-because each site was recorded in only one year.
+models using the Benjamini--Hochberg procedure (Supplementary Table
+\ref{tab:permutation}; Supplementary Fig. \ref{fig-permutation}).
+Because shifted predictors were drawn from the same site and season and
+the selection procedure was repeated, this test is conservative. Its
+power is also low because each site was recorded in only one year.
 
 \subsubsection{Site and year comparison}\label{sec-siteyear}
 
@@ -1645,29 +1587,27 @@ attributable to the recording years.
 \subsubsection{Surface fronts around the recorders}\label{sec-fronts}
 
 To describe the spatial and temporal structure of the surface fronts
-represented by FSLE and FSLV orientation, we examined daily FSLE fields
-in a ±40 km window around each recorder, in addition to the ±20 km box
-used in the models. A grid cell was classed as having strong FSLE on a
-given day when FSLE was at or below -0.21 day\textsuperscript{-1}, the
-90th percentile of \textbar FSLE\textbar{} pooled over the three windows
-in 2011--2019, the years common to all sites. For each site, we mapped
-the percentage of days with strong FSLE in each grid cell during the
-recording period and in the same calendar months of 2011--2019, and
-compared the two maps with a Pearson correlation across grid cells.
-Persistence was described by the number of consecutive days with strong
-FSLE at each grid cell in 2011--2019 and by the e-folding time of the
-autocorrelation of daily box-mean FSLE. Box-mean FSLV orientation was
-summarized with axial circular statistics (mean direction and standard
-deviation computed from doubled angles). For each modeled species--site
-combination with at least five detection days and five non-detection
-days in the model bins, daily box-mean FSLE was compared between
-detection and non-detection days in two ways: as a difference in means,
-and as a difference in the mean absolute distance from the median FSLE,
-which identifies presence at both strong and weak FSLE (a U-shaped
-relationship). p-values came from a null distribution in which the
-detection series was shifted circularly against the FSLE series by 20
-days or more, which preserves the autocorrelation of both series. These
-analyses were descriptive and were not corrected for multiple testing.
+represented by FSLE, we examined daily FSLE fields in a ±40 km window
+around each recorder, in addition to the ±20 km box used in the models.
+A grid cell was classed as having strong FSLE on a given day when FSLE
+was at or below -0.21 day\textsuperscript{-1}, the 90th percentile of
+\textbar FSLE\textbar{} pooled over the three windows in 2011--2019, the
+years common to all sites. For each site, we mapped the percentage of
+days with strong FSLE in each grid cell during the recording period and
+in the same calendar months of 2011--2019, and compared the two maps
+with a Pearson correlation across grid cells. Persistence was described
+by the number of consecutive days with strong FSLE at each grid cell in
+2011--2019 and by the e-folding time of the autocorrelation of daily
+box-mean FSLE. For each modeled species--site combination with at least
+five detection days and five non-detection days in the model bins, daily
+box-mean FSLE was compared between detection and non-detection days in
+two ways: as a difference in means, and as a difference in the mean
+absolute distance from the median FSLE, which identifies presence at
+both strong and weak FSLE (a U-shaped relationship). p-values came from
+a null distribution in which the detection series was shifted circularly
+against the FSLE series by 20 days or more, which preserves the
+autocorrelation of both series. These analyses were descriptive and were
+not corrected for multiple testing.
 
 \subsubsection{Statistics and reproducibility}\label{sec-repro}
 
@@ -1730,7 +1670,8 @@ available from the corresponding author on reasonable request.
 We thank Lauren M. Baggett, Clara Schoenbeck, Ally C. Rice, Anne
 Bartlett and Ana Širović for earlier analyses of these recordings, and
 Sean M. Wiggins, Ryan Griswold and Josh Jones for instrument
-development, preparation and fieldwork. We also thank the Prefectura
+development, preparation and fieldwork. We thank John A. Hildebrand for
+support of the acoustic recording program. We also thank the Prefectura
 Naval Argentina and the officers and crew of the vessel SB-15 Tango for
 their assistance with fieldwork. Funding was provided by the U.S.
 National Science Foundation (award 2427458), the International Whaling
@@ -1756,13 +1697,12 @@ The output is publicly available at https://hycom.org.
 \addcontentsline{toc}{section}{Author contributions}
 
 Conceptualization: NP, SB-P. Data curation: NP, JST, AS-B, MVRR, MLM,
-MAI. Formal analysis: NP, TS, JST, AS-B. Funding acquisition: NP, JAH,
-SB-P. Investigation: NP, JST, MVRR, MLM, MAI. Methodology: NP, TS.
-Project administration: NP, SB-P. Resources: NP, JAH, SB-P. Software:
-NP, TS, SS, AS-B. Supervision: NP, AS-B, SB-P. Validation: NP, SS.
-Visualization: NP, TS. Writing -- original draft: NP. Writing -- review
-and editing: all authors. All authors read and approved the final
-manuscript.
+MAI. Formal analysis: NP, TS, JST, AS-B. Funding acquisition: NP, SB-P.
+Investigation: NP, JST, MVRR, MLM, MAI. Methodology: NP, TS. Project
+administration: NP, SB-P. Resources: NP, SB-P. Software: NP, TS, SS,
+AS-B. Supervision: NP, AS-B, SB-P. Validation: NP, SS. Visualization:
+NP, TS. Writing -- original draft: NP. Writing -- review and editing:
+all authors. All authors read and approved the final manuscript.
 
 \section*{Competing interests}\label{competing-interests}
 \addcontentsline{toc}{section}{Competing interests}
@@ -1781,8 +1721,8 @@ The authors declare no financial or non-financial competing interests.
 
 \setcounter{figure}{0}
 \setcounter{table}{0}
-\renewcommand{\thefigure}{S\arabic{figure}}
-\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\figurename}{Supplementary Fig.}
+\renewcommand{\tablename}{Supplementary Table}
 
 \subsection*{Supplementary Note 1. Separating site from year in the
 environmental
@@ -1790,23 +1730,24 @@ conditions}\label{supplementary-note-1.-separating-site-from-year-in-the-environ
 \addcontentsline{toc}{subsection}{Supplementary Note 1. Separating site
 from year in the environmental conditions}
 
-Methods are described in Section~\ref{sec-siteyear}.
+Methods are described in Methods, \emph{Site and year comparison}.
 
 The sites differed in every variable except surface temperature (p
-\textless{} 0.001; Table \ref{tab:siteyeartest}; Figure
-\ref{fig-siteyeartest}). Over 5 March--17 July only, the conclusions
-were the same, except that surface temperature also differed among sites
-(p \textless0.001). Site explained 95.1\% and 87.4\% of the variance in
-deep and mid-water temperature, 83.8\% in FSLE and 65.0--69.0\% in EKE.
-CI was 1.2--1.4 °C colder than EI and KGI at mid-water and deep layers,
-had more sea ice, a shallower mixed layer, weaker FSLE and lower EKE, in
-almost every year. EI and KGI did not differ in mid-water temperature (p
-= 0.479), mixed layer depth (p = 0.370) or sea ice (p = 0.089), and only
-marginally in deep temperature (p = 0.051), but EI had higher EKE and
-stronger FSLE in every year. Surface temperature varied mainly among
-years (year 80.3\% of the variance, site 4.4\%), with all three sites
-warming and cooling together. The monthly means of 2014--2016 show the
-same patterns (Figure \ref{fig-siteyear}).
+\textless{} 0.001; Supplementary Table \ref{tab:siteyeartest};
+Supplementary Fig. \ref{fig-siteyeartest}). Over 5 March--17 July only,
+the conclusions were the same, except that surface temperature also
+differed among sites (p \textless0.001). Site explained 95.1\% and
+87.4\% of the variance in deep and mid-water temperature, 83.8\% in FSLE
+and 65.0--69.0\% in EKE. CI was 1.2--1.4 °C colder than EI and KGI at
+mid-water and deep layers, had more sea ice, a shallower mixed layer,
+weaker FSLE and lower EKE, in almost every year. EI and KGI did not
+differ in mid-water temperature (p = 0.479), mixed layer depth (p =
+0.370) or sea ice (p = 0.089), and only marginally in deep temperature
+(p = 0.051), but EI had higher EKE and stronger FSLE in every year.
+Surface temperature varied mainly among years (year 80.3\% of the
+variance, site 4.4\%), with all three sites warming and cooling
+together. The monthly means of 2014--2016 show the same patterns
+(Supplementary Fig. \ref{fig-siteyear}).
 
 \begin{table}[!h]
 \centering
@@ -1857,25 +1798,26 @@ across years. EKE is the per-cell definition used in the models.}
 
 \caption{\label{fig-siteyear}\textbf{Monthly environmental conditions at
 the three sites, 2014--2016.} Monthly means of raw values (not
-anomalies) of the environmental predictors (except FSLV orientation) and
-sea ice at EI (pink), KGI (purple) and CI (blue) in 2014 (solid line,
-circles), 2015 (dashed line, triangles) and 2016 (dotted line, squares),
-from the ±20 km box around each site. Points mark the months of each
-site's recording period (KGI, February 2015 -- January 2016). EKE is the
-per-cell definition used in the models.}
+anomalies) of the environmental predictors and sea ice at EI (rose), KGI
+(gold) and CI (navy) in 2014 (solid line, circles), 2015 (dashed line,
+triangles) and 2016 (dotted line, squares), from the ±20 km box around
+each site. Points mark the months of each site's recording period (KGI,
+February 2015 -- January 2016). EKE is the per-cell definition used in
+the models.}
 
 \end{figure}%
 
 \emph{Were the recording years typical?} The mean of each variable over
 each recording period was ranked against the same calendar window in
-every other year of that site's record (Table \ref{tab:recrank}). With
-7--12 years, the smallest possible two-sided rank p-value is 0.17--0.29,
-so a recording year can be the most extreme in the record without being
-statistically unusual; these comparisons are therefore descriptive. KGI
-2015--2016 and CI 2016 were typical in most variables; KGI had the most
-sea ice of its record and CI the deepest mixed layer. EI 2014 had the
-coldest deep layer and the second-coldest mid-water layer of the 11
-years, the shallowest mixed layer and the highest deep-layer EKE.
+every other year of that site's record (Supplementary Table
+\ref{tab:recrank}). With 7--12 years, the smallest possible two-sided
+rank p-value is 0.17--0.29, so a recording year can be the most extreme
+in the record without being statistically unusual; these comparisons are
+therefore descriptive. KGI 2015--2016 and CI 2016 were typical in most
+variables; KGI had the most sea ice of its record and CI the deepest
+mixed layer. EI 2014 had the coldest deep layer and the second-coldest
+mid-water layer of the 11 years, the shallowest mixed layer and the
+highest deep-layer EKE.
 
 \begin{table}[!h]
 \centering
@@ -1900,16 +1842,16 @@ EKE, deep (cm²/s²) & 11/11 (2.6) & 11/12 (1.5) & 6/11 (-0.5)\\
 
 The cold anomaly at EI began abruptly at the end of February 2014,
 lasted through the recording period, and had disappeared by the end of
-2014 (Figure~\ref{fig-ei2014}). It was weaker at KGI and CI in the same
-months, and periods of similar size occurred at EI in 2009 and 2010. The
-anomaly could not be confirmed with in-situ data: no World Ocean
-Database profiles were taken within 30 km of EI during the recording,
-and repeat CTD stations 66--80 km east of EI in March 2014 resembled
-those occupied in January 2015 and 2016 (Supplementary Note 11). HYCOM
-gave mid-water and deep temperatures of 1.18 and 1.35 °C at EI during
-the recording, compared with 0.57 and 0.43 °C in the Copernicus
-reanalysis; HYCOM therefore shows a weaker mid-water cooling and does
-not reproduce the deep anomaly. Because EI and KGI have similar
+2014 (Supplementary Fig. \ref{fig-ei2014}). It was weaker at KGI and CI
+in the same months, and periods of similar size occurred at EI in 2009
+and 2010. The anomaly could not be confirmed with in-situ data: no World
+Ocean Database profiles were taken within 30 km of EI during the
+recording, and repeat CTD stations 66--80 km east of EI in March 2014
+resembled those occupied in January 2015 and 2016 (Supplementary Note
+10). HYCOM gave mid-water and deep temperatures of 1.18 and 1.35 °C at
+EI during the recording, compared with 0.57 and 0.43 °C in the
+Copernicus reanalysis; HYCOM therefore shows a weaker mid-water cooling
+and does not reproduce the deep anomaly. Because EI and KGI have similar
 mid-water temperatures in an average year, the 0.89 °C difference
 between the EI and KGI recordings (5 March--17 July) came almost
 entirely from the 2014 anomaly at EI; the long-term site difference was
@@ -1954,13 +1896,13 @@ recording year to 31 December, or to the end of the last recording month
 if the recording continued into the next year; the recording period is
 shaded. Predictors are shown as used in the models: temperature and
 mixed layer depth as anomalies from each site's climatology (EI
-2009--2019, KGI 2010--2021, CI 2011--2021), and FSLE, FSLV orientation
-and EKE as raw values; horizontal grey lines mark zero for anomalies.
-Backward FSLE is negative; more negative values indicate stronger
-stirring. Y-axis ranges differ between sites. Bottom panel: days with
-detections of each species (Pm, sperm whale; Gm, long-finned pilot
-whale; Oo, killer whale; BW29, southern bottlenose whale; BW37 and BW58,
-unidentified beaked whale signal types).}
+2009--2019, KGI 2010--2021, CI 2011--2021), and FSLE and EKE as raw
+values; horizontal grey lines mark zero for anomalies. Backward FSLE is
+negative; more negative values indicate stronger stirring. Y-axis ranges
+differ between sites. Bottom panel: days with detections of each species
+(Pm, sperm whale; Gm, long-finned pilot whale; Oo, killer whale; BW29,
+southern bottlenose whale; BW37 and BW58, unidentified beaked whale
+signal types).}
 
 \end{figure}%
 
@@ -1973,7 +1915,7 @@ unidentified beaked whale signal types).}
 }
 
 \caption{\label{fig-envCI}\textbf{Presence and habitat predictors at
-Clarence Island (CI).} As Figure \ref{fig-envEI}, for CI.}
+Clarence Island (CI).} As Supplementary Fig. \ref{fig-envEI}, for CI.}
 
 \end{figure}%
 
@@ -1986,7 +1928,8 @@ Clarence Island (CI).} As Figure \ref{fig-envEI}, for CI.}
 }
 
 \caption{\label{fig-envKGI}\textbf{Presence and habitat predictors at
-King George Island (KGI).} As Figure \ref{fig-envEI}, for KGI.}
+King George Island (KGI).} As Supplementary Fig. \ref{fig-envEI}, for
+KGI.}
 
 \end{figure}%
 
@@ -1998,11 +1941,11 @@ combinations not modeled}
 Three species--site combinations had too few detections for habitat
 modeling (fewer than 10 bins with detections; Methods): killer whales at
 EI and KGI, with three detection days at each site, and BW37 at CI, with
-11 detection days (Table \ref{tab:rare}). At KGI, two of the three
-killer whale detection days had high mid-water and deep-layer eddy
-kinetic energy (EKE), and the median EKE on detection days was at the
-97th percentile of recording days in both layers; one detection day (5
-October 2015) had 96\% box-mean sea-ice cover. At CI, BW37 detections
+11 detection days (Supplementary Table \ref{tab:rare}). At KGI, two of
+the three killer whale detection days had high mid-water and deep-layer
+eddy kinetic energy (EKE), and the median EKE on detection days was at
+the 97th percentile of recording days in both layers; one detection day
+(5 October 2015) had 96\% box-mean sea-ice cover. At CI, BW37 detections
 occurred only on ice-free days (March--April and November), and the
 median deep-layer EKE on detection days was at the 76th percentile of
 recording days.
@@ -2050,16 +1993,16 @@ ice}\label{supplementary-note-4.-sea-ice}
 \addcontentsline{toc}{subsection}{Supplementary Note 4. Sea ice}
 
 The longer-term sea-ice records provide context for the conditions
-sampled during each deployment (Figure \ref{fig-iceheat}; Figure
-\ref{fig-icetimeline}). Across the three sites, the seasonal cycle was
-characterized by relatively ice-free conditions from approximately
-December to April and ice cover from approximately June to October.
-Differences among years were at least as large as differences among
-sites: across the 6 ice years common to all sites, site accounted for
-53.6\% and year for 40.4\% of the variance in cumulative ice exposure.
-Heavy-ice years were more synchronized between EI and KGI (Spearman
-\(r\) = 0.89) than between either of those sites and CI (\(r\) = 0.77
-for both pairs).
+sampled during each deployment (Supplementary Fig. \ref{fig-iceheat};
+Supplementary Fig. \ref{fig-icetimeline}). Across the three sites, the
+seasonal cycle was characterized by relatively ice-free conditions from
+approximately December to April and ice cover from approximately June to
+October. Differences among years were at least as large as differences
+among sites: across the 6 ice years common to all sites, site accounted
+for 53.6\% and year for 40.4\% of the variance in cumulative ice
+exposure. Heavy-ice years were more synchronized between EI and KGI
+(Spearman \(r\) = 0.89) than between either of those sites and CI (\(r\)
+= 0.77 for both pairs).
 
 The EI recording ended on 17 July 2014. No ice season occurred at EI in
 2014 under the 15\% definition (11 ice days, all after the recording
@@ -2070,44 +2013,43 @@ most ice days and the latest retreat within its 8-year record. At CI in
 intermittent ice between these dates; cumulative ice exposure was below
 the site median (14th percentile). At KGI, killer whales were the only
 species detected between ice advance and retreat. Long-finned pilot
-whales, southern bottlenose whales and BW37 were last detected before
-the ice season in late June; after retreat, BW37 was detected on 27.9\%
-of days and pilot whales on single days in November and January. At CI,
-sperm whales were detected on 52.9\% of days during the ice season;
-southern bottlenose whales were detected on only one day between ice
-advance and retreat (8 August 2016, when the box was ice-free), and BW37
-only before advance and after retreat. These comparisons are
-descriptive: each site's recording period represents a single year, and
-site and year are therefore confounded.
+whales, BW29 and BW37 were last detected before the ice season in late
+June; after retreat, BW37 was detected on 27.9\% of days and pilot
+whales on single days in November and January. At CI, sperm whales were
+detected on 52.9\% of days during the ice season; BW29 was detected on
+only one day between ice advance and retreat (8 August 2016, when the
+box was ice-free), and BW37 only before advance and after retreat. These
+comparisons are descriptive: each site's recording period represents a
+single year, and site and year are therefore confounded.
 
-Relative to the 15\% ice edge (Figure~\ref{fig-iceedge}), the recorder
-was located inside the ice edge on 81 recording days at KGI and 51 days
-at CI, and on no recording days at EI. At CI, sperm whales were detected
-on 47 of the 51 days when the recorder was inside the ice edge (92\% of
-days), compared with 54\% of days outside the edge. The recorder was as
-far as 77 km inside the edge on a sperm whale detection day (4 September
-2016), when box-mean ice concentration was 96\%. At CI, killer whales
-were detected inside the edge on 11 of their 14 detection days, with the
-recorder up to 46 km inside the edge. At KGI, killer whales were
-detected inside the edge on one day, when the recorder was 35 km inside
-the edge and box-mean ice concentration was 96\% (5 October 2015).
-Long-finned pilot whales were detected inside the edge on 2 days at CI,
-with the recorder up to 12 km inside the edge, but were never detected
-inside the edge at KGI. Southern bottlenose whales, BW37 and BW58 were
-not detected on days when the recorder was inside the ice edge. On 21
-August 2016, sperm whales were detected when AMSR2 indicated 81\%
-box-mean ice concentration. The corresponding MODIS image showed large
-floes separated by leads, features that are not resolved by the 6.25-km
-AMSR2 grid (Figure~\ref{fig-icemaps}).
+Relative to the 15\% ice edge (Supplementary Fig. \ref{fig-iceedge}),
+the recorder was located inside the ice edge on 81 recording days at KGI
+and 51 days at CI, and on no recording days at EI. At CI, sperm whales
+were detected on 47 of the 51 days when the recorder was inside the ice
+edge (92\% of days), compared with 54\% of days outside the edge. The
+recorder was as far as 77 km inside the edge on a sperm whale detection
+day (4 September 2016), when box-mean ice concentration was 96\%. At CI,
+killer whales were detected inside the edge on 11 of their 14 detection
+days, with the recorder up to 46 km inside the edge. At KGI, killer
+whales were detected inside the edge on one day, when the recorder was
+35 km inside the edge and box-mean ice concentration was 96\% (5 October
+2015). Long-finned pilot whales were detected inside the edge on 2 days
+at CI, with the recorder up to 12 km inside the edge, but were never
+detected inside the edge at KGI. BW29, BW37 and BW58 were not detected
+on days when the recorder was inside the ice edge. On 21 August 2016,
+sperm whales were detected when AMSR2 indicated 81\% box-mean ice
+concentration. The corresponding MODIS image showed large floes
+separated by leads, features that are not resolved by the 6.25-km AMSR2
+grid (Supplementary Fig. \ref{fig-icemaps}).
 
 \begin{table}[!h]
 \centering
-\caption{\label{tab:seaice}Sea-ice models (presence \textasciitilde{} s(sea-ice concentration)) for each species and site, using all bins. Robust to AR(1): whether the effect remained significant when residual autocorrelation was modeled with an AR(1) process (significant effects only). Shape: form of the fitted smooth; for effects that were not significant (n.s.) it is given as a weak tendency only. ‡ Low-sample model (10--20 bins with detections). Not fitted: the species was never detected in a bin with sea ice.}
+\caption{\label{tab:seaice}Sea-ice models (presence \textasciitilde{} s(sea-ice concentration)) for each species and site, using all bins. AR(1)-stable: whether the effect remained significant when residual autocorrelation was modeled with an AR(1) process (significant effects only). Shape: form of the fitted smooth; for effects that were not significant (n.s.) it is given as a weak tendency only. ‡ Low-sample model (10--20 bins with detections). Not fitted: the species was never detected in a bin with sea ice.}
 \centering
 \fontsize{8}{10}\selectfont
 \begin{tabular}[t]{llllllll}
 \toprule
-Species & Site & Bins (det.) & edf & p & Dev. (\%) & Shape & Robust to AR(1)\\
+Species & Site & Bins (det.) & edf & p & Dev. (\%) & Shape & AR(1)-stable\\
 \midrule
 Sperm whale & EI & 34 (23) & -- & -- & -- & not fitted & \\
 Sperm whale & KGI & 89 (0) & -- & -- & -- & not modeled & \\
@@ -2145,7 +2087,7 @@ the panel limits); rug: sea-ice concentration of each bin. Solid line:
 effect that remained significant when residual autocorrelation was
 modeled with an AR(1) process; dashed line: effect that did not. The
 pilot whale effect at CI was not significant and is not shown; no other
-species or site was modeled (Table \ref{tab:seaice}).}
+species or site was modeled (Supplementary Table \ref{tab:seaice}).}
 
 \end{figure}%
 
@@ -2249,27 +2191,79 @@ BW37 beaked whale & 0.1 & 0/34 & 31/89 & 24/76\\
 \end{tabular}
 \end{table}
 
-\subsection*{Supplementary Note 5. Additional habitat-model
-results}\label{supplementary-note-5.-additional-habitat-model-results}
+\subsection*{Supplementary Note 5. Additional habitat-model results and
+patterns across
+sites}\label{supplementary-note-5.-additional-habitat-model-results-and-patterns-across-sites}
 \addcontentsline{toc}{subsection}{Supplementary Note 5. Additional
-habitat-model results}
+habitat-model results and patterns across sites}
 
 \begin{figure}[H]
 
 \centering{
 
-\includegraphics[width=0.25\linewidth,height=\textheight,keepaspectratio]{figures/supplementary_stage3_habitat_response_curves_single_term.png}
+\includegraphics[width=0.45\linewidth,height=\textheight,keepaspectratio]{figures/supplementary_stage3_habitat_response_curves_single_term.png}
 
 }
 
-\caption{\label{fig-curvesall}\textbf{Habitat model with a single
-retained term.} Partial effect of deep-layer EKE in the southern
-bottlenose whale (BW29) model at Elephant Island (EI), the only habitat
-GAM with a single retained term. The dashed line indicates that the term
-was not robust in the AR(1) sensitivity analysis. Layout and symbols as
-in Figure~\ref{fig-curves}.}
+\caption{\label{fig-curvesall}\textbf{Habitat models with a single
+retained term.} Partial effects of deep-layer EKE in the BW29 model and
+of FSLE in the BW37 model at Elephant Island (EI), the two habitat GAMs
+with a single retained term. Dashed lines indicate terms that were not
+significant in the AR(1) sensitivity analysis. Layout and symbols as in
+Fig. \ref{fig-curves}.}
 
 \end{figure}%
+
+\begingroup\fontsize{8}{10}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1.9cm}l>{\raggedright\arraybackslash}p{1.3cm}l>{\raggedright\arraybackslash}p{3.6cm}lll>{\raggedright\arraybackslash}p{2.2cm}}
+\caption{\label{tab:habitat}Final habitat models (Tweedie GAMs) for each species and site. Predictors are anomalies from each site's climatology except FSLE and EKE. Term deviance explained is the decrease in deviance explained when the term is removed and the model refit, so terms need not sum to the model total. Shape describes the fitted smooth. ‡ Low-sample model (10--20 bins with detections). † Term not significant in the AR(1) sensitivity analysis: refit with an AR(1) process where it lowered AIC by more than 2, otherwise refit by maximum likelihood without AR(1) (Supplementary Note 6). Bins were 4 days long (killer whales, 2 days).}\\
+\toprule
+Species & Site & Bins (det.) & Dev. (\%) & Term & edf & p & Term dev. (\%) & Shape\\
+\midrule
+\endfirsthead
+\caption[]{Final habitat models (Tweedie GAMs) for each species and site. Predictors are anomalies from each site's climatology except FSLE and EKE. Term deviance explained is the decrease in deviance explained when the term is removed and the model refit, so terms need not sum to the model total. Shape describes the fitted smooth. ‡ Low-sample model (10--20 bins with detections). † Term not significant in the AR(1) sensitivity analysis: refit with an AR(1) process where it lowered AIC by more than 2, otherwise refit by maximum likelihood without AR(1) (Supplementary Note 6). Bins were 4 days long (killer whales, 2 days). \textit{(continued)}}\\
+\toprule
+Species & Site & Bins (det.) & Dev. (\%) & Term & edf & p & Term dev. (\%) & Shape\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+Sperm whale & EI & 34 (23) & 75.6 & FSLE & 2.23 & <0.001 & 48.7 & peaked\\
+ &  &  &  & Mixed layer depth anomaly & 1.17 & 0.007 & 8.3 & decreasing\\
+ &  &  &  & Temperature anomaly, deep layer† & 0.94 & <0.001 & 13.9 & decreasing\\
+ & KGI & 89 (0) & -- & not modeled (<10 bins with detections) &  &  &  & \\
+ & CI & 76 (65) & 48.9 & FSLE† & 0.94 & <0.001 & 13.0 & decreasing\\
+ &  &  &  & Temperature anomaly, deep layer & 2.63 & <0.001 & 38.0 & increasing\\
+ &  &  &  & EKE, mid-water layer† & 1.84 & <0.001 & 12.3 & U-shaped\\
+\midrule
+Long-finned pilot whale & EI & 34 (19)‡ & 83.7 & Mixed layer depth anomaly & 1.78 & 0.006 & 6.4 & U-shaped\\
+ &  &  &  & Temperature anomaly, surface layer & 2.74 & 0.004 & 20.2 & increasing\\
+ &  &  &  & Temperature anomaly, mid-water layer & 0.93 & <0.001 & 8.3 & increasing\\
+ & KGI & 66 (18)‡ & 55.7 & Mixed layer depth anomaly & 1.76 & <0.001 & 24.1 & peaked\\
+ &  &  &  & Temperature anomaly, surface layer & 0.97 & <0.001 & 55.7 & increasing\\
+ & CI & 62 (11)‡ & 53.4 & Mixed layer depth anomaly† & 1.58 & 0.006 & 20.4 & peaked\\
+ &  &  &  & Temperature anomaly, surface layer & 0.93 & <0.001 & 26.1 & decreasing\\
+\midrule
+Killer whale & EI & 68 (3) & -- & not modeled (<10 bins with detections) &  &  &  & \\
+ & KGI & 177 (3) & -- & not modeled (<10 bins with detections) &  &  &  & \\
+ & CI & 152 (11)‡ & 26.7 & Temperature anomaly, surface layer† & 1.65 & 0.006 & 24.8 & U-shaped\\
+ &  &  &  & EKE, mid-water layer† & 0.88 & 0.007 & 18.3 & decreasing\\
+\midrule
+Southern bottlenose whale & EI & 34 (26) & 29.9 & EKE, deep layer† & 1.69 & <0.001 & 29.9 & decreasing\\
+ & KGI & 57 (20)‡ & 21.3 & Mixed layer depth anomaly† & 1.36 & 0.024 & 11.8 & decreasing\\
+ &  &  &  & Temperature anomaly, deep layer† & 0.83 & 0.024 & 9.0 & increasing\\
+ & CI & 51 (24) & 42.7 & Mixed layer depth anomaly† & 0.89 & 0.005 & 7.2 & decreasing\\
+ &  &  &  & Temperature anomaly, deep layer† & 0.97 & <0.001 & 39.2 & decreasing\\
+\midrule
+BW37 beaked whale & EI & 34 (17)‡ & 36.3 & FSLE & 1.81 & <0.001 & 36.3 & U-shaped\\
+ & KGI & 58 (27) & 43.3 & Mixed layer depth anomaly† & 1.35 & 0.025 & 7.5 & U-shaped\\
+ &  &  &  & Temperature anomaly, deep layer & 1.83 & <0.001 & 37.3 & peaked\\
+ & CI & 52 (7) & -- & not modeled (<10 bins with detections) &  &  &  & \\*
+\end{longtable}
+\endgroup{}
 
 The BW29 models also retained deep-temperature and MLD terms at KGI and
 CI, although these terms did not remain significant in the AR(1)
@@ -2283,6 +2277,30 @@ stratification conditions associated with prey habitat but could also
 reflect temporal covariation or detection processes. The models do not
 distinguish among these explanations.
 
+Several predictor types recurred across the 11 habitat models
+(Supplementary Table \ref{tab:habitat}). Temperature anomalies in the
+foraging layers were retained in 9 models, and mixed layer depth anomaly
+was retained in 7. FSLE (3 models) and EKE (3 models) were retained less
+often.
+
+The predictors retained also differed among sites/years. All 3 KGI
+models included mixed layer depth anomaly. At CI, 4 of 4 models included
+a temperature anomaly. FSLE was retained in 2 of 4 EI models and 1 of 4
+CI models, but in none of the KGI models. Because each site was recorded
+in a different year, these differences may reflect either site or year.
+
+Recurring predictors did not have consistent fitted relationships.
+Presence was lower when the mixed layer was much deeper than usual for
+sperm whales at EI and BW29 at KGI and CI (decreasing relationships),
+and for pilot whales at KGI and CI (peaked relationships). In contrast,
+the fitted relationships were U-shaped for pilot whales at EI and BW37
+at KGI. Temperature relationships also varied among sites. For both
+sperm whales and BW29, the fitted relationships with deep-layer
+temperature had opposite directions at their two sites, and pilot whale
+presence increased with surface temperature anomaly at EI and KGI but
+decreased at CI. The proportion of terms that were AR(1)-stable was
+highest at EI (6 of 8 terms) and lowest at CI (2 of 9; KGI 3 of 6).
+
 \subsection*{Supplementary Note 6. Habitat model diagnostics,
 autocorrelation and permutation
 test}\label{supplementary-note-6.-habitat-model-diagnostics-autocorrelation-and-permutation-test}
@@ -2291,25 +2309,26 @@ diagnostics, autocorrelation and permutation test}
 
 AR(1) was supported (ΔAIC \textless{} −2) in 5 of 11 models: sperm
 whales at EI and CI, killer whales at CI, and southern bottlenose whales
-at EI and CI. Across all models, 15 of the 26 testable terms remained
+at EI and CI. Across all models, 11 of the 23 testable terms remained
 significant (0 terms could not be tested because a reduced model failed
 to converge). Terms that were not significant once AR(1) was included:
-FSLV orientation (sperm whales at EI), FSLE (sperm whales at CI), EKE,
-mid-water layer (sperm whales at CI), temperature anomaly, surface layer
-(killer whales at CI), EKE, deep layer (southern bottlenose whales at
-EI), mixed layer depth anomaly (southern bottlenose whales at CI), and
-temperature anomaly, deep layer (southern bottlenose whales at CI).
-Terms that were not significant when refit by maximum likelihood even
-without AR(1): EKE, mid-water layer (killer whales at CI), mixed layer
-depth anomaly (southern bottlenose whales at KGI), temperature anomaly,
-deep layer (southern bottlenose whales at KGI), and mixed layer depth
-anomaly (BW37 at KGI). In the models where AR(1) did not lower AIC by
-more than 2, terms were tested without AR(1); when AR(1) was
+temperature anomaly, deep layer (sperm whales at EI), FSLE (sperm whales
+at CI), EKE, mid-water layer (sperm whales at CI), temperature anomaly,
+surface layer (killer whales at CI), EKE, deep layer (southern
+bottlenose whales at EI), mixed layer depth anomaly (southern bottlenose
+whales at CI), and temperature anomaly, deep layer (southern bottlenose
+whales at CI). Terms that were not significant when refit by maximum
+likelihood even without AR(1): mixed layer depth anomaly (long-finned
+pilot whales at CI), EKE, mid-water layer (killer whales at CI), mixed
+layer depth anomaly (southern bottlenose whales at KGI), temperature
+anomaly, deep layer (southern bottlenose whales at KGI), and mixed layer
+depth anomaly (BW37 at KGI). In the models where AR(1) did not lower AIC
+by more than 2, terms were tested without AR(1); when AR(1) was
 nevertheless included in these models (long-finned pilot whales at EI,
-KGI, and CI and BW37 at EI and KGI), only 3 of their 12 terms remained
-significant, so the robustness of these terms depends on the AIC
-criterion. Effects that are not robust are interpreted cautiously in the
-Discussion.
+KGI, and CI and BW37 at EI and KGI), only 2 of their 10 terms remained
+significant, so the AR(1) stability of these terms depends on the AIC
+criterion. Effects that are not AR(1)-stable are interpreted cautiously
+in the Discussion.
 
 \begin{table}[!h]
 \centering
@@ -2320,16 +2339,16 @@ Discussion.
 \toprule
 Species & Site & Bin (d) & Tweedie p & Min k-index p & Max concurvity & Lag-1 ACF & Ljung–Box p & ΔAIC with AR(1)\\
 \midrule
-Sperm whale & EI & 4 & 1.48 & 0.068 & 0.54 & 0.45 & 0.005 & -28.4\\
+Sperm whale & EI & 4 & 1.52 & 0.120 & 0.49 & 0.43 & 0.009 & -30.8\\
 Sperm whale & CI & 4 & 1.57 & 0.052 & 0.46 & 0.17 & 0.260 & -21.7\\
 Long-finned pilot whale & EI & 4 & 1.33 & 0.150 & 0.42 & 0.10 & 0.430 & 5.9\\
 Long-finned pilot whale & KGI & 4 & 1.27 & 0.388 & 0.55 & 0.12 & 0.100 & 3.1\\
-Long-finned pilot whale & CI & 4 & 1.37 & 0.492 & 0.31 & 0.21 & 0.027 & 3.4\\
+Long-finned pilot whale & CI & 4 & 1.40 & 0.422 & 0.17 & 0.18 & 0.039 & 2.6\\
 Killer whale & CI & 2 & 1.37 & 0.445 & 0.31 & 0.15 & 0.180 & -18.7\\
 Southern bottlenose whale & EI & 4 & 1.63 & 0.455 & 0.00 & 0.26 & 0.620 & -4.2\\
 Southern bottlenose whale & KGI & 4 & 1.20 & 0.358 & 0.05 & 0.39 & 0.025 & --\\
 Southern bottlenose whale & CI & 4 & 1.47 & 0.035 & 0.46 & 0.50 & <0.001 & -2.3\\
-BW37 beaked whale & EI & 4 & 1.10 & 0.540 & 0.26 & 0.01 & 0.470 & 2.0\\
+BW37 beaked whale & EI & 4 & 1.13 & 0.560 & 0.00 & 0.08 & 0.740 & -1.6\\
 BW37 beaked whale & KGI & 4 & 1.17 & 0.552 & 0.06 & -0.10 & 0.550 & 2.4\\
 \bottomrule
 \end{tabular}
@@ -2344,17 +2363,17 @@ BW37 beaked whale & KGI & 4 & 1.17 & 0.552 & 0.06 & -0.10 & 0.550 & 2.4\\
 \toprule
 Species & Site & Selected terms & Dev. (\%) & Null median (\%) & Null 95th (\%) & p & p (BH)\\
 \midrule
-Pm & EI & FSLE + FSLV orientation + Mixed layer depth anomaly + Temperature anomaly, deep layer & 80.8 & 66.7 & 92.1 & 0.28 & 0.51\\
-Pm & CI & FSLE + Temperature anomaly, deep layer + EKE, mid-water layer & 48.9 & 34.2 & 54.2 & 0.13 & 0.51\\
-Gm & EI & Mixed layer depth anomaly + Temperature anomaly, surface layer + Temperature anomaly, mid-water layer & 83.7 & 74.2 & 86.4 & 0.18 & 0.51\\
-Gm & KGI & Mixed layer depth anomaly + Temperature anomaly, surface layer & 55.7 & 44.4 & 62.8 & 0.23 & 0.51\\
-Gm & CI & FSLV orientation + Mixed layer depth anomaly + Temperature anomaly, surface layer & 64.1 & 63.8 & 82.7 & 0.48 & 0.60\\
-Oo & CI & Temperature anomaly, surface layer + EKE, mid-water layer & 26.7 & 19.3 & 47.4 & 0.28 & 0.51\\
-BW29 & EI & EKE, deep layer & 29.9 & 43.2 & 66.5 & 0.79 & 0.79\\
-BW29 & KGI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 21.3 & 31.1 & 58.5 & 0.69 & 0.76\\
-BW29 & CI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 42.7 & 41.9 & 67.2 & 0.49 & 0.60\\
-BW37 & EI & FSLE + FSLV orientation & 47.8 & 39.3 & 61.0 & 0.32 & 0.51\\
-BW37 & KGI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 43.3 & 29.4 & 44.4 & 0.08 & 0.51\\
+Pm & EI & FSLE + Mixed layer depth anomaly + Temperature anomaly, deep layer & 75.6 & 63.0 & 91.0 & 0.37 & 0.59\\
+Pm & CI & FSLE + Temperature anomaly, deep layer + EKE, mid-water layer & 48.9 & 31.7 & 51.4 & 0.09 & 0.47\\
+Gm & EI & Mixed layer depth anomaly + Temperature anomaly, surface layer + Temperature anomaly, mid-water layer & 83.7 & 72.5 & 85.7 & 0.13 & 0.47\\
+Gm & KGI & Mixed layer depth anomaly + Temperature anomaly, surface layer & 55.7 & 43.1 & 61.9 & 0.21 & 0.47\\
+Gm & CI & Mixed layer depth anomaly + Temperature anomaly, surface layer & 53.4 & 61.1 & 78.5 & 0.72 & 0.73\\
+Oo & CI & Temperature anomaly, surface layer + EKE, mid-water layer & 26.7 & 18.1 & 44.1 & 0.21 & 0.47\\
+BW29 & EI & EKE, deep layer & 29.9 & 39.2 & 65.6 & 0.73 & 0.73\\
+BW29 & KGI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 21.3 & 28.6 & 53.6 & 0.64 & 0.73\\
+BW29 & CI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 42.7 & 36.6 & 65.6 & 0.38 & 0.59\\
+BW37 & EI & FSLE & 36.3 & 32.8 & 59.6 & 0.48 & 0.66\\
+BW37 & KGI & Mixed layer depth anomaly + Temperature anomaly, deep layer & 43.3 & 27.7 & 43.5 & 0.06 & 0.47\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -2375,81 +2394,37 @@ the same time of year ±60 days); model selection was repeated in each
 run. Runs in which no term was significant (0\% deviance explained) fall
 in the first bar. Black vertical line: observed model. Each panel gives
 the observed deviance explained and the unadjusted permutation
-\(p\)-value (Benjamini--Hochberg-adjusted values in Table
-\ref{tab:permutation}). Colours mark the site (EI pink, KGI purple, CI
-blue).}
+\(p\)-value (Benjamini--Hochberg-adjusted values in Supplementary Table
+\ref{tab:permutation}). Colours mark the site (EI rose, KGI gold, CI
+navy).}
 
 \end{figure}%
 
-\subsection*{Supplementary Note 7. Patterns across
-sites}\label{supplementary-note-7.-patterns-across-sites}
-\addcontentsline{toc}{subsection}{Supplementary Note 7. Patterns across
-sites}
-
-Several predictor types recurred across the 11 habitat models (Table
-\ref{tab:habitat}). Temperature anomalies in the foraging layers were
-retained in 9 models, and mixed layer depth anomaly was retained in 7.
-FSLE (3 models), EKE (3 models) and FSLV orientation (3 models) were
-retained less often.
-
-The predictors retained also differed among sites/years. All 3 KGI
-models included mixed layer depth anomaly. At CI, 4 of 4 models included
-a temperature anomaly. Surface-front predictors (FSLE or FSLV
-orientation) were retained in 2 of 4 EI models and 2 of 4 CI models, but
-in none of the KGI models. Because each site was recorded in a different
-year, these differences may reflect either site or year.
-
-Strong surface FSLE was more frequent around EI and KGI than around CI,
-and recurred in similar locations in the recording years and in
-2011--2019, whereas box-mean FSLV orientation was similar at all three
-sites (8--13° anticlockwise from east; Supplementary Note 9; Figure
-\ref{fig-fslefreq}). At EI, monthly box-mean FSLE was strongest in March
-2014, when sperm whales were not detected, and weakest in May, when they
-were detected on 97\% of days (Figure \ref{fig-fsleei}). Of the 14
-species--site combinations compared, mean FSLE differed between
-detection and non-detection days only for sperm whales at EI (p
-\textless{} 0.01); BW37 at EI was detected at both strong and weak FSLE
-(p = 0.01).
-
-Recurring predictors did not have consistent fitted relationships.
-Presence was lower when the mixed layer was much deeper than usual for
-sperm whales at EI, southern bottlenose whales at KGI and CI (decreasing
-relationships), and pilot whales at KGI (peaked relationship). In
-contrast, pilot whale presence increased with deeper-than-usual mixed
-layers at CI, and the fitted relationships were U-shaped for pilot
-whales at EI and BW37 at KGI. Temperature relationships also varied
-among sites. For both sperm whales and southern bottlenose whales, the
-fitted relationships with deep-layer temperature had opposite directions
-at their two sites, and pilot whale presence increased with surface
-temperature anomaly at EI and KGI but decreased at CI. The proportion of
-terms that were robust was highest at EI (8 of 10 terms) and lowest at
-CI (4 of 10; KGI 3 of 6).
-
-\subsection*{Supplementary Note 8. Visual and opportunistic occurrence
-records}\label{supplementary-note-8.-visual-and-opportunistic-occurrence-records}
-\addcontentsline{toc}{subsection}{Supplementary Note 8. Visual and
+\subsection*{Supplementary Note 7. Visual and opportunistic occurrence
+records}\label{supplementary-note-7.-visual-and-opportunistic-occurrence-records}
+\addcontentsline{toc}{subsection}{Supplementary Note 7. Visual and
 opportunistic occurrence records}
 
 After duplicates were removed, OBIS and GBIF held 330 records of the
 study species in the region (59.5--64°S, 50--62°W), dated from 1892 to
-2026 (Table \ref{tab:visual}; Figure \ref{fig-sightings}). Killer whales
-accounted for 292 records, southern bottlenose whales for 14, other or
-unidentified beaked whales for 13, long-finned pilot whales for 7 and
-sperm whales for 4. Most records (81\%) came from the citizen-science
-platforms Happywhale and iNaturalist and were concentrated along the
-Antarctic Peninsula and in Bransfield Strait; 98\% of dated records were
-from November to April and only 5 were from May to October. No sperm
-whale record was within 100 km of any recorder (nearest 110 km).
-Southern bottlenose whale records were within 100 km of all three
-recorders, and the other beaked whale records included Arnoux's, Gray's
-and strap-toothed beaked whales. An ecotype was given for 66 killer
-whale records: B2 (35), B1 (10), type B without a subtype (13), A (4)
-and D (4). All type B records were at least 104 km from the recorders.
-Type A was recorded 49 km from CI (16 November 2019), and groups
-reported by observers as Type D were seen 3 km from EI (11 December
-2019) and 80 km from CI (31 January 2019). Except for the Happywhale
-ecotype labels, ecotypes were taken from observers' remarks and were not
-verified.
+2026 (Supplementary Table \ref{tab:visual}; Supplementary Fig.
+\ref{fig-sightings}). Killer whales accounted for 292 records, southern
+bottlenose whales for 14, other or unidentified beaked whales for 13,
+long-finned pilot whales for 7 and sperm whales for 4. Most records
+(81\%) came from the citizen-science platforms Happywhale and
+iNaturalist and were concentrated along the Antarctic Peninsula and in
+Bransfield Strait; 98\% of dated records were from November to April and
+only 5 were from May to October. No sperm whale record was within 100 km
+of any recorder (nearest 110 km). Southern bottlenose whale records were
+within 100 km of all three recorders, and the other beaked whale records
+included Arnoux's, Gray's and strap-toothed beaked whales. An ecotype
+was given for 66 killer whale records: B2 (35), B1 (10), type B without
+a subtype (13), A (4) and D (4). All type B records were at least 104 km
+from the recorders. Type A was recorded 49 km from CI (16 November
+2019), and groups reported by observers as Type D were seen 3 km from EI
+(11 December 2019) and 80 km from CI (31 January 2019). Except for the
+Happywhale ecotype labels, ecotypes were taken from observers' remarks
+and were not verified.
 
 The OBIS/GBIF compilation provides regional context but cannot resolve
 the rare acoustic detections. Most records came from citizen-science
@@ -2501,12 +2476,13 @@ the map area. Depth (m) from GMRT.}
 
 \end{figure}%
 
-\subsection*{Supplementary Note 9. Surface fronts around the
-recorders}\label{supplementary-note-9.-surface-fronts-around-the-recorders}
-\addcontentsline{toc}{subsection}{Supplementary Note 9. Surface fronts
+\subsection*{Supplementary Note 8. Surface fronts around the
+recorders}\label{supplementary-note-8.-surface-fronts-around-the-recorders}
+\addcontentsline{toc}{subsection}{Supplementary Note 8. Surface fronts
 around the recorders}
 
-Methods are described in Section~\ref{sec-fronts}.
+Methods are described in Methods, \emph{Surface fronts around the
+recorders}.
 
 On an average day in the recording months of 2011--2019, strong FSLE
 covered 12\% of the grid cells in the ±20 km box at EI, 10\% at KGI and
@@ -2516,15 +2492,14 @@ percentile 4--7 days), and box-mean FSLE decorrelated (e-folding time)
 over 9--12 days. Strong features nonetheless recurred in the same
 places: the maps of the recording period and of the same months in
 2011--2019 were spatially correlated (r = 0.73 at EI, 0.38 at KGI and
-0.78 at CI; Figure \ref{fig-fslefreq}), with strong FSLE most frequent
-along the northern edge of the EI and CI windows and in zonal bands at
-KGI. Box-mean FSLV orientation during the recordings averaged 8° at EI,
-12° at KGI and 13° at CI (axial standard deviation 13--20°).
+0.78 at CI; Supplementary Fig. \ref{fig-fslefreq}), with strong FSLE
+most frequent along the northern edge of the EI and CI windows and in
+zonal bands at KGI.
 
 At EI, the months behind the FSLE associations differed markedly
-(Figure~\ref{fig-fsleei}). In March 2014, box-mean FSLE averaged -0.152
-day\textsuperscript{-1}, the strongest month of the recording, and sperm
-whales were not detected; in May it averaged -0.088
+(Supplementary Fig. \ref{fig-fsleei}). In March 2014, box-mean FSLE
+averaged -0.152 day\textsuperscript{-1}, the strongest month of the
+recording, and sperm whales were not detected; in May it averaged -0.088
 day\textsuperscript{-1}, the weakest month, and sperm whales were
 detected on 97\% of days. Of the 14 species--site combinations compared,
 mean FSLE was weaker on sperm whale detection days at EI (by 0.032
@@ -2536,24 +2511,22 @@ whose models did not retain FSLE, mean FSLE did not differ between
 detection and non-detection days (p ≥ 0.16).
 
 For sperm whales, the FSLE relationships at EI and CI differed in shape,
-and the CI term was not robust to the AR(1) sensitivity analysis. At EI
-the term was robust, but the association rested largely on one seasonal
-contrast: box-mean FSLE was strongest in March 2014 (-0.152
+and the CI term was not significant in the AR(1) sensitivity analysis.
+At EI the term was AR(1)-stable, but the association rested largely on
+one seasonal contrast: box-mean FSLE was strongest in March 2014 (-0.152
 day\textsuperscript{-1}), when sperm whales were not detected, and
 weakest in May (-0.088 day\textsuperscript{-1}), when they were detected
 on 97\% of days. Because box-mean FSLE decorrelated over 9--12 days, the
 EI recording contains only a few independent FSLE states, and this
 association may represent a seasonal episode rather than a repeated
 response to frontal strength. BW37 presence at EI was associated with
-both FSLE and FSLV orientation, and both terms were robust. BW37
-presence was highest at both the strongest and the weakest FSLE, during
-short periods in early March and mid-May 2014, and the species producing
-BW37 is unknown. The results do not explain why small departures from
-the common filament alignment were associated with presence in
-particular models; the patterns could reflect interactions between
-surface circulation and deep-water prey, or temporal structure shared by
-the environmental and acoustic records. Without concurrent observations
-of prey and subsurface circulation, these remain hypotheses.
+FSLE, and the term was AR(1)-stable. BW37 presence was highest at both
+the strongest and the weakest FSLE, during short periods in early March
+and mid-May 2014, and the species producing BW37 is unknown. These
+patterns could reflect interactions between surface circulation and
+deep-water prey, or temporal structure shared by the environmental and
+acoustic records. Without concurrent observations of prey and subsurface
+circulation, these remain hypotheses.
 
 \begin{figure}[H]
 
@@ -2596,9 +2569,9 @@ BW37 (green) detections; March and May are shaded.}
 
 \end{figure}%
 
-\subsection*{Supplementary Note 10. Duty
-cycling}\label{supplementary-note-10.-duty-cycling}
-\addcontentsline{toc}{subsection}{Supplementary Note 10. Duty cycling}
+\subsection*{Supplementary Note 9. Duty
+cycling}\label{supplementary-note-9.-duty-cycling}
+\addcontentsline{toc}{subsection}{Supplementary Note 9. Duty cycling}
 
 \begin{table}[!h]
 \centering
@@ -2647,30 +2620,31 @@ southern bottlenose whale; BW37, unidentified beaked whale signal type.}
 
 \end{figure}%
 
-\subsection*{Supplementary Note 11. Ocean model comparison and
-validation}\label{supplementary-note-11.-ocean-model-comparison-and-validation}
-\addcontentsline{toc}{subsection}{Supplementary Note 11. Ocean model
+\subsection*{Supplementary Note 10. Ocean model comparison and
+validation}\label{supplementary-note-10.-ocean-model-comparison-and-validation}
+\addcontentsline{toc}{subsection}{Supplementary Note 10. Ocean model
 comparison and validation}
 
 The Copernicus reanalysis agreed with satellite and in-situ observations
 at least as well as HYCOM and was therefore used to provide the
 habitat-model predictors. Against MODIS sea-surface temperature,
 Copernicus had smaller biases than HYCOM at all three sites (-0.01 to
-0.18 °C versus 0.24 to 0.44 °C; time series in Figure \ref{fig-hycom}a);
-HYCOM was warmer than MODIS at every site, whereas the Copernicus bias
-was close to zero at EI. Below about 300 m, the two models differed
-mainly by a near-constant offset, with HYCOM up to approximately 1 °C
-warmer than Copernicus at EI (Figure \ref{fig-hycom}b).
+0.18 °C versus 0.24 to 0.44 °C; time series in Supplementary Fig.
+\ref{fig-hycom}a); HYCOM was warmer than MODIS at every site, whereas
+the Copernicus bias was close to zero at EI. Below about 300 m, the two
+models differed mainly by a near-constant offset, with HYCOM up to
+approximately 1 °C warmer than Copernicus at EI (Supplementary Fig.
+\ref{fig-hycom}b).
 
 Comparison with in-situ profiles showed that Copernicus reproduced
 layer-mean temperature well across the surface, mid-water and deep
 layers (\(r\) = 0.89, 0.74 and 0.86, respectively). Copernicus had
 smaller temperature biases than HYCOM in the mid-water (0.20 versus 0.38
 °C) and deep layers (0.02 versus 0.19 °C), with similar performance at
-the surface (Figure \ref{fig-insitu}b). However, Copernicus mid-water
-salinity was poorly correlated with observations (\(r\) = 0.19; HYCOM
-\(r\) = 0.52), and Copernicus oxygen was negatively correlated with
-observations in both the mid-water and deep layers.
+the surface (Supplementary Fig. \ref{fig-insitu}b). However, Copernicus
+mid-water salinity was poorly correlated with observations (\(r\) =
+0.19; HYCOM \(r\) = 0.52), and Copernicus oxygen was negatively
+correlated with observations in both the mid-water and deep layers.
 
 Copernicus also provides mixed layer depth and a matching
 biogeochemistry hindcast within one consistent multi-year reanalysis. By
@@ -2681,7 +2655,7 @@ different atmospheric forcing (NCEP CFSR/CFSv2 for the reanalysis,
 NAVGEM for the analyses) and, after February 2020, a different output
 grid, which could introduce artificial discontinuities into the
 anomalies. Temperature was retained as the only water-mass variable in
-the habitat models (Section~\ref{sec-stats}).
+the habitat models (Methods, \emph{Statistical analyses}).
 
 \begin{figure}[H]
 
@@ -2726,9 +2700,9 @@ Depth is on a square-root scale; dashed lines mark the layer boundaries
 
 \end{figure}%
 
-\subsection*{Supplementary Note 12. Depth layers and water
-masses}\label{supplementary-note-12.-depth-layers-and-water-masses}
-\addcontentsline{toc}{subsection}{Supplementary Note 12. Depth layers
+\subsection*{Supplementary Note 11. Depth layers and water
+masses}\label{supplementary-note-11.-depth-layers-and-water-masses}
+\addcontentsline{toc}{subsection}{Supplementary Note 11. Depth layers
 and water masses}
 
 \begin{figure}[H]

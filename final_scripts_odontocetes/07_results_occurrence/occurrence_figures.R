@@ -67,7 +67,6 @@ ENV_VARS <- c(
   temperature_deep_anom    = "Temp. anom.,\n500–1000 m (°C)",
   mixed_layer_anom         = "MLD anom.\n(m)",
   FSLE                     = "FSLE\n(day⁻¹)",
-  fsle_orient              = "FSLV orient.\n(°)",
   EKE_mid                  = "EKE, 100–\n500 m (cm² s⁻²)",
   EKE_deep                 = "EKE, 500–\n1000 m (cm² s⁻²)"
 )

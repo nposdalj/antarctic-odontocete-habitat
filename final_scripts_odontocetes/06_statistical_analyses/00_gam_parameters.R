@@ -249,7 +249,9 @@ SHAPE_SLOPE_NEGLIG  <- 0.05  # |slope| below this share of max |slope| is ignore
 # Pilot whales use the mid-water layer (was deep; decision 2026-11-25).
 # Used by 03_stage3_harmonized_models.R and 07_permutation_hypotheses.R (C).
 # -----------------------------------------------------------------------------
-COMMON_SET <- c("FSLE", "fsle_orient", "mixed_layer_anom")
+# FSLV orientation (fsle_orient) removed from the candidates 2026-12-10: weakly
+# supported, axial convention inferred, matches the baleen whale companion study.
+COMMON_SET <- c("FSLE", "mixed_layer_anom")
 HYPOTHESIS_SETS <- list(
   Pm   = c(COMMON_SET, "temperature_mid_anom", "temperature_deep_anom", "EKE_mid", "EKE_deep"),
   Gm   = c(COMMON_SET, "temperature_surface_anom", "temperature_mid_anom", "EKE_mid"),

@@ -78,7 +78,7 @@ map_layers <- list(
             inherit.aes = FALSE, fill = NA, colour = "black", linewidth = 0.4,
             linetype = "dashed"),
   annotate("point", x = ei_site$lon, y = ei_site$lat, shape = 21, fill = "white",
-           colour = "#D81B60", size = 2.2, stroke = 1.1),
+           colour = SITE_COLORS[["EI"]], size = 2.2, stroke = 1.1),
   facet_wrap(~month, nrow = 1),
   scale_x_continuous(labels = deg_lon, breaks = seq(-56.5, -55, 0.5), expand = c(0, 0)),
   scale_y_continuous(labels = deg_lat, expand = c(0, 0)),

@@ -31,7 +31,11 @@ ENV_DIR   <- file.path(BASE_DIR, "Environmental Data") # existing environmental 
 
 # Large downloaded environmental files (Copernicus, AVISO, HYCOM, MODIS).
 # Point this at an external drive if needed; scripts create subfolders.
-DOWNLOAD_DIR <- file.path(OUT_DIR, "downloads")
+DOWNLOAD_DIR <- if (dir.exists("E:/Antarctica/downloads")) {
+  "E:/Antarctica/downloads"   # external drive (large files moved off C: 2026-12-10)
+} else {
+  file.path(OUT_DIR, "downloads")
+}
 
 out_path <- function(section, file) {
   d <- file.path(OUT_DIR, section)
@@ -98,7 +102,7 @@ SITES$box_lon_min <- main_box$lon_min
 SITES$box_lon_max <- main_box$lon_max
 rm(main_box)
 SITE_ORDER  <- c("EI", "KGI", "CI")
-SITE_COLORS <- c(EI = "#D81B60", KGI = "#7B1FA2", CI = "#1E88E5")
+SITE_COLORS <- c(EI = "#BB5566", KGI = "#DDAA33", CI = "#004488")  # Paul Tol high-contrast (colour-blind safe)
 
 # Years of environmental data around each deployment used for the monthly
 # climatology (deseasoning): deployment start year - 5 to deployment end year + 5,

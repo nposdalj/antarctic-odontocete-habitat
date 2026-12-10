@@ -160,9 +160,9 @@ ice_sig <- ice_sig |>
   left_join(mutate(robust, species = factor(species, levels = MODELED_SPECIES),
                    site = factor(site, levels = SITE_ORDER)),
             by = c("species", "site", "variable")) |>
-  mutate(robust = factor(if_else(coalesce(robust, TRUE), "Robust to autocorrelation (AR1)",
-                                 "Not robust (AR1)"),
-                         levels = c("Robust to autocorrelation (AR1)", "Not robust (AR1)")))
+  mutate(robust = factor(if_else(coalesce(robust, TRUE), "AR(1)-stable",
+                                 "Not AR(1)-stable"),
+                         levels = c("AR(1)-stable", "Not AR(1)-stable")))
 ice_rug <- model_rugs(ice_models) |>
   semi_join(distinct(ice_sig, species, site, variable), by = c("species", "site", "variable")) |>
   mutate(species = factor(species, levels = MODELED_SPECIES),
@@ -214,8 +214,8 @@ ice_plot <- ggplot(ice_plot_data, aes(x_plot, .estimate, colour = site, fill = s
   geom_hline(yintercept = 0, colour = "grey60", linewidth = 0.3) +
   geom_ribbon(aes(ymin = .lower_ci, ymax = .upper_ci), alpha = 0.15, colour = NA) +
   geom_line(aes(linetype = robust), linewidth = 0.8) +
-  scale_linetype_manual(values = c("Robust to autocorrelation (AR1)" = "solid",
-                                   "Not robust (AR1)" = "22"), name = NULL, drop = FALSE) +
+  scale_linetype_manual(values = c("AR(1)-stable" = "solid",
+                                   "Not AR(1)-stable" = "22"), name = NULL, drop = FALSE) +
   geom_rug(data = ice_rug, aes(x = x_plot, colour = site), inherit.aes = FALSE,
            sides = "b", alpha = 0.6, length = unit(0.04, "npc")) +
   facet_grid(species ~ variable, scales = "free", switch = "x",
@@ -389,7 +389,7 @@ save_grid <- function(cols, rows, file_stem) {
   # The note needs ~3 in; narrower grids rely on the figure legend
   if (w_main >= 3.5) {
     fig <- fig +
-      plot_annotation(caption = "Solid: robust; dashed: not robust in the AR(1) sensitivity analysis",
+      plot_annotation(caption = "Solid: AR(1)-stable; dashed: not significant in the AR(1) sensitivity analysis",
                       theme = theme(plot.caption = element_text(size = GRID_FONT, hjust = 0.5,
                                                                 margin = margin(2, 0, 0, 0))))
   }

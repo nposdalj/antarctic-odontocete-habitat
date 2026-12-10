@@ -156,13 +156,13 @@ fronts <- st_as_sf(orsifronts) |>
 # northern slope.
 pathway_styles <- tribble(
   ~feature,             ~legend,                                  ~color,    ~linetype,
-  "mCDW intrusion",     "mCDW intrusion (Damini et al. 2025)",    "#C62828", "dashed",
-  "Bransfield Current", "BC / TBW (Damini et al. 2025)",          "#6A1B9A", "solid",
-  "BC recirculation",   "BC recirculation (Damini et al. 2025)",  "#6A1B9A", "22",
-  "TWW / ACoC",         "ACoC / TWW (Damini et al. 2025)",        "#E65100", "solid",
-  "ASF",                "ASF and eddy (Damini et al. 2025)",      "#5D4037", "solid",
-  "ASF eddy",           "ASF and eddy (Damini et al. 2025)",      "#5D4037", "solid",
-  "Peninsula Front",    "Peninsula Front (Damini et al. 2025)",   "#00796B", "42"
+  "mCDW intrusion",     "mCDW intrusion (Damini et al. 2025)",    "#CC3311", "dashed",
+  "Bransfield Current", "BC / TBW (Damini et al. 2025)",          "#AA4499", "solid",
+  "BC recirculation",   "BC recirculation (Damini et al. 2025)",  "#AA4499", "22",
+  "TWW / ACoC",         "ACoC / TWW (Damini et al. 2025)",        "#56B4E9", "solid",
+  "ASF",                "ASF and eddy (Damini et al. 2025)",      "#000000", "solid",
+  "ASF eddy",           "ASF and eddy (Damini et al. 2025)",      "#000000", "solid",
+  "Peninsula Front",    "Peninsula Front (Damini et al. 2025)",   "#5D4037", "42"
 )
 legend_levels <- unique(pathway_styles$legend)
 legend_colors <- setNames(pathway_styles$color, pathway_styles$legend)[

@@ -1,8 +1,7 @@
 species,site,stage,term,variable,theme,edf,ref_df,F,p_value,dev_expl_term,shape,direction
-Pm,EI,stage3,s(FSLE),FSLE,surface_fronts,1.9438407567679532,3,19.165825621235477,0,0.539113129670346,peaked,mixed
-Pm,EI,stage3,s(fsle_orient),fsle_orient,front_orientation,1.2436684388196975,2,3.3364997413070134,0.013576257326515018,0.05165519096564164,"cyclic, unimodal (peak 30°, trough -59°)",cyclic
-Pm,EI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,0.9029710803053403,3,3.021541147864253,0.0034443123616931803,0.08866652349656401,decreasing,negative
-Pm,EI,stage3,s(temperature_deep_anom),temperature_deep_anom,water_mass_deep,0.9517441889270148,3,6.581231669226061,9.352617400804064e-5,0.15990345501131908,decreasing,negative
+Pm,EI,stage3,s(FSLE),FSLE,surface_fronts,2.226735820711184,3,17.777628353247742,0,0.48745854049283316,peaked,mixed
+Pm,EI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,1.1683809712599273,3,2.6263862314516224,0.0073332032198825114,0.08343445518596981,decreasing,negative
+Pm,EI,stage3,s(temperature_deep_anom),temperature_deep_anom,water_mass_deep,0.9403232824801583,3,5.211451620056198,2.0850965203156324e-4,0.13860483294673265,decreasing,negative
 Pm,CI,stage3,s(FSLE),FSLE,surface_fronts,0.9436093019543726,3,5.56961009695864,5.775711530242589e-5,0.1298816979489707,decreasing,negative
 Pm,CI,stage3,s(temperature_deep_anom),temperature_deep_anom,water_mass_deep,2.625245879002592,3,17.92356458405528,0,0.3796390533269844,increasing,positive
 Pm,CI,stage3,s(EKE_mid),EKE_mid,eddy_mid,1.8385719707800072,3,7.7850903167954675,1.7025142791005088e-5,0.12343867640963424,U-shaped,mixed
@@ -11,9 +10,8 @@ Gm,EI,stage3,s(temperature_surface_anom),temperature_surface_anom,water_mass_sur
 Gm,EI,stage3,s(temperature_mid_anom),temperature_mid_anom,water_mass_mid,0.9271210427042483,3,4.241516876956148,8.11164292803479e-4,0.08324242111658842,increasing,positive
 Gm,KGI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,1.7587042892607487,3,5.974362931555425,1.422313331597147e-4,0.24074874632009519,peaked,mixed
 Gm,KGI,stage3,s(temperature_surface_anom),temperature_surface_anom,water_mass_surface,0.9687643432777645,3,9.871334844236172,5.723541710578317e-7,0.5573195570404325,increasing,positive
-Gm,CI,stage3,s(fsle_orient),fsle_orient,front_orientation,1.352754452189631,2,2.403580756342846,0.026861278460763804,0.10646643638024922,"cyclic, unimodal (peak -14°, trough 70°)",cyclic
-Gm,CI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,1.5993907691011198,3,4.432759953981574,5.073420671071194e-4,0.28731514351902143,increasing,positive
-Gm,CI,stage3,s(temperature_surface_anom),temperature_surface_anom,water_mass_surface,0.9004232572127444,3,2.9060840072711875,0.0019470591603694132,0.1394389299791402,decreasing,negative
+Gm,CI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,1.575827524536248,3,2.9404814163852784,0.0061554934676664175,0.20386137808547822,peaked,mixed
+Gm,CI,stage3,s(temperature_surface_anom),temperature_surface_anom,water_mass_surface,0.9279686439269823,3,4.097211569951091,5.826115205371796e-4,0.26065381834725093,decreasing,negative
 Oo,CI,stage3,s(temperature_surface_anom),temperature_surface_anom,water_mass_surface,1.6456997829662903,3,2.8667588031212006,0.006069513368525015,0.24797813017617795,U-shaped,mixed
 Oo,CI,stage3,s(EKE_mid),EKE_mid,eddy_mid,0.8760296980974686,3,2.0703756231492507,0.006624679511256115,0.182576361227008,decreasing,negative
 BW29,EI,stage3,s(EKE_deep),EKE_deep,eddy_deep,1.692084494923782,3,5.236536725387922,7.19769635680878e-4,0.2985409405246619,decreasing,negative
@@ -21,7 +19,6 @@ BW29,KGI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,1.3567056441
 BW29,KGI,stage3,s(temperature_deep_anom),temperature_deep_anom,water_mass_deep,0.8289822012392627,3,1.4794420340885501,0.024407966402261616,0.08971920845004172,increasing,positive
 BW29,CI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,0.887520286550503,3,2.6027321898716744,0.004673295140390499,0.07201313142535504,decreasing,negative
 BW29,CI,stage3,s(temperature_deep_anom),temperature_deep_anom,water_mass_deep,0.9651387592663982,3,9.17555900186778,2.861406156906554e-6,0.3921222020962744,decreasing,negative
-BW37,EI,stage3,s(FSLE),FSLE,surface_fronts,1.8377913136041568,3,6.587252775459221,2.6902105758908057e-4,0.34708272412655883,U-shaped,mixed
-BW37,EI,stage3,s(fsle_orient),fsle_orient,front_orientation,1.3525973186428404,2,2.716351025478371,0.02949665073377239,0.11473754885596676,"cyclic, unimodal (peak -66°, trough 26°)",cyclic
+BW37,EI,stage3,s(FSLE),FSLE,surface_fronts,1.8128402823728345,3,6.825539628431936,2.1129730035407412e-4,0.36323496918896925,U-shaped,mixed
 BW37,KGI,stage3,s(mixed_layer_anom),mixed_layer_anom,stratification,1.3511533795035147,3,1.8213648156304767,0.024619282265578413,0.0746001622216616,U-shaped,mixed
 BW37,KGI,stage3,s(temperature_deep_anom),temperature_deep_anom,water_mass_deep,1.830979535878286,3,9.982749002042658,2.822176604633242e-6,0.37317244065064725,peaked,mixed

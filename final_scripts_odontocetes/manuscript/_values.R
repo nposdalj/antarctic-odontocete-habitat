@@ -186,7 +186,7 @@ sea_ice_table <- function() {
                                 is.na(shape) ~ "not fitted",
                                 shape == "not significant" ~ paste(fitted_shape, "(n.s.)"),
                                 TRUE ~ shape),
-              `Robust to AR(1)` = ifelse(is.na(robust_ar1), "", ifelse(robust_ar1, "yes", "no")))
+              `AR(1)-stable` = ifelse(is.na(robust_ar1), "", ifelse(robust_ar1, "yes", "no")))
 }
 
 diagnostics_table <- function() {
@@ -527,3 +527,23 @@ site_km <- function(a, b) {
   round(2 * 6371 * asin(sqrt(h)))
 }
 dev_range <- range(hab_models$dev_expl_model_pct, na.rm = TRUE)
+
+# ---- Added 2026-12-10: reviewer-response values -------------------------------
+# Site ANOVA (annual means): F and residual df for the text
+sy_F <- function(v) { x <- sy_sites$F_site[sy_sites$window == "annual" & sy_sites$variable == v]
+  ifelse(x >= 100, formatC(x, format = "f", digits = 0), f1(x)) }
+sy_not_surf <- sy_sites |> filter(window == "annual", variable != "temperature_surface")
+sy_F_rng <- c(sy_F(sy_not_surf$variable[which.min(sy_not_surf$F_site)]),
+              sy_F(sy_not_surf$variable[which.max(sy_not_surf$F_site)]))
+sy_df_rng <- range(sy_not_surf$df_resid)
+sy_df_surf <- sy_sites$df_resid[sy_sites$window == "annual" & sy_sites$variable == "temperature_surface"]
+# Permutation null: median deviance explained and models below the null median
+perm_null_rng <- f1(range(perm$null_median_dev_expl))
+perm_below <- perm |> filter(observed_dev_expl < null_median_dev_expl)
+perm_below_phrase <- and_list(paste(perm_below$species, "at", perm_below$site))
+# Deep-temperature anomaly range of the CI habitat-model bins
+ci_deep_rng <- {
+  d <- read.csv(file.path(OUT, "06_statistical_analyses",
+                          "stage1", "binned_data", "Pm_binned.csv"))
+  f2(range(d$temperature_deep_anom[d$site == "CI"], na.rm = TRUE))
+}
